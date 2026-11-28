@@ -30,13 +30,11 @@ recipe:
   - Iron
   - Finewood
   - Needle
-  - Black Metal Battle Idol
   amounts:
   - 37
   - 18
   - 15
   - 6
-  - 1
   upgrade:
   - Black Metal
   - Iron

@@ -29,12 +29,10 @@ recipe:
   - Dragon Tear
   - Freeze Gland
   - Moder Trophy
-  - Silver Battle Idol
   amounts:
   - 56
   - 12
   - 16
-  - 1
   - 1
   upgrade:
   - Silver

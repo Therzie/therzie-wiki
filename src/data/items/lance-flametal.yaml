@@ -29,13 +29,11 @@ recipe:
   - Charred Bone
   - Ashwood
   - Bonemaw Tooth
-  - Flametal Battle Idol
   amounts:
   - 58
   - 29
   - 30
   - 4
-  - 1
   upgrade:
   - Flametal
   - Ashwood

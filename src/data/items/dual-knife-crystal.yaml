@@ -30,13 +30,11 @@ recipe:
   - Silver
   - Red Jute
   - Fenris Hair
-  - Silver Battle Idol
   amounts:
   - 8
   - 4
   - 2
   - 2
-  - 1
   upgrade:
   - Pristine Crystal
   - Silver

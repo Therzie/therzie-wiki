@@ -30,13 +30,11 @@ recipe:
   - Dark Crystal
   - Black Metal
   - Yggdrasil Wood
-  - Black Marble Battle Idol
   amounts:
   - 11
   - 6
   - 8
   - 7
-  - 1
   upgrade:
   - Refined Eitr
   - Dark Crystal

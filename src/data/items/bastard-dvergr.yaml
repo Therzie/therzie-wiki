@@ -30,13 +30,11 @@ recipe:
   - Dark Crystal
   - Black Metal
   - Scale Hide
-  - Black Marble Battle Idol
   amounts:
   - 21
   - 11
   - 15
   - 4
-  - 1
   upgrade:
   - Refined Eitr
   - Dark Crystal

@@ -28,13 +28,11 @@ recipe:
   - Wood
   - Deer Hide
   - Leather Scraps
-  - Wooden Battle Idol
   amounts:
   - 11
   - 5
   - 2
   - 4
-  - 1
   upgrade:
   - Flint
   - Deer Hide

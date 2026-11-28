@@ -28,13 +28,11 @@ recipe:
   - Charred Bone
   - Ashwood
   - Morgen Sinew
-  - Flametal Battle Idol
   amounts:
   - 54
   - 27
   - 20
   - 2
-  - 1
   upgrade:
   - Flametal
   - Ashwood

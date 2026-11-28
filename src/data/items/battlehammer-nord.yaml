@@ -28,12 +28,10 @@ recipe:
   - Bloodgold
   - Timberwood
   - Moose Hide
-  - Bloodgold Battle Idol
   amounts:
   - 68
   - 34
   - 5
-  - 1
   upgrade:
   - Bloodgold
   - Moose Hide

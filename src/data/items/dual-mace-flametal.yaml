@@ -28,12 +28,10 @@ recipe:
   - Flametal
   - Charred Bone
   - Sulfur
-  - Flametal Battle Idol
   amounts:
   - 58
   - 29
   - 5
-  - 1
   upgrade:
   - Flametal
   - Sulfur

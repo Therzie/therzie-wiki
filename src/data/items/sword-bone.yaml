@@ -29,13 +29,11 @@ recipe:
   - Corewood
   - Deer Hide
   - Leather Scraps
-  - Bronze Battle Idol
   amounts:
   - 13
   - 6
   - 2
   - 2
-  - 1
   upgrade:
   - Bone Fragments
   - Deer Hide

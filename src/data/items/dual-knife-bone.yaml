@@ -29,12 +29,10 @@ recipe:
   - Bone Fragments
   - Corewood
   - Leather Scraps
-  - Bronze Battle Idol
   amounts:
   - 10
   - 5
   - 4
-  - 1
   upgrade:
   - Bone Fragments
   - Leather Scraps

@@ -28,12 +28,10 @@ recipe:
   - Bloodgold
   - Timberwood
   - Long Claws
-  - Bloodgold Battle Idol
   amounts:
   - 64
   - 32
   - 3
-  - 1
   upgrade:
   - Bloodgold
   - Long Claws

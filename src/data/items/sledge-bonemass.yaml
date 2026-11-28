@@ -28,12 +28,10 @@ recipe:
   - Withered Bone
   - Ooze
   - Bonemass Trophy
-  - Iron Battle Idol
   amounts:
   - 72
   - 80
   - 16
-  - 1
   - 1
   upgrade:
   - Iron

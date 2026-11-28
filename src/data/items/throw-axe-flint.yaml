@@ -27,12 +27,10 @@ recipe:
   - Flint
   - Wood
   - Feathers
-  - Wooden Battle Idol
   amounts:
   - 6
   - 3
   - 2
-  - 1
   upgrade:
   - Flint
   - Feathers

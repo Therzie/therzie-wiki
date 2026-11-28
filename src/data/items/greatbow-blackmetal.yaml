@@ -28,13 +28,11 @@ recipe:
   - Iron
   - Finewood
   - Linen Thread
-  - Black Metal Battle Idol
   amounts:
   - 37
   - 18
   - 16
   - 12
-  - 1
   upgrade:
   - Black Metal
   - Iron

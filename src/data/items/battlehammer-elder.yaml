@@ -30,12 +30,10 @@ recipe:
   - Ancient Bark
   - Root
   - The Elder Trophy
-  - Bronze Battle Idol
   amounts:
   - 32
   - 48
   - 8
-  - 1
   - 1
   upgrade:
   - Bronze

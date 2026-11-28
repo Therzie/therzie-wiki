@@ -28,12 +28,10 @@ recipe:
   - Iron
   - Ancient Bark
   - Troll Hide
-  - Iron Battle Idol
   amounts:
   - 32
   - 16
   - 2
-  - 1
   upgrade:
   - Iron
   - Troll Hide

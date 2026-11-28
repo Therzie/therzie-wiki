@@ -29,12 +29,10 @@ recipe:
   - Refined Eitr
   - Linen Thread
   - Yagluth Trophy
-  - Black Metal Battle Idol
   amounts:
   - 72
   - 32
   - 24
-  - 1
   - 1
   upgrade:
   - Black Metal

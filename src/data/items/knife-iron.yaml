@@ -29,12 +29,10 @@ recipe:
   - Iron
   - Ancient Bark
   - Leather Scraps
-  - Iron Battle Idol
   amounts:
   - 11
   - 5
   - 2
-  - 1
   upgrade:
   - Iron
   - Leather Scraps

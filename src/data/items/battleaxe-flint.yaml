@@ -31,13 +31,11 @@ recipe:
   - Wood
   - Greydwarf Eye
   - Leather Scraps
-  - Wooden Battle Idol
   amounts:
   - 15
   - 7
   - 1
   - 4
-  - 1
   upgrade:
   - Flint
   - Leather Scraps

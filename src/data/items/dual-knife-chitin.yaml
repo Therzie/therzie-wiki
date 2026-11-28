@@ -29,12 +29,10 @@ recipe:
   - Chitin
   - Bronze
   - Leather Scraps
-  - Bronze Battle Idol
   amounts:
   - 10
   - 5
   - 4
-  - 1
   upgrade:
   - Chitin
   - Bronze

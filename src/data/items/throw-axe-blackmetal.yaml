@@ -28,12 +28,10 @@ recipe:
   - Iron
   - Finewood
   - Lox Pelt
-  - Black Metal Battle Idol
   amounts:
   - 16
   - 8
   - 6
-  - 1
   - 1
   upgrade:
   - Black Metal
