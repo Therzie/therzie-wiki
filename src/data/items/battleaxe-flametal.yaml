@@ -31,13 +31,11 @@ recipe:
   - Charred Bone
   - Asksvin Hide
   - Ashwood
-  - Flametal Battle Idol
   amounts:
   - 60
   - 30
   - 3
   - 10
-  - 1
   upgrade:
   - Flametal
   - Asksvin Hide

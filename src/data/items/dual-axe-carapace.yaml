@@ -31,13 +31,11 @@ recipe:
   - Iron
   - Yggdrasil Wood
   - Mandible
-  - Black Marble Battle Idol
   amounts:
   - 26
   - 13
   - 12
   - 3
-  - 1
   upgrade:
   - Carapace
   - Iron

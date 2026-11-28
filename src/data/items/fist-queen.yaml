@@ -28,12 +28,10 @@ recipe:
   - Refined Eitr
   - Mandible
   - The Queen Trophy
-  - Black Marble Battle Idol
   amounts:
   - 40
   - 32
   - 8
-  - 1
   - 1
   upgrade:
   - Carapace

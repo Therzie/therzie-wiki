@@ -29,12 +29,10 @@ recipe:
   - Chitin
   - Bronze
   - Troll Hide
-  - Bronze Battle Idol
   amounts:
   - 17
   - 9
   - 2
-  - 1
   upgrade:
   - Chitin
   - Bronze

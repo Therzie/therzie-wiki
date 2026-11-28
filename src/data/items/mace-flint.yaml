@@ -29,13 +29,11 @@ recipe:
   - Wood
   - Feathers
   - Leather Scraps
-  - Wooden Battle Idol
   amounts:
   - 10
   - 5
   - 2
   - 2
-  - 1
   upgrade:
   - Flint
   - Leather Scraps

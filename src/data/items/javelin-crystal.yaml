@@ -27,12 +27,10 @@ recipe:
   - Silver
   - Obsidian
   - Fenris Hair
-  - Silver Battle Idol
   amounts:
   - 6
   - 3
   - 4
-  - 1
   - 1
   upgrade:
   - Pristine Crystal

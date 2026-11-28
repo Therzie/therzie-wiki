@@ -29,13 +29,11 @@ recipe:
   - Iron
   - Linen Thread
   - Lox Pelt
-  - Black Metal Battle Idol
   amounts:
   - 40
   - 20
   - 6
   - 2
-  - 1
   upgrade:
   - Black Metal
   - Iron

@@ -29,12 +29,10 @@ recipe:
   - Flametal
   - Charred Bone
   - Ashwood
-  - Flametal Battle Idol
   amounts:
   - 54
   - 27
   - 15
-  - 1
   upgrade:
   - Flametal
   - Warrior Trophy (level 3)

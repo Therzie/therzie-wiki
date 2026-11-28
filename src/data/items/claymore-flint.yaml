@@ -29,12 +29,10 @@ recipe:
   - Wood
   - Deer Hide
   - Greydwarf Eye
-  - Wooden Battle Idol
   amounts:
   - 14
   - 7
   - 2
-  - 1
   - 1
   upgrade:
   - Flint

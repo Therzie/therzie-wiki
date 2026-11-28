@@ -28,12 +28,10 @@ recipe:
   - Bone Fragments
   - Corewood
   - Troll Hide
-  - Bronze Battle Idol
   amounts:
   - 18
   - 9
   - 2
-  - 1
   upgrade:
   - Bone Fragments
   - Troll Hide

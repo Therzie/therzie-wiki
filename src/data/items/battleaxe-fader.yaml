@@ -31,12 +31,10 @@ recipe:
   - Charred Bone
   - Asksvin Hide
   - Fader Trophy
-  - Flametal Battle Idol
   amounts:
   - 120
   - 40
   - 16
-  - 1
   - 1
   upgrade:
   - Flametal

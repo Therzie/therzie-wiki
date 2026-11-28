@@ -30,12 +30,10 @@ recipe:
   - Bronze
   - Finewood
   - Leather Scraps
-  - Bronze Battle Idol
   amounts:
   - 17
   - 8
   - 2
-  - 1
   upgrade:
   - Bronze
   - Leather Scraps

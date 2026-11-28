@@ -28,12 +28,10 @@ recipe:
   - Iron
   - Ancient Bark
   - Withered Bone
-  - Iron Battle Idol
   amounts:
   - 31
   - 16
   - 2
-  - 1
   upgrade:
   - Iron
   - Withered Bone

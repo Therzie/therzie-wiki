@@ -21,12 +21,10 @@ recipe:
   - Flametal
   - Charred Bone
   - Asksvin Hide
-  - Flametal Protection Idol
   amounts:
   - 26
   - 12
   - 2
-  - 1
   upgrade:
   - Flametal
   - Asksvin Hide

@@ -29,12 +29,10 @@ recipe:
   - Bloodgold
   - Timberwood
   - Elaking Hair Bundle
-  - Bloodgold Battle Idol
   amounts:
   - 35
   - 18
   - 2
-  - 1
   upgrade:
   - Bloodgold
   - Elaking Hair Bundle

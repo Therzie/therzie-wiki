@@ -30,13 +30,11 @@ recipe:
   - Iron
   - Black Marble
   - Mandible
-  - Black Marble Battle Idol
   amounts:
   - 25
   - 12
   - 11
   - 3
-  - 1
   upgrade:
   - Carapace
   - Iron

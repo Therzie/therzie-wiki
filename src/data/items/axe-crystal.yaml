@@ -31,13 +31,11 @@ recipe:
   - Silver
   - Fenris Claw
   - Fenris Hair
-  - Silver Battle Idol
   amounts:
   - 10
   - 5
   - 2
   - 2
-  - 1
   upgrade:
   - Pristine Crystal
   - Silver

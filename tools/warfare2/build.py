@@ -54,6 +54,8 @@ def as_stats(r):
 def as_recipe(r):
     rc = next((x for x in r.get("recipes") or [] if x["enabled"]), None)
     if not rc: return None
+    # the Upgrader* idols are added to the recipe at runtime for the vanilla Forge of Potential; they are not part of the crafting recipe
+    rc = {**rc, "reqs": [q for q in rc["reqs"] if not q["prefab"].startswith("Upgrader")]}
     extra = [{"item": q["itemName"], "amount": q["amount"], "quality": q["quality"]} for q in r.get("im_quality") or []]
     left = {}
     for q in extra: left[q["item"]] = left.get(q["item"], 0) + q["amount"]

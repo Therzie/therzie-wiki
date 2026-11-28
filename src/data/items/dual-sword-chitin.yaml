@@ -28,12 +28,10 @@ recipe:
   - Chitin
   - Bronze
   - Deer Hide
-  - Bronze Battle Idol
   amounts:
   - 19
   - 9
   - 2
-  - 1
   upgrade:
   - Chitin
   - Bronze

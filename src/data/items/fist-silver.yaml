@@ -29,13 +29,11 @@ recipe:
   - Iron
   - Wolf Pelt
   - Wolf Fang
-  - Silver Battle Idol
   amounts:
   - 19
   - 9
   - 3
   - 2
-  - 1
   upgrade:
   - Silver
   - Iron

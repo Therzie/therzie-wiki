@@ -28,12 +28,10 @@ recipe:
   - Chitin
   - Bronze
   - Finewood
-  - Bronze Battle Idol
   amounts:
   - 10
   - 5
   - 10
-  - 1
   upgrade:
   - Chitin
   - Bronze
