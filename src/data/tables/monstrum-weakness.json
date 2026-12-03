@@ -208,167 +208,23 @@
    }
   },
   {
-   "section": "Ashlands",
-   "name": "Scorpid",
-   "resist": {
-    "blunt": "normal",
-    "slash": "resistant",
-    "pierce": "normal",
-    "fire": "immune",
-    "poison": "normal",
-    "lightning": "normal",
-    "spirit": "immune",
-    "frost": "normal",
-    "pickaxe": "n/a",
-    "health": "1020"
-   }
-  },
-  {
-   "section": "Ashlands",
-   "name": "Warg",
-   "resist": {
-    "blunt": "normal",
-    "slash": "normal",
-    "pierce": "normal",
-    "fire": "immune",
-    "poison": "normal",
-    "lightning": "normal",
-    "spirit": "immune",
-    "frost": "normal",
-    "pickaxe": "n/a",
-    "health": "800"
-   }
-  },
-  {
-   "section": "Ashlands",
-   "name": "Terroxadus",
-   "resist": {
-    "blunt": "normal",
-    "slash": "resistant",
-    "pierce": "normal",
-    "fire": "immune",
-    "poison": "normal",
-    "lightning": "normal",
-    "spirit": "immune",
-    "frost": "normal",
-    "pickaxe": "n/a",
-    "health": "2000"
-   }
-  },
-  {
-   "section": "Ashlands",
-   "name": "Fire Drake",
-   "resist": {
-    "blunt": "normal",
-    "slash": "normal",
-    "pierce": "normal",
-    "fire": "immune",
-    "poison": "normal",
-    "lightning": "normal",
-    "spirit": "immune",
-    "frost": "normal",
-    "pickaxe": "n/a",
-    "health": "750"
-   }
-  },
-  {
-   "section": "Ashlands",
-   "name": "Imp",
-   "resist": {
-    "blunt": "normal",
-    "slash": "normal",
-    "pierce": "normal",
-    "fire": "immune",
-    "poison": "immune",
-    "lightning": "normal",
-    "spirit": "immune",
-    "frost": "normal",
-    "pickaxe": "n/a",
-    "health": "330"
-   }
-  },
-  {
-   "section": "Ashlands",
-   "name": "Enforcer",
-   "resist": {
-    "blunt": "normal",
-    "slash": "normal",
-    "pierce": "resistant",
-    "fire": "immune",
-    "poison": "normal",
-    "lightning": "normal",
-    "spirit": "normal",
-    "frost": "normal",
-    "pickaxe": "n/a",
-    "health": "1200"
-   }
-  },
-  {
-   "section": "Ashlands",
-   "name": "Minotaurus",
-   "resist": {
-    "blunt": "normal",
-    "slash": "normal",
-    "pierce": "resistant",
-    "fire": "immune",
-    "poison": "normal",
-    "lightning": "normal",
-    "spirit": "normal",
-    "frost": "normal",
-    "pickaxe": "n/a",
-    "health": "1500"
-   }
-  },
-  {
-   "section": "Ashlands",
-   "name": "Scorched Pincer",
-   "resist": {
-    "blunt": "normal",
-    "slash": "resistant",
-    "pierce": "resistant",
-    "fire": "immune",
-    "poison": "normal",
-    "lightning": "normal",
-    "spirit": "immune",
-    "frost": "normal",
-    "pickaxe": "n/a",
-    "health": "850"
-   }
-  },
-  {
-   "section": "Ashlands",
-   "name": "Lava Golem",
-   "resist": {
-    "blunt": "normal",
-    "slash": "resistant",
-    "pierce": "resistant",
-    "fire": "immune",
-    "poison": "immune",
-    "lightning": "normal",
-    "spirit": "immune",
-    "frost": "normal",
-    "pickaxe": "very weak",
-    "health": "2000"
-   }
-  },
-  {
-   "section": "Ashlands",
+   "section": "Monstrum",
    "name": "Bloodgill",
    "resist": {
-    "blunt": "resistant",
+    "blunt": "normal",
     "slash": "normal",
     "pierce": "normal",
     "fire": "normal",
-    "poison": "resistant",
-    "lightning": "normal",
+    "poison": "normal",
+    "lightning": "weak",
     "spirit": "immune",
-    "frost": "resistant",
+    "frost": "very resistant",
     "pickaxe": "n/a",
-    "health": "760"
+    "health": "380"
    }
   },
   {
-   "section": "Ashlands",
+   "section": "Deep North",
    "name": "Sythrak",
    "resist": {
     "blunt": "normal",
@@ -384,14 +240,14 @@
    }
   },
   {
-   "section": "Boss",
+   "section": "Monstrum",
    "name": "Asmodeus",
    "resist": {
     "blunt": "normal",
     "slash": "normal",
     "pierce": "normal",
-    "fire": "immune",
-    "poison": "resistant",
+    "fire": "normal",
+    "poison": "very resistant",
     "lightning": "normal",
     "spirit": "immune",
     "frost": "normal",
@@ -400,7 +256,7 @@
    }
   },
   {
-   "section": "Boss",
+   "section": "Monstrum",
    "name": "Svält",
    "resist": {
     "blunt": "normal",
@@ -416,7 +272,7 @@
    }
   },
   {
-   "section": "Boss",
+   "section": "Monstrum",
    "name": "Vrykolathas",
    "resist": {
     "blunt": "normal",
@@ -432,8 +288,8 @@
    }
   },
   {
-   "section": "Boss",
-   "name": "Burning hunger",
+   "section": "Monstrum",
+   "name": "Burning Hunger",
    "resist": {
     "blunt": "weak",
     "slash": "normal",
@@ -448,8 +304,8 @@
    }
   },
   {
-   "section": "Boss",
-   "name": "Ancient shaman",
+   "section": "Monstrum",
+   "name": "Ancient Shaman",
    "resist": {
     "blunt": "normal",
     "slash": "normal",
@@ -464,8 +320,8 @@
    }
   },
   {
-   "section": "Boss",
-   "name": "Hel wraith",
+   "section": "Monstrum",
+   "name": "Hel Wraith",
    "resist": {
     "blunt": "resistant",
     "slash": "resistant",
@@ -480,8 +336,8 @@
    }
   },
   {
-   "section": "Boss",
-   "name": "Damned soul",
+   "section": "Monstrum",
+   "name": "Damned Soul",
    "resist": {
     "blunt": "normal",
     "slash": "normal",
@@ -496,7 +352,7 @@
    }
   },
   {
-   "section": "Boss",
+   "section": "Monstrum",
    "name": "Fox",
    "resist": {
     "blunt": "normal",
@@ -512,7 +368,7 @@
    }
   },
   {
-   "section": "Boss",
+   "section": "Monstrum",
    "name": "Razorback",
    "resist": {
     "blunt": "normal",
@@ -528,14 +384,14 @@
    }
   },
   {
-   "section": "Boss",
+   "section": "Monstrum",
    "name": "Rotting Elk",
    "resist": {
     "blunt": "normal",
     "slash": "normal",
     "pierce": "normal",
     "fire": "normal",
-    "poison": "normal",
+    "poison": "immune",
     "lightning": "normal",
     "spirit": "normal",
     "frost": "normal",
@@ -544,23 +400,7 @@
    }
   },
   {
-   "section": "Boss",
-   "name": "Crawler",
-   "resist": {
-    "blunt": "normal",
-    "slash": "normal",
-    "pierce": "normal",
-    "fire": "immune",
-    "poison": "resistant",
-    "lightning": "normal",
-    "spirit": "immune",
-    "frost": "normal",
-    "pickaxe": "n/a",
-    "health": "200"
-   }
-  },
-  {
-   "section": "Boss",
+   "section": "Monstrum",
    "name": "Obsidian Golem",
    "resist": {
     "blunt": "normal",
@@ -576,7 +416,7 @@
    }
   },
   {
-   "section": "Boss",
+   "section": "Monstrum",
    "name": "Grizzly Bear",
    "resist": {
     "blunt": "normal",
@@ -592,7 +432,7 @@
    }
   },
   {
-   "section": "Boss",
+   "section": "Monstrum",
    "name": "Prowler",
    "resist": {
     "blunt": "normal",
@@ -605,6 +445,54 @@
     "frost": "normal",
     "pickaxe": "n/a",
     "health": "335"
+   }
+  },
+  {
+   "section": "Monstrum",
+   "name": "Black Bear",
+   "resist": {
+    "blunt": "normal",
+    "slash": "normal",
+    "pierce": "normal",
+    "fire": "normal",
+    "poison": "normal",
+    "lightning": "normal",
+    "spirit": "immune",
+    "frost": "normal",
+    "pickaxe": "n/a",
+    "health": "120"
+   }
+  },
+  {
+   "section": "Monstrum",
+   "name": "Ancient Root",
+   "resist": {
+    "blunt": "normal",
+    "slash": "normal",
+    "pierce": "normal",
+    "fire": "weak",
+    "poison": "immune",
+    "lightning": "normal",
+    "spirit": "normal",
+    "frost": "resistant",
+    "pickaxe": "n/a",
+    "health": "75"
+   }
+  },
+  {
+   "section": "Monstrum",
+   "name": "Rotmaw",
+   "resist": {
+    "blunt": "weak",
+    "slash": "normal",
+    "pierce": "resistant",
+    "fire": "weak",
+    "poison": "immune",
+    "lightning": "normal",
+    "spirit": "weak",
+    "frost": "normal",
+    "pickaxe": "n/a",
+    "health": "190"
    }
   }
  ]

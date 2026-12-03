@@ -1,0 +1,37 @@
+name: Rotmaw
+prefab: Rotmaw_TW
+mod: monstrum
+kind: creature
+group: Creatures
+creature:
+  health: 190
+  resist:
+    blunt: weak
+    slash: normal
+    pierce: resistant
+    fire: weak
+    poison: immune
+    lightning: normal
+    spirit: weak
+    frost: normal
+  spawn:
+  - when: Day
+    chance: 8%
+  - when: Night
+    chance: 20%
+drops:
+- from: Rotten Pelt
+  chance: 100% (1-2)
+- from: Guck
+  chance: 40% (1-2)
+- from: Withered Bone
+  chance: 35% (1-2)
+- from: Rotmaw Trophy
+  chance: 18%
+biome: Swamp
+checks: []
+source:
+  sheet: Monstrum 1.7
+  row: 13
+description: ''
+notes: ''

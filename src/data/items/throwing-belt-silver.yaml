@@ -4,7 +4,7 @@ mod: warfare
 kind: item
 group: Throwing belts
 tier: Silver
-effect: 'Belt: 3 slots (javelins and throwing axes); Draws a fresh one when the weapon in your hand is spent'
+effect: 'Belt: 3 slots (javelins and throwing axes); Draws a fresh one when the weapon in your hand is spent; Weapons in the belt weigh 20% less'
 stats:
   weight: 2
 recipe:

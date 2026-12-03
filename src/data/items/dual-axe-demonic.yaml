@@ -19,6 +19,26 @@ stats:
   max_level: 4
 skill: Axes
 description: A demonic pair of axes from the burning realm of Surtr.
+recipe:
+  yields: 1
+  station: Forge
+  level: 1
+  materials: []
+  amounts: []
+  upgrade:
+  - Bronze
+  - Surtling Core
+  - Bone Fragments
+  - Black Bear Trophy (level 3)
+  - Svält Trophy (level 4)
+  upgrade_amounts:
+  - 8
+  - 2
+  - 10
+  - 1
+  - 1
+info:
+- 'Upgrade only: drops from its boss. The server config "Boss weapons craftable" (Off by default) makes it craftable.'
 biome: Black Forest
 checks: []
 source:

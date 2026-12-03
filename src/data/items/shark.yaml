@@ -15,8 +15,10 @@ creature:
     spirit: immune
     frost: very resistant
   spawn:
-  - when: Day and night
-    chance: 1%
+  - when: Day
+    chance: 3%
+  - when: Night
+    chance: 6%
 drops:
 - from: Bloodgill Meat
   chance: 100% (2-6)

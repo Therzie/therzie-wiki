@@ -4,7 +4,7 @@ mod: warfare
 kind: item
 group: Quivers
 tier: Chitin
-effect: 'Ammo pouch: 3 slots (arrows and bolts)'
+effect: 'Ammo pouch: 3 slots (arrows and bolts); Ammo in the quiver weighs 20% less'
 stats:
   weight: 2
 recipe:
