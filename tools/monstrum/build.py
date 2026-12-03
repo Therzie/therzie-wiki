@@ -32,6 +32,8 @@ RES = {"Normal": "normal", "Weak": "weak", "VeryWeak": "very weak", "Resistant":
        "Immune": "immune", "Ignore": "immune"}
 RES_TYPES = ["blunt", "slash", "pierce", "fire", "poison", "lightning", "spirit", "frost"]
 # summons and young: shown with the creature they belong to (registration order in MonstrumPlugin.cs, log monstrum2-audit-2026-11-27)
+# boss weapons: dropped by their boss, recipe only for upgrading and repairing (Util/BossWeaponRecipes.cs in Monstrum)
+BOSS_WEAPONS = {"DualKnifeViper_TW", "DualAxeDemonic_TW", "ClaymoreBloodthirst_TW"}
 SUMMON_OF = {"BurningHunger_TW": "BossSvalt_TW", "DamnedOne_TW": "BossVrykolathas_TW", "GDAncientShaman_rootspawn_TW": "GDAncientShaman_TW"}
 CUB_OF = {"FoxCub_TW": "Fox_TW", "RazorbackPiggy_TW": "Razorback_TW", "BlackBearCub_TW": "BlackBear_TW", "GrizzlyBearCub_TW": "GrizzlyBear_TW",
           "ProwlerCub_TW": "Prowler_TW", "BearDeepNorthCub_TW": "BearDeepNorth_TW"}
@@ -66,9 +68,18 @@ def drops_of(c):
 def recipe_of(r):
     rc = next((x for x in r.get("recipes") or [] if x["enabled"]), None)
     if not rc: return None
+    # as in tools/warfare2: the Upgrader* idols are for the vanilla Forge of Potential, not part of the recipe
+    reqs = [q for q in rc["reqs"] if not q["prefab"].startswith("Upgrader")]
+    extra = r.get("im_quality") or []   # level-bound upgrade items, folded into the runtime per-level list
+    left = {}
+    for q in extra: left[q["itemName"]] = left.get(q["itemName"], 0) + q["amount"]
     out = {"yields": rc["amount"], "station": rc["station"], "level": rc["level"],
-           "materials": [q["name"].strip() for q in rc["reqs"] if q["amount"] > 0], "amounts": [q["amount"] for q in rc["reqs"] if q["amount"] > 0]}
-    up = [(q["name"].strip(), q["per_level"]) for q in rc["reqs"] if q["per_level"] > 0]
+           "materials": [q["name"].strip() for q in reqs if q["amount"] > 0], "amounts": [q["amount"] for q in reqs if q["amount"] > 0]}
+    name = {q["prefab"]: q["name"].strip() for q in reqs}
+    up = [(q["name"].strip(), n) for q in reqs if q["per_level"] > 0 and (n := q["per_level"] - left.pop(q["prefab"], 0)) > 0]
+    up += [(f'{name.get(q["itemName"], q["itemName"])} (level {q["quality"]})', q["amount"]) for q in extra]
+    if r["prefab"] in BOSS_WEAPONS:   # upgrade only by default (BossWeaponRecipes.cs, config "Boss weapons craftable" Off)
+        out["materials"], out["amounts"] = [], []
     if up and r.get("maxQuality", 1) > 1:
         out["upgrade"] = [u[0] for u in up]; out["upgrade_amounts"] = [u[1] for u in up]
     return out
@@ -148,6 +159,8 @@ for prefab, r in ITEMS_IN.items():
         rec = {"yields": 1, "station": "Black Forge", "level": 2, "materials": ["Snowmauler Trophy", "Snowmauler Pelt", "Timberwood", "Bloodgold"],
                "amounts": [1, 6, 6, 4]}
     if rec: it["recipe"] = rec
+    if prefab in BOSS_WEAPONS:
+        it["info"] = ["Upgrade only: drops from its boss. The server config \"Boss weapons craftable\" (Off by default) makes it craftable."]
     src = dropped_by.get(r["name"].strip())
     users = [c for c, d in CREATURES.items() if d.get("saddle") == prefab]
     if src: it["_biome"] = out[src].get("_biome") or spawn_biome.get(src) or BOSS_BIOME.get(src)
@@ -184,7 +197,7 @@ for i, (prefab, it) in enumerate(sorted(out.items(), key=lambda kv: (kv[1]["kind
 for prefab, files in existing.items():
     if prefab in out: continue
     for f, d in files:
-        if any(d.get(k) for k in ("notes", "tips")) or d.get("description"):
+        if any(d.get(k) for k in ("notes", "tips")):   # the description is the mod's own text, not an editor's
             report["kept"].append(f"{prefab} (has editorial text)"); continue
         os.remove(f); report["removed"].append(prefab or os.path.basename(f))
 

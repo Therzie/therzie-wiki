@@ -26,7 +26,7 @@ const tier = tierInfo(d.tier);
 const section = sectionOf(item);
 const groupLabel = section?.relabel?.(item.data) ?? item.data.group;
 const resist = Object.entries(d.creature?.resist ?? {});
-const hasRecipe = d.recipe.materials.length > 0 || (d.recipe.monstrum?.length ?? 0) > 0;
+const hasRecipe = d.recipe.materials.length > 0 || (d.recipe.monstrum?.length ?? 0) > 0 || (d.recipe.upgrade?.length ?? 0) > 0;
 const pos = family.findIndex((i) => i.id === item.id);
 const prev = family[pos - 1];
 const next = family[pos + 1];

@@ -4,7 +4,7 @@ mod: warfare
 kind: item
 group: Quivers
 tier: Crystal
-effect: 'Ammo pouch: 4 slots (arrows and bolts)'
+effect: 'Ammo pouch: 5 slots (arrows and bolts); Ammo in the quiver weighs 35% less'
 stats:
   weight: 2
 recipe:

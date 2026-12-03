@@ -15,6 +15,26 @@ stats:
   max_level: 4
 skill: Swords
 description: A cursed greatsword of dark steel set in living bone. The deeper your wounds, the harder it bites.
+recipe:
+  yields: 1
+  station: Forge
+  level: 2
+  materials: []
+  amounts: []
+  upgrade:
+  - Iron
+  - Bloodbag
+  - Chain
+  - Rotting Elk Trophy (level 3)
+  - Vrykolathas Trophy (level 4)
+  upgrade_amounts:
+  - 18
+  - 6
+  - 2
+  - 1
+  - 1
+info:
+- 'Upgrade only: drops from its boss. The server config "Boss weapons craftable" (Off by default) makes it craftable.'
 biome: Swamp
 checks: []
 source:
