@@ -21,8 +21,8 @@ stats:
   max_level: 4
 recipe:
   yields: 1
-  station: Fletcher Table
-  level: 5
+  station: Black Forge
+  level: 1
   materials:
   - Carapace
   - Iron
