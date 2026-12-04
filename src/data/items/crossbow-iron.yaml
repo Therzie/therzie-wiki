@@ -22,7 +22,7 @@ stats:
 recipe:
   yields: 1
   station: Fletcher Table
-  level: 3
+  level: 2
   materials:
   - Iron
   - Ancient Bark

@@ -21,7 +21,7 @@ stats:
   max_level: 4
 recipe:
   yields: 1
-  station: Fletcher Table
+  station: Black Forge
   level: 4
   materials:
   - Bloodgold
