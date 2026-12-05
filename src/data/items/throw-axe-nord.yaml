@@ -57,4 +57,4 @@ source:
   row: 2112
 biome: Deep North
 description: Jotun throwing axes with a single curved fang, carried in pairs. Thrown one after the other, then both at once.
-notes: ''
+notes: 'Not crafted directly. Find the Mould: Nord Throwing Axe in Deep North loot, make the Cast: Nord Throwing Axe at the Black Forge (level 4) with the materials above plus extra Timberwood and the mould, then harden the cast for 50 seconds in the Frost Foundry. The weapon is upgraded at the Black Forge.'
