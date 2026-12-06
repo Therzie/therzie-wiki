@@ -1,0 +1,71 @@
+---
+// How the warfare_veins console command fills explored areas with the Warfare veins (VeinGen.cs in the mod).
+import WarfarePage from '../../components/warfare/WarfarePage.astro';
+const veins = [
+  ['Crystal vein', 'Mountain', 'mountain', '15 %'],
+  ['Dark Crystal vein', 'Mistlands', 'mistlands', '15 %'],
+  ['Volcanic Crystal vein', 'Ashlands', 'ashlands', '10 %'],
+  ['Glacier vein', 'Deep North', 'deepnorth', '5 %'],
+  ['Washed-up Leviathan shell', 'Black Forest and Swamp shores', 'blackforest, swamp', '10 %'],
+];
+const commands = [
+  ['warfare_veins', 'Every biome.'],
+  ['warfare_veins mountain', 'Only the Mountain. Works the same with mistlands, ashlands, deepnorth, blackforest and swamp.'],
+  ['warfare_veins mistlands ashlands', 'Several biomes in one go.'],
+  ['warfare_veins force', 'Every biome, player bases included. Add force to any of the commands above.'],
+];
+---
+<WarfarePage slug="world-commands">
+<p>
+  Warfare adds mineable veins to the world. Valheim only places such things while an area is generated, which happens the
+  first time someone comes near it. Areas you explored before Warfare 2.0 therefore have no veins. One console command
+  places them for you. Areas nobody has visited yet need nothing: they get their veins by themselves.
+</p>
+
+<h2>What gets placed</h2>
+<table class="item-table readme-table">
+  <thead><tr><th>Vein</th><th>Biome</th><th>Biome name in the command</th><th>Chance per area</th></tr></thead>
+  <tbody>{veins.map(([vein, biome, arg, chance]) => (
+    <tr><td>{vein}</td><td>{biome}</td><td><code>{arg}</code></td><td>{chance}</td></tr>
+  ))}</tbody>
+</table>
+<p>
+  An area is one 64 by 64 metre zone. The chances are the defaults and can be changed in the Warfare config. A vein type
+  that is turned off in the config is not placed.
+</p>
+
+<h2>The command</h2>
+<table class="item-table readme-table">
+  <thead><tr><th>Type this</th><th>What it fills</th></tr></thead>
+  <tbody>{commands.map(([cmd, text]) => (
+    <tr><td><code>{cmd}</code></td><td>{text}</td></tr>
+  ))}</tbody>
+</table>
+<p>
+  Biome names can be written in upper or lower case, and the Tab key completes them. No other mod is needed and you do
+  not have to type any prefab names. The command needs Warfare 2.0 Early Access patch 6 or newer.
+</p>
+
+<h2>How to run it</h2>
+<ol>
+  <li>Make a backup of your world first.</li>
+  <li>Open the console with F5. If it does not open, add <code>-console</code> to the launch options of Valheim.</li>
+  <li>Type the command and press Enter. You do not need devcommands.</li>
+  <li>Wait for the line that says how many veins were placed. A large world can take a while.</li>
+</ol>
+<p>
+  In single player and as the host of a game you can run it directly. On a dedicated server an admin (listed in
+  <code>adminlist.txt</code>) types it in the in-game console; the server does the work and shows the start and the
+  result at the top left of the screen.
+</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>It looks at every explored area of the chosen biomes that has no vein of that kind yet.</li>
+  <li>Each area gets the same roll it would get in a new world, so an old world ends up with about as many veins as a fresh one.</li>
+  <li>Running it again adds nothing. It is safe to repeat, for example after exploring with an older version.</li>
+  <li>Areas with player buildings or a tombstone, and the areas right next to them, are skipped so nothing lands in your base. Add <code>force</code> to include them.</li>
+  <li>A vein is never placed on top of a rock, a tree, a location or another vein.</li>
+  <li>Veins you already mined out are left alone. They grow back on their own timer.</li>
+</ul>
+</WarfarePage>
