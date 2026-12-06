@@ -6,6 +6,8 @@ group: Essences
 stats:
   weight: 0.5
   stack: 10
+info:
+- 'No longer crafted: essences are made at the Runeforge directly. A cast you still hold can be hardened in the Frost Foundry'
 checks: []
 source:
   sheet: Warfare 2.0
