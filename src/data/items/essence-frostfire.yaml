@@ -1,0 +1,31 @@
+name: Frostfire Essence
+prefab: OrbFrostFire
+mod: warfare
+kind: item
+group: Essences
+stats:
+  weight: 0.5
+  stack: 50
+recipe:
+  yields: 1
+  station: Runeforge
+  level: 1
+  materials:
+  - 'Ashlands Rune: Fury'
+  - 'Ashlands Rune: Guardian'
+  - Glacier Crystal
+  - Ancestral Ember
+  amounts:
+  - 1
+  - 1
+  - 2
+  - 1
+info:
+- Crafted at the Runeforge on the Runes tab (Runes / Essences switch)
+- Vanilla item. With Warfare the Fallen Warrior no longer drops it; it drops 1 to 2 Ancestral Ember instead
+checks: []
+source:
+  sheet: Warfare 2.0
+  row: 5300
+description: An essence of the Fury and Guardian paths. Bound in the gem socket of a Deep North weapon at the Runeforge.
+notes: ''

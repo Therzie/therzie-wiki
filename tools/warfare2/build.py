@@ -30,6 +30,12 @@ WF = "Therzie.Warfare"
 # items Warfare adds outside ItemManager (QuiverPouch/JavelinQuiver, DeepNorthEssences) show up as plain ObjectDB entries
 WF_ODB = ("Quiver", "ThrowingBelt", "Essence", "AncestralEmber")
 CODE = {r["prefab"]: r for r in DUMP if (r["rec"] == "item" and r["mod"] == WF) or (r["rec"] == "odb" and r["prefab"].startswith(WF_ODB))}
+# The two vanilla essences are not in the dump (it only lists what the mods register), but Warfare changes how you get and use
+# them. Same record shape as the own essences, which are runtime clones of these two; weight 0.5 and stack 50 are the values
+# of the vanilla prefabs. The description is the own essences' text with their paths (DeepNorthEssences.cs Defs).
+for _p, _n, _a, _b in (("OrbThunderBlood", "Thunderblood Essence", "Arcane", "Blood"), ("OrbFrostFire", "Frostfire Essence", "Fury", "Guardian")):
+    CODE[_p] = {**CODE["EssenceIronroot_TW"], "prefab": _p, "name": _n,
+                "description": f"An essence of the {_a} and {_b} paths. Bound in the gem socket of a Deep North weapon at the Runeforge."}
 PIECES = {r["prefab"]: r for r in DUMP if r["rec"] == "piece" and r["mod"] == "?"}   # Warfare adds its stations to the Hammer directly
 for r in DUMP:   # English names of every material the game shows in a recipe
     for rc in r.get("recipes") or []:
@@ -196,7 +202,7 @@ def group_of(prefab, r):
     if prefab.startswith("Mead"): return "Potions"
     if prefab.startswith("Rune"): return "Runes"
     if prefab in GEMS: return "Gems"
-    if prefab.startswith(("Essence", "AncestralEmber")): return "Essences"
+    if prefab.startswith(("Essence", "AncestralEmber", "Orb")): return "Essences"
     if prefab.startswith("Mold"): return "Moulds"
     if prefab.endswith("Uncooked_TW"): return "Casts"
     if prefab.startswith("Quiver"): return "Quivers"
@@ -208,7 +214,8 @@ def group_of(prefab, r):
 OTHER_ORDER = ["Materials", "Gems", "Runes", "Essences", "Moulds", "Casts", "Quivers", "Throwing belts", "Capes", "Potions"]
 # Essence recipes exist only in a world (the Runeforge station is needed), so the main menu dump has none: paths from
 # DeepNorthEssences.cs Defs, cost = the Ashlands rune of each path, GlacierPerEssence, 1 Ancestral Ember (Warfare 2.0.0 EA patch 5).
-ESSENCE_PATHS = {"Venomblood": ("Blood", "Hunter"), "Wildfire": ("Fury", "Hunter"), "Runesteel": ("Arcane", "Craft"), "Ironroot": ("Guardian", "Craft")}
+ESSENCE_PATHS = {"EssenceVenomblood_TW": ("Blood", "Hunter"), "EssenceWildfire_TW": ("Fury", "Hunter"), "EssenceRunesteel_TW": ("Arcane", "Craft"),
+                 "EssenceIronroot_TW": ("Guardian", "Craft"), "OrbThunderBlood": ("Arcane", "Blood"), "OrbFrostFire": ("Fury", "Guardian")}
 
 def other_item(prefab, r):
     group = group_of(prefab, r)
@@ -238,11 +245,12 @@ def other_item(prefab, r):
     if group == "Moulds": info.append("From the Ancient Coin Exchange at the Runeforge (Moulds tab)")
     if group == "Essences" and prefab.endswith("Cast_TW"):
         info.append("No longer crafted: essences are made at the Runeforge directly. A cast you still hold can be hardened in the Frost Foundry")
-    elif group == "Essences" and prefab[7:-3] in ESSENCE_PATHS:
-        a, b = ESSENCE_PATHS[prefab[7:-3]]
+    elif prefab in ESSENCE_PATHS:
+        a, b = ESSENCE_PATHS[prefab]
         rec = {"yields": 1, "station": "Runeforge", "level": 1,
                "materials": [f"Ashlands Rune: {a}", f"Ashlands Rune: {b}", "Glacier Crystal", "Ancestral Ember"], "amounts": [1, 1, 2, 1]}
         info.append("Crafted at the Runeforge on the Runes tab (Runes / Essences switch)")
+        if prefab.startswith("Orb"): info.append("Vanilla item. With Warfare the Fallen Warrior no longer drops it; it drops 1 to 2 Ancestral Ember instead")
     if rec: it["recipe"] = rec
     if info: it["info"] = info
     it["checks"] = []

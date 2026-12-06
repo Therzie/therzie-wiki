@@ -15,7 +15,7 @@ const dropNulls = (o: Record<string, number | null>) =>
 const item = z.object({
   // --- sheet ---
   name: z.string().min(1),
-  prefab: opt(z.string().regex(/^[A-Za-z0-9_]+_TW$/, 'Prefab names end in _TW')),
+  prefab: opt(z.string().regex(/^([A-Za-z0-9_]+_TW|OrbThunderBlood|OrbFrostFire)$/, 'Prefab names end in _TW (except the two vanilla essences Warfare changes)')),
   mod: z.enum(MODS.map((m) => m.id) as [string, ...string[]]),
   kind: z.enum(['weapon', 'shield', 'ammo', 'tool', 'armor', 'piece', 'item', 'creature', 'food']).default('weapon'),
   group: z.string(),
