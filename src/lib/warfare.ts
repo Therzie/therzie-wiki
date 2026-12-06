@@ -47,4 +47,6 @@ export const GUIDE: { slug: string; title: string; summary: string; stat?: strin
     summary: 'Draw Rune Power from trophies, carve runes of six paths and bind one infusion into your endgame gear, at level I, II or III.' },
   { slug: 'fletchers-hall', title: "The Fletcher's Hall", rune: 'ᛉ',
     summary: 'Bows, greatbows and crossbows at the Fletcher Table, with tier ammo, quivers and throwing belts.' },
+  { slug: 'world-commands', title: 'Veins in an Existing World', rune: 'ᛃ', stat: '1 command',
+    summary: 'The warfare_veins console command places the new crystal veins in areas you explored before Warfare 2.0, for every biome or one at a time.' },
 ];
