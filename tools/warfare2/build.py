@@ -206,6 +206,9 @@ def group_of(prefab, r):
     return None
 
 OTHER_ORDER = ["Materials", "Gems", "Runes", "Essences", "Moulds", "Casts", "Quivers", "Throwing belts", "Capes", "Potions"]
+# Essence recipes exist only in a world (the Runeforge station is needed), so the main menu dump has none: paths from
+# DeepNorthEssences.cs Defs, cost = the Ashlands rune of each path, GlacierPerEssence, 1 Ancestral Ember (Warfare 2.0.0 EA patch 5).
+ESSENCE_PATHS = {"Venomblood": ("Blood", "Hunter"), "Wildfire": ("Fury", "Hunter"), "Runesteel": ("Arcane", "Craft"), "Ironroot": ("Guardian", "Craft")}
 
 def other_item(prefab, r):
     group = group_of(prefab, r)
@@ -233,6 +236,13 @@ def other_item(prefab, r):
             info.append(f'Brew {CODE[base]["name"]} at the {rec["station"]}, then ferment it in a Fermenter: 6 meads per base')
             rec["station"] = "Fermenter"; rec.pop("level", None); rec["yields"] = 6
     if group == "Moulds": info.append("From the Ancient Coin Exchange at the Runeforge (Moulds tab)")
+    if group == "Essences" and prefab.endswith("Cast_TW"):
+        info.append("No longer crafted: essences are made at the Runeforge directly. A cast you still hold can be hardened in the Frost Foundry")
+    elif group == "Essences" and prefab[7:-3] in ESSENCE_PATHS:
+        a, b = ESSENCE_PATHS[prefab[7:-3]]
+        rec = {"yields": 1, "station": "Runeforge", "level": 1,
+               "materials": [f"Ashlands Rune: {a}", f"Ashlands Rune: {b}", "Glacier Crystal", "Ancestral Ember"], "amounts": [1, 1, 2, 1]}
+        info.append("Crafted at the Runeforge on the Runes tab (Runes / Essences switch)")
     if rec: it["recipe"] = rec
     if info: it["info"] = info
     it["checks"] = []

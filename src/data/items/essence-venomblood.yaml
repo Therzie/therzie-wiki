@@ -6,6 +6,22 @@ group: Essences
 stats:
   weight: 0.5
   stack: 50
+recipe:
+  yields: 1
+  station: Runeforge
+  level: 1
+  materials:
+  - 'Ashlands Rune: Blood'
+  - 'Ashlands Rune: Hunter'
+  - Glacier Crystal
+  - Ancestral Ember
+  amounts:
+  - 1
+  - 1
+  - 2
+  - 1
+info:
+- Crafted at the Runeforge on the Runes tab (Runes / Essences switch)
 checks: []
 source:
   sheet: Warfare 2.0

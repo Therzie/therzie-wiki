@@ -187,6 +187,10 @@ const roleCount = (r: string) => rf.affixes.filter((a) => a.roles.includes(r)).l
     </table>
     <h3>Deep North essences</h3>
     <p>Deep North weapons take an essence in the same slot instead of a gem. Each essence belongs to two paths.</p>
+    <p>
+      Essences are crafted at the Runeforge itself: open the Runes tab and switch from Runes to Essences. An essence costs the
+      Ashlands rune of each of its two paths, 2 Glacier Crystal and 1 Ancestral Ember.
+    </p>
     <div class="rf-gems not-content">
       {rf.gems.filter((g) => g.id.startsWith('E:')).map((g) => (
         <article class="rf-gem" style={`--c:${g.hex}`}>
@@ -197,6 +201,7 @@ const roleCount = (r: string) => rf.affixes.filter((a) => a.roles.includes(r)).l
     </div>
 
     <div class="notes">
+      <p><strong>❔ Guide in the window.</strong> The ? button at the top of the Runeforge window opens a step by step guide: Hugin and Munin walk you through every tab, in all 13 languages.</p>
       <p><strong>⚙️ Yours to switch off.</strong> Prefer a different enchanting mod? The Runeforge can be turned off completely in the config.</p>
       <p><strong>🤝 Plays nice with Epic Loot and Jewelcrafting.</strong> Running either mod? Warfare detects it and switches off any infusion that would duplicate one of their effects, so you never stack the same bonus twice.</p>
     </div>
