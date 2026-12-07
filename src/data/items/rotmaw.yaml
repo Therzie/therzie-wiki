@@ -6,10 +6,10 @@ group: Creatures
 creature:
   health: 190
   resist:
-    blunt: weak
+    blunt: normal
     slash: normal
     pierce: resistant
-    fire: weak
+    fire: normal
     poison: immune
     lightning: normal
     spirit: weak
@@ -26,6 +26,8 @@ drops:
   chance: 40% (1-2)
 - from: Withered Bone
   chance: 35% (1-2)
+- from: Rotten Meat
+  chance: 50% (1-2)
 - from: Rotmaw Trophy
   chance: 18%
 biome: Swamp

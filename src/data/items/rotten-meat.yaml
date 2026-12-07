@@ -1,0 +1,16 @@
+name: Rotten Meat
+prefab: RottenMeat_TW
+mod: monstrum
+kind: food
+group: Food
+effect: 'You don''t feel so well and can''t hold your food down.; Health regen: -100%; Stamina regen: -100%; Movement speed: -50%; Duration (s): 15'
+stats:
+  weight: 0.5
+  stack: 20
+description: Flies love it. Your stomach does not. Purify it in a cauldron first.
+biome: Swamp
+checks: []
+source:
+  sheet: Monstrum 1.7
+  row: 33
+notes: ''

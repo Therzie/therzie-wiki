@@ -1,0 +1,26 @@
+name: Swamp Mount Treat
+prefab: PetTreatSwamp_TW
+mod: monstrum
+kind: food
+group: Food
+effect: Your mount is eating its treat. You cannot feed another one until this runs out.
+stats:
+  weight: 0.3
+  stack: 20
+description: 'Feed it to your mount while riding: restores 20% of its stamina over 15 seconds. 3 minute cooldown.'
+recipe:
+  yields: 2
+  station: Cauldron
+  level: 1
+  materials:
+  - Purified Swamp Meat
+  - Turnip
+  amounts:
+  - 1
+  - 1
+biome: Swamp
+checks: []
+source:
+  sheet: Monstrum 1.7
+  row: 31
+notes: ''

@@ -28,7 +28,7 @@ drops, mats, aff = (load(n) for n in ["drops.json", "materials.json", "affixes.j
 DUMP = [json.loads(l) for l in open(os.path.join(ROOT, "tools", "codedump", "dump.jsonl"), encoding="utf-8")]
 WF = "Therzie.Warfare"
 # items Warfare adds outside ItemManager (QuiverPouch/JavelinQuiver, DeepNorthEssences) show up as plain ObjectDB entries
-WF_ODB = ("Quiver", "ThrowingBelt", "Essence", "AncestralEmber")
+WF_ODB = ("Quiver", "ThrowingBelt", "Essence", "AncestralEmber", "Scythe")   # scythes: runtime clones of the tier battleaxes (Scythes/ScytheMod.cs)
 CODE = {r["prefab"]: r for r in DUMP if (r["rec"] == "item" and r["mod"] == WF) or (r["rec"] == "odb" and r["prefab"].startswith(WF_ODB))}
 # The two vanilla essences are not in the dump (it only lists what the mods register), but Warfare changes how you get and use
 # them. Same record shape as the own essences, which are runtime clones of these two; weight 0.5 and stack 50 are the values
@@ -75,6 +75,10 @@ def as_recipe(r):
 stats = {p: as_stats(r) for p, r in CODE.items()}
 recipes = {p: rc for p, r in CODE.items() if (rc := as_recipe(r))}
 names = {p: {"name": r["name"], "description": r["description"]} for p, r in CODE.items()}
+# Scythe recipes are built in a world only (ScytheMod.AddRecipe needs ZNetScene), so the menu dump has none: copied from
+# ScytheMod.cs Recipes by _claude_tmp/wiki_scythes/scythe_recipes.py (Warfare 2.0, 2026-12-07)
+for _p, _r in json.load(open(os.path.join(ROOT, "tools", "warfare2", "scythe-recipes.json"), encoding="utf-8")).items():
+    if _p in CODE: recipes[_p] = _r   # the menu ObjectDB carries a placeholder recipe; ScytheMod.AddRecipe replaces it in a world
 
 def mat(p):
     if p in mats: return mats[p]
@@ -85,7 +89,7 @@ def mat(p):
 TYPE_RULES = [
     ("DualKnife", "Dual knives", "Dual"), ("DualSword", "Dual swords", "Dual"), ("DualAxe", "Dual axes", "Dual"),
     ("DualMace", "Dual maces", "Dual"), ("ThrowAxe", "Throwing axes", "One handed"), ("Javelin", "Javelins", "One handed"),
-    ("Bomb", "Bombs", "One handed"), ("Battleaxe", "Battleaxes", None), ("Battlehammer", "Battlehammers", None),
+    ("Bomb", "Bombs", "One handed"), ("Battleaxe", "Battleaxes", None), ("Scythe", "Scythes", "Two handed"), ("Battlehammer", "Battlehammers", None),
     ("Greatbow", "Greatbows", "Two handed"), ("Greatclub", "Greatclubs", None), ("Crossbow", "Crossbows", "Two handed"),
     ("Bastard", "Bastard swords", None), ("Claymore", "Claymores", None), ("Sword", "Swords", None), ("Knife", "Knives", None),
     ("Axe", "Axes", None), ("Sledge", "Sledges", None), ("Mace", "Maces", None), ("Atgeir", "Atgeirs", None),
@@ -107,7 +111,8 @@ SKILL = {1: "Swords", 2: "Knives", 3: "Clubs", 4: "Polearms", 5: "Spears", 6: "B
          12: "Pickaxes", 14: "Crossbows"}
 GROUP_ORDER = ["Swords", "Dual swords", "Bastard swords", "Claymores", "Knives", "Dual knives", "Axes", "Dual axes", "Battleaxes",
                "Maces", "Dual maces", "Sledges", "Battlehammers", "Greatclubs", "Atgeirs", "Lances", "Spears", "Warpikes", "Tridents",
-               "Fists", "Throwing axes", "Javelins", "Bombs", "Bows", "Greatbows", "Crossbows", "Arrows", "Bolts", "Shields", "Pickaxes"]
+               "Fists", "Throwing axes", "Javelins", "Bombs", "Bows", "Greatbows", "Crossbows", "Arrows", "Bolts", "Shields", "Pickaxes",
+               "Scythes"]   # last: new in 2.0, keeps the row numbers of the other groups
 TIER_ORDER = list(TIER_BIOME)
 DAMAGES = ["blunt", "slash", "pierce", "chop", "pickaxe", "fire", "frost", "lightning", "poison", "spirit"]
 ITEM_TYPE = {3: "One handed", 14: "Two handed", 22: "Two handed", 4: "Two handed", 5: "Shield", 9: "Ammo", 19: "Tool"}
@@ -296,7 +301,7 @@ for prefab, s in sorted(stats.items()):
     dmg = {t: num(s[f"m_damages.m_{t}"]) for t in DAMAGES if s.get(f"m_damages.m_{t}")}
     per = {t: s.get(f"m_damagesPerLevel.m_{t}", 0) for t in dmg}
     it = {"name": names[prefab]["name"], "prefab": prefab, "mod": "warfare", "kind": kind, "group": group}
-    sk = SKILL.get(s.get("m_skillType"))
+    sk = "Scythes" if group == "Scythes" else SKILL.get(s.get("m_skillType"))   # own skill, its id is a hash
     if sk and kind != "shield": it["skill"] = sk
     if tier: it["tier"] = tier
     if dmg: it["damage"] = dmg

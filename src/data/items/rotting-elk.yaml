@@ -22,8 +22,8 @@ drops:
   chance: 100%
 - from: Guck
   chance: 30%
-- from: Rotten Elk Meat
-  chance: 25%
+- from: Rotten Meat
+  chance: 50%
 - from: Rotting Elk Trophy
   chance: 18%
 biome: Swamp

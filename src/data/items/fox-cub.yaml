@@ -15,7 +15,7 @@ creature:
     spirit: immune
     frost: normal
 info:
-- Young of the Fox
+- Young of the Snarler
 biome: Meadows
 checks: []
 source:

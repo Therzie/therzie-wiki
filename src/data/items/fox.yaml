@@ -1,4 +1,4 @@
-name: Fox
+name: Snarler
 prefab: Fox_TW
 mod: monstrum
 kind: creature
@@ -24,7 +24,7 @@ drops:
   chance: 100%
 - from: Fox Pelt
   chance: 100%
-- from: Fox Trophy
+- from: Snarler Trophy
   chance: 22%
 info:
 - Tameable; eats Neck Tail, Raw Bear Steak, Raw Fish, Deer Meat, Boar Meat

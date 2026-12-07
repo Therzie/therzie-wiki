@@ -1,0 +1,43 @@
+name: Blood Thirster
+prefab: ScytheBloodthirst_TW
+mod: monstrum
+kind: weapon
+group: Boss weapons
+damage:
+  slash: 81
+damage_max:
+  slash: 105
+stats:
+  hands: Two handed
+  stamina: 14 / 19
+  durability: 200 (+62 per level)
+  weight: 2.5
+  max_level: 4
+skill: Scythes
+description: A cursed scythe of dark steel, its blade set in a living skull. It drinks the blood of its foes and reaps them where they stand.
+recipe:
+  yields: 1
+  station: Forge
+  level: 2
+  materials: []
+  amounts: []
+  upgrade:
+  - Iron
+  - Bloodbag
+  - Chain
+  - Rotting Elk Trophy (level 3)
+  - Vrykolathas Trophy (level 4)
+  upgrade_amounts:
+  - 18
+  - 6
+  - 2
+  - 1
+  - 1
+info:
+- 'Upgrade only: drops from its boss. The server config "Boss weapons craftable" (Off by default) makes it craftable; with Warfare, Warfare''s own "Boss weapons craftable" turned On makes it craftable too.'
+biome: Swamp
+checks: []
+source:
+  sheet: Monstrum 1.7
+  row: 63
+notes: ''

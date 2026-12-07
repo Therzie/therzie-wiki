@@ -1,0 +1,560 @@
+{
+ "ScytheBone_TW": {
+  "station": "Workbench",
+  "level": 2,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "BoneFragments",
+    "amount": 17
+   },
+   {
+    "item": "RoundLog",
+    "amount": 10
+   },
+   {
+    "item": "LeatherScraps",
+    "amount": 4
+   }
+  ],
+  "per_level": [
+   {
+    "item": "BoneFragments",
+    "amount": 4
+   },
+   {
+    "item": "LeatherScraps",
+    "amount": 2
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophyBlackBear_TW",
+    "amount": 1,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheBronze_TW": {
+  "station": "Forge",
+  "level": 1,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "Bronze",
+    "amount": 16
+   },
+   {
+    "item": "FineWood",
+    "amount": 10
+   },
+   {
+    "item": "DeerHide",
+    "amount": 3
+   }
+  ],
+  "per_level": [
+   {
+    "item": "Bronze",
+    "amount": 4
+   },
+   {
+    "item": "DeerHide",
+    "amount": 1
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophyBjorn",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "TrophyBlackBear_TW",
+    "amount": 1,
+    "quality": 4
+   },
+   {
+    "item": "RazorbackLeather_TW",
+    "amount": 3,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheChitin_TW": {
+  "station": "Forge",
+  "level": 1,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "Chitin",
+    "amount": 17
+   },
+   {
+    "item": "Bronze",
+    "amount": 9
+   },
+   {
+    "item": "FineWood",
+    "amount": 10
+   }
+  ],
+  "per_level": [
+   {
+    "item": "Chitin",
+    "amount": 4
+   },
+   {
+    "item": "Bronze",
+    "amount": 4
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophySerpent",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "TrophyShark_TW",
+    "amount": 1,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheIron_TW": {
+  "station": "Forge",
+  "level": 2,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "Iron",
+    "amount": 30
+   },
+   {
+    "item": "ElderBark",
+    "amount": 15
+   },
+   {
+    "item": "Guck",
+    "amount": 4
+   }
+  ],
+  "per_level": [
+   {
+    "item": "Iron",
+    "amount": 7
+   },
+   {
+    "item": "Guck",
+    "amount": 2
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophyRottingElk_TW",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "TrophyRotmaw_TW",
+    "amount": 1,
+    "quality": 4
+   },
+   {
+    "item": "RottenPelt_TW",
+    "amount": 4,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheSilver_TW": {
+  "station": "Forge",
+  "level": 3,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "Silver",
+    "amount": 23
+   },
+   {
+    "item": "Iron",
+    "amount": 12
+   },
+   {
+    "item": "WolfPelt",
+    "amount": 4
+   },
+   {
+    "item": "WolfFang",
+    "amount": 3
+   }
+  ],
+  "per_level": [
+   {
+    "item": "Silver",
+    "amount": 6
+   },
+   {
+    "item": "Iron",
+    "amount": 6
+   },
+   {
+    "item": "WolfPelt",
+    "amount": 2
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophyHatchling",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "TrophyGrizzlyBear_TW",
+    "amount": 1,
+    "quality": 4
+   },
+   {
+    "item": "GrizzlyBearPelt_TW",
+    "amount": 2,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheCrystal_TW": {
+  "station": "Forge",
+  "level": 3,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "PristineCrystal_TW",
+    "amount": 14
+   },
+   {
+    "item": "Silver",
+    "amount": 8
+   },
+   {
+    "item": "WolfClaw",
+    "amount": 3
+   },
+   {
+    "item": "WolfHairBundle",
+    "amount": 3
+   }
+  ],
+  "per_level": [
+   {
+    "item": "PristineCrystal_TW",
+    "amount": 4
+   },
+   {
+    "item": "Silver",
+    "amount": 4
+   },
+   {
+    "item": "WolfHairBundle",
+    "amount": 2
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophyWolf",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "TrophyObsidianGolem_TW",
+    "amount": 1,
+    "quality": 4
+   },
+   {
+    "item": "Obsidian",
+    "amount": 6,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheBlackmetal_TW": {
+  "station": "Forge",
+  "level": 4,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "BlackMetal",
+    "amount": 37
+   },
+   {
+    "item": "Iron",
+    "amount": 18
+   },
+   {
+    "item": "FineWood",
+    "amount": 10
+   },
+   {
+    "item": "LoxPelt",
+    "amount": 3
+   }
+  ],
+  "per_level": [
+   {
+    "item": "BlackMetal",
+    "amount": 9
+   },
+   {
+    "item": "Iron",
+    "amount": 9
+   },
+   {
+    "item": "LoxPelt",
+    "amount": 2
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophyGoblin",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "TrophyProwler_TW",
+    "amount": 1,
+    "quality": 4
+   },
+   {
+    "item": "ProwlerFang_TW",
+    "amount": 4,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheCarapace_TW": {
+  "station": "Black Forge",
+  "level": 1,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "Carapace",
+    "amount": 22
+   },
+   {
+    "item": "Iron",
+    "amount": 11
+   },
+   {
+    "item": "JuteBlack_TW",
+    "amount": 3
+   },
+   {
+    "item": "Mandible",
+    "amount": 3
+   }
+  ],
+  "per_level": [
+   {
+    "item": "Carapace",
+    "amount": 5
+   },
+   {
+    "item": "Iron",
+    "amount": 5
+   },
+   {
+    "item": "JuteBlack_TW",
+    "amount": 1
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophyTick",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "TrophySeeker",
+    "amount": 1,
+    "quality": 4
+   },
+   {
+    "item": "DarkCrystal_TW",
+    "amount": 3,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheDvergr_TW": {
+  "station": "Black Forge",
+  "level": 2,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "Eitr",
+    "amount": 22
+   },
+   {
+    "item": "DarkCrystal_TW",
+    "amount": 10
+   },
+   {
+    "item": "BlackMetal",
+    "amount": 14
+   },
+   {
+    "item": "YggdrasilWood",
+    "amount": 12
+   }
+  ],
+  "per_level": [
+   {
+    "item": "Eitr",
+    "amount": 5
+   },
+   {
+    "item": "DarkCrystal_TW",
+    "amount": 5
+   },
+   {
+    "item": "BlackMetal",
+    "amount": 7
+   },
+   {
+    "item": "YggdrasilWood",
+    "amount": 3
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophySeeker",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "TrophyGjall",
+    "amount": 1,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheFlametal_TW": {
+  "station": "Black Forge",
+  "level": 3,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "FlametalNew",
+    "amount": 54
+   },
+   {
+    "item": "CharredBone",
+    "amount": 27
+   },
+   {
+    "item": "AskHide",
+    "amount": 3
+   },
+   {
+    "item": "Blackwood",
+    "amount": 10
+   }
+  ],
+  "per_level": [
+   {
+    "item": "FlametalNew",
+    "amount": 13
+   },
+   {
+    "item": "AskHide",
+    "amount": 2
+   },
+   {
+    "item": "SulfurStone",
+    "amount": 2
+   }
+  ],
+  "extra": [
+   {
+    "item": "TrophyAsksvin",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "TrophyMorgen",
+    "amount": 1,
+    "quality": 4
+   },
+   {
+    "item": "VolcanicCrystal_TW",
+    "amount": 6,
+    "quality": 4
+   }
+  ]
+ },
+ "ScytheNord_TW": {
+  "station": "Black Forge",
+  "level": 4,
+  "amount": 1,
+  "craft": [
+   {
+    "item": "Gold",
+    "amount": 56
+   },
+   {
+    "item": "Frostwood",
+    "amount": 28
+   },
+   {
+    "item": "ElakingHairBundle",
+    "amount": 4
+   }
+  ],
+  "per_level": [
+   {
+    "item": "Gold",
+    "amount": 14
+   },
+   {
+    "item": "ElakingHairBundle",
+    "amount": 1
+   }
+  ],
+  "extra": [
+   {
+    "item": "FrozenFuel",
+    "amount": 3,
+    "quality": 2
+   },
+   {
+    "item": "TrophyFrozenSoul_TW",
+    "amount": 1,
+    "quality": 3
+   },
+   {
+    "item": "FrozenFuel",
+    "amount": 5,
+    "quality": 3
+   },
+   {
+    "item": "TrophyBearDeepNorth_TW",
+    "amount": 1,
+    "quality": 4
+   },
+   {
+    "item": "FrozenFuel",
+    "amount": 6,
+    "quality": 4
+   },
+   {
+    "item": "FrostCore",
+    "amount": 1,
+    "quality": 4
+   },
+   {
+    "item": "GlacierCrystal_TW",
+    "amount": 6,
+    "quality": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+name: Dwarven Scythe
+prefab: ScytheDvergr_TW
+mod: warfare
+kind: weapon
+group: Scythes
+skill: Scythes
+tier: Dvergr
+damage:
+  slash: 93
+  lightning: 20
+damage_max:
+  slash: 117
+stats:
+  hands: Two handed
+  block_armor: 44
+  block_force: 70
+  knockback: 70
+  backstab: x3
+  durability: 275 (+125 per level)
+  stamina: 20 / 26
+  movement: -10%
+  weight: 2.5
+  max_level: 4
+recipe:
+  yields: 1
+  station: Black Forge
+  level: 2
+  materials:
+  - Refined Eitr
+  - Dark Crystal
+  - Black Metal
+  - Yggdrasil Wood
+  amounts:
+  - 22
+  - 10
+  - 14
+  - 12
+  upgrade:
+  - Refined Eitr
+  - Dark Crystal
+  - Black Metal
+  - Yggdrasil Wood
+  - Seeker Trophy (level 3)
+  - Gjall Trophy (level 4)
+  upgrade_amounts:
+  - 5
+  - 5
+  - 7
+  - 3
+  - 1
+  - 1
+checks: []
+source:
+  sheet: Warfare 2.0
+  row: 3110
+biome: Mistlands
+description: A long two-handed scythe. Its sweeps leave Death Tolls on the enemy; hold the secondary to charge a spin that reaps them.
+notes: ''

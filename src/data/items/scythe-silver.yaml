@@ -1,0 +1,58 @@
+name: Silver Scythe
+prefab: ScytheSilver_TW
+mod: warfare
+kind: weapon
+group: Scythes
+skill: Scythes
+tier: Silver
+damage:
+  slash: 81
+  spirit: 18
+damage_max:
+  slash: 105
+stats:
+  hands: Two handed
+  block_armor: 34
+  block_force: 70
+  knockback: 70
+  backstab: x3
+  durability: 200 (+62 per level)
+  stamina: 16 / 21
+  movement: -10%
+  weight: 2.5
+  max_level: 4
+recipe:
+  yields: 1
+  station: Forge
+  level: 3
+  materials:
+  - Silver
+  - Iron
+  - Wolf Pelt
+  - Wolf Fang
+  amounts:
+  - 23
+  - 12
+  - 4
+  - 3
+  upgrade:
+  - Silver
+  - Iron
+  - Wolf Pelt
+  - Drake Trophy (level 3)
+  - Grizzly Bear Trophy (level 4)
+  - Grizzly Pelt (level 4)
+  upgrade_amounts:
+  - 6
+  - 6
+  - 2
+  - 1
+  - 1
+  - 2
+checks: []
+source:
+  sheet: Warfare 2.0
+  row: 3106
+biome: Mountains
+description: A long two-handed scythe. Its sweeps leave Death Tolls on the enemy; hold the secondary to charge a spin that reaps them.
+notes: ''

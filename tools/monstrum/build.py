@@ -33,7 +33,7 @@ RES = {"Normal": "normal", "Weak": "weak", "VeryWeak": "very weak", "Resistant":
 RES_TYPES = ["blunt", "slash", "pierce", "fire", "poison", "lightning", "spirit", "frost"]
 # summons and young: shown with the creature they belong to (registration order in MonstrumPlugin.cs, log monstrum2-audit-2026-11-27)
 # boss weapons: dropped by their boss, recipe only for upgrading and repairing (Util/BossWeaponRecipes.cs in Monstrum)
-BOSS_WEAPONS = {"DualKnifeViper_TW", "DualAxeDemonic_TW", "ClaymoreBloodthirst_TW"}
+BOSS_WEAPONS = {"DualKnifeViper_TW", "DualAxeDemonic_TW", "ScytheBloodthirst_TW"}   # the Blood Thirster is a scythe since Monstrum 1.7 (was ClaymoreBloodthirst_TW)
 SUMMON_OF = {"BurningHunger_TW": "BossSvalt_TW", "DamnedOne_TW": "BossVrykolathas_TW", "GDAncientShaman_rootspawn_TW": "GDAncientShaman_TW"}
 CUB_OF = {"FoxCub_TW": "Fox_TW", "RazorbackPiggy_TW": "Razorback_TW", "BlackBearCub_TW": "BlackBear_TW", "GrizzlyBearCub_TW": "GrizzlyBear_TW",
           "ProwlerCub_TW": "Prowler_TW", "BearDeepNorthCub_TW": "BearDeepNorth_TW"}
@@ -146,10 +146,13 @@ for prefab, r in ITEMS_IN.items():
         st["weight"] = num(r["weight"])
         if mq > 1: st["max_level"] = mq
         it["stats"] = st
-        if r.get("skill") in ("Swords", "Knives", "Axes", "Clubs", "Polearms", "Spears"): it["skill"] = r["skill"]
+        if prefab.startswith("Scythe"): it["skill"] = "Scythes"   # Warfare dresses it as a scythe (own skill, id is a hash)
+        elif r.get("skill") in ("Swords", "Knives", "Axes", "Clubs", "Polearms", "Spears"): it["skill"] = r["skill"]
     else:
-        group = "Saddles" if prefab.startswith("Saddle") else "Trophies" if t == "Trophy" else "Materials"
-        it = {"name": r["name"], "prefab": prefab, "mod": "monstrum", "kind": "item", "group": group}
+        group = "Saddles" if prefab.startswith("Saddle") else "Trophies" if t == "Trophy" else "Food" if t == "Consumable" else "Materials"
+        it = {"name": r["name"], "prefab": prefab, "mod": "monstrum", "kind": "food" if group == "Food" else "item", "group": group}
+        se = (r.get("consumeSE") or {}).get("tooltip")   # Rotten Meat (puke), Swamp Mount Treat: no food values, an effect instead
+        if se: it["effect"] = "; ".join(x.strip() for x in re.sub(r"</?color[^>]*>", "", se).split(chr(10)) if x.strip()).replace("Effect duration: ", "Duration (s): ")
         st = {"weight": num(r["weight"])}
         if r["maxStack"] > 1: st["stack"] = r["maxStack"]
         it["stats"] = st
@@ -160,13 +163,21 @@ for prefab, r in ITEMS_IN.items():
                "amounts": [1, 6, 6, 4]}
     if rec: it["recipe"] = rec
     if prefab in BOSS_WEAPONS:
-        it["info"] = ["Upgrade only: drops from its boss. The server config \"Boss weapons craftable\" (Off by default) makes it craftable."]
+        it["info"] = ["Upgrade only: drops from its boss. The server config \"Boss weapons craftable\" (Off by default) makes it craftable; "
+                      "with Warfare, Warfare's own \"Boss weapons craftable\" turned On makes it craftable too."]
     src = dropped_by.get(r["name"].strip())
     users = [c for c, d in CREATURES.items() if d.get("saddle") == prefab]
     if src: it["_biome"] = out[src].get("_biome") or spawn_biome.get(src) or BOSS_BIOME.get(src)
     elif users: it["_biome"] = spawn_biome.get(users[0])
     if users: it["info"] = [f'Saddle for the {CREATURES[u]["name"]}' for u in users]
     out[prefab] = it
+
+# food cooked from another Monstrum item (Purified Swamp Meat, Swamp Mount Treat): the biome of that ingredient
+by_name = {it["name"].strip(): it for it in out.values()}
+for _ in range(2):
+    for it in out.values():
+        if it["kind"] == "food" and not it.get("_biome") and it.get("recipe"):
+            it["_biome"] = next((by_name[m].get("_biome") for m in it["recipe"].get("materials", []) if m in by_name and by_name[m].get("_biome")), None)
 
 report = {"new": [], "updated": [], "removed": [], "kept": []}
 claimed = {}   # files of other mods with a prefab Monstrum registers (Fox Pelt was listed under Warfare)
