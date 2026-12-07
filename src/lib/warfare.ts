@@ -11,6 +11,7 @@ export const arsenal: [string, [string, boolean][]][] = [
   ['Swords', [['Swords', false], ['Dual swords', false], ['Bastard swords', true], ['Claymores', false]]],
   ['Knives', [['Knives', false], ['Dual knives', false]]],
   ['Axes', [['Axes', false], ['Dual axes', false], ['Battleaxes', false]]],
+  ['Scythes', [['Scythes', true]]],
   ['Clubs', [['Maces', false], ['Dual maces', false], ['Sledges', false], ['Battlehammers', true], ['Greatclubs', true]]],
   ['Polearms', [['Atgeirs', false], ['Lances', true]]],
   ['Spears', [['Spears', false], ['Warpikes', true], ['Tridents', true]]],
