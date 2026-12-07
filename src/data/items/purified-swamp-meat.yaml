@@ -1,0 +1,29 @@
+name: Purified Swamp Meat
+prefab: PurifiedSwampMeat_TW
+mod: monstrum
+kind: food
+group: Food
+food:
+  health: 30
+  stamina: 10
+  eitr: 0
+stats:
+  duration: 15 min
+  healing: 2 hp/tick
+description: Boiled clean of the rot. Edible, but best used for mount treats.
+recipe:
+  yields: 1
+  station: Cauldron
+  level: 1
+  materials:
+  - Rotten Meat
+  - Thistle
+  amounts:
+  - 2
+  - 1
+biome: Swamp
+checks: []
+source:
+  sheet: Monstrum 1.7
+  row: 32
+notes: ''

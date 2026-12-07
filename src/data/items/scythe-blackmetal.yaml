@@ -1,0 +1,57 @@
+name: Blackmetal Scythe
+prefab: ScytheBlackmetal_TW
+mod: warfare
+kind: weapon
+group: Scythes
+skill: Scythes
+tier: Blackmetal
+damage:
+  slash: 99
+damage_max:
+  slash: 123
+stats:
+  hands: Two handed
+  block_armor: 38
+  block_force: 70
+  knockback: 70
+  backstab: x3
+  durability: 200 (+62 per level)
+  stamina: 18 / 24
+  movement: -10%
+  weight: 2.5
+  max_level: 4
+recipe:
+  yields: 1
+  station: Forge
+  level: 4
+  materials:
+  - Black Metal
+  - Iron
+  - Finewood
+  - Lox Pelt
+  amounts:
+  - 37
+  - 18
+  - 10
+  - 3
+  upgrade:
+  - Black Metal
+  - Iron
+  - Lox Pelt
+  - Fuling Trophy (level 3)
+  - Prowler Trophy (level 4)
+  - Prowler Fang (level 4)
+  upgrade_amounts:
+  - 9
+  - 9
+  - 2
+  - 1
+  - 1
+  - 4
+checks: []
+source:
+  sheet: Warfare 2.0
+  row: 3108
+biome: Plains
+description: A long two-handed scythe. Its sweeps leave Death Tolls on the enemy; hold the secondary to charge a spin that reaps them.
+notes: ''

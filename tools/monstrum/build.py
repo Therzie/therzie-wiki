@@ -149,8 +149,10 @@ for prefab, r in ITEMS_IN.items():
         if prefab.startswith("Scythe"): it["skill"] = "Scythes"   # Warfare dresses it as a scythe (own skill, id is a hash)
         elif r.get("skill") in ("Swords", "Knives", "Axes", "Clubs", "Polearms", "Spears"): it["skill"] = r["skill"]
     else:
-        group = "Saddles" if prefab.startswith("Saddle") else "Trophies" if t == "Trophy" else "Materials"
-        it = {"name": r["name"], "prefab": prefab, "mod": "monstrum", "kind": "item", "group": group}
+        group = "Saddles" if prefab.startswith("Saddle") else "Trophies" if t == "Trophy" else "Food" if t == "Consumable" else "Materials"
+        it = {"name": r["name"], "prefab": prefab, "mod": "monstrum", "kind": "food" if group == "Food" else "item", "group": group}
+        se = (r.get("consumeSE") or {}).get("tooltip")   # Rotten Meat (puke), Swamp Mount Treat: no food values, an effect instead
+        if se: it["effect"] = "; ".join(x.strip() for x in re.sub(r"</?color[^>]*>", "", se).split(chr(10)) if x.strip()).replace("Effect duration: ", "Duration (s): ")
         st = {"weight": num(r["weight"])}
         if r["maxStack"] > 1: st["stack"] = r["maxStack"]
         it["stats"] = st
@@ -169,6 +171,13 @@ for prefab, r in ITEMS_IN.items():
     elif users: it["_biome"] = spawn_biome.get(users[0])
     if users: it["info"] = [f'Saddle for the {CREATURES[u]["name"]}' for u in users]
     out[prefab] = it
+
+# food cooked from another Monstrum item (Purified Swamp Meat, Swamp Mount Treat): the biome of that ingredient
+by_name = {it["name"].strip(): it for it in out.values()}
+for _ in range(2):
+    for it in out.values():
+        if it["kind"] == "food" and not it.get("_biome") and it.get("recipe"):
+            it["_biome"] = next((by_name[m].get("_biome") for m in it["recipe"].get("materials", []) if m in by_name and by_name[m].get("_biome")), None)
 
 report = {"new": [], "updated": [], "removed": [], "kept": []}
 claimed = {}   # files of other mods with a prefab Monstrum registers (Fox Pelt was listed under Warfare)

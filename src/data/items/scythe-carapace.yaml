@@ -1,0 +1,57 @@
+name: Carapace Scythe
+prefab: ScytheCarapace_TW
+mod: warfare
+kind: weapon
+group: Scythes
+skill: Scythes
+tier: Carapace
+damage:
+  slash: 108
+damage_max:
+  slash: 132
+stats:
+  hands: Two handed
+  block_armor: 40
+  block_force: 70
+  knockback: 70
+  backstab: x3
+  durability: 275 (+125 per level)
+  stamina: 20 / 26
+  movement: -10%
+  weight: 2.5
+  max_level: 4
+recipe:
+  yields: 1
+  station: Black Forge
+  level: 1
+  materials:
+  - Carapace
+  - Iron
+  - Black Jute
+  - Mandible
+  amounts:
+  - 22
+  - 11
+  - 3
+  - 3
+  upgrade:
+  - Carapace
+  - Iron
+  - Black Jute
+  - Tick Trophy (level 3)
+  - Seeker Trophy (level 4)
+  - Dark Crystal (level 4)
+  upgrade_amounts:
+  - 5
+  - 5
+  - 1
+  - 1
+  - 1
+  - 3
+checks: []
+source:
+  sheet: Warfare 2.0
+  row: 3109
+biome: Mistlands
+description: A long two-handed scythe. Its sweeps leave Death Tolls on the enemy; hold the secondary to charge a spin that reaps them.
+notes: ''

@@ -78,7 +78,7 @@ names = {p: {"name": r["name"], "description": r["description"]} for p, r in COD
 # Scythe recipes are built in a world only (ScytheMod.AddRecipe needs ZNetScene), so the menu dump has none: copied from
 # ScytheMod.cs Recipes by _claude_tmp/wiki_scythes/scythe_recipes.py (Warfare 2.0, 2026-12-07)
 for _p, _r in json.load(open(os.path.join(ROOT, "tools", "warfare2", "scythe-recipes.json"), encoding="utf-8")).items():
-    if _p in CODE: recipes.setdefault(_p, _r)
+    if _p in CODE: recipes[_p] = _r   # the menu ObjectDB carries a placeholder recipe; ScytheMod.AddRecipe replaces it in a world
 
 def mat(p):
     if p in mats: return mats[p]

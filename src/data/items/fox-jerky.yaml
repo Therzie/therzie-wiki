@@ -21,6 +21,7 @@ recipe:
   amounts:
   - 1
   - 1
+biome: Meadows
 checks: []
 source:
   sheet: M.Food

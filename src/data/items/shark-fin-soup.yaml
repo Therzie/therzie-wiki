@@ -23,6 +23,7 @@ recipe:
   - 1
   - 2
   - 3
+biome: Ocean
 checks: []
 source:
   sheet: M.Food

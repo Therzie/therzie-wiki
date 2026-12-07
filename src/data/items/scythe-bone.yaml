@@ -1,0 +1,49 @@
+name: Bone Scythe
+prefab: ScytheBone_TW
+mod: warfare
+kind: weapon
+group: Scythes
+skill: Scythes
+tier: Bone
+damage:
+  slash: 30
+damage_max:
+  slash: 54
+stats:
+  hands: Two handed
+  block_armor: 11
+  block_force: 70
+  knockback: 70
+  backstab: x3
+  durability: 200 (+62 per level)
+  stamina: 12 / 15
+  movement: -10%
+  weight: 2.5
+  max_level: 4
+recipe:
+  yields: 1
+  station: Workbench
+  level: 2
+  materials:
+  - Bone Fragments
+  - Corewood
+  - Leather Scraps
+  amounts:
+  - 17
+  - 10
+  - 4
+  upgrade:
+  - Bone Fragments
+  - Leather Scraps
+  - Black Bear Trophy (level 4)
+  upgrade_amounts:
+  - 4
+  - 2
+  - 1
+checks: []
+source:
+  sheet: Warfare 2.0
+  row: 3102
+biome: Black Forest
+description: A long two-handed scythe. Its sweeps leave Death Tolls on the enemy; hold the secondary to charge a spin that reaps them.
+notes: ''

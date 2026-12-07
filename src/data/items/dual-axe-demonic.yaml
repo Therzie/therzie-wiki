@@ -38,10 +38,10 @@ recipe:
   - 1
   - 1
 info:
-- 'Upgrade only: drops from its boss. The server config "Boss weapons craftable" (Off by default) makes it craftable.'
+- 'Upgrade only: drops from its boss. The server config "Boss weapons craftable" (Off by default) makes it craftable; with Warfare, Warfare''s own "Boss weapons craftable" turned On makes it craftable too.'
 biome: Black Forest
 checks: []
 source:
   sheet: Monstrum 1.7
-  row: 59
+  row: 61
 notes: ''
