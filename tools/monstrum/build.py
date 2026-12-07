@@ -19,7 +19,10 @@ MOD = "Therzie.Monstrum"
 EDITORIAL = ["biome", "biome_guessed", "description", "notes", "tips", "hidden"]
 DUMP = [json.loads(l) for l in open(os.path.join(ROOT, "tools", "codedump", "dump.jsonl"), encoding="utf-8")]
 
-ITEMS_IN = {r["prefab"]: r for r in DUMP if r["rec"] == "item" and r["mod"] == MOD}
+# still registered so old inventories keep it, but replaced in game (Tjeb 2026-12-07: "Rotten Elk Meat moet weg van de wiki, deze is
+# vervangen voor Rotten Meat."); the build removes its page
+RETIRED = {"RottingElkMeat_TW"}
+ITEMS_IN = {r["prefab"]: r for r in DUMP if r["rec"] == "item" and r["mod"] == MOD and r["prefab"] not in RETIRED}
 # the Snowmauler (DeepNorth/BearDeepNorth.cs) registers itself in ZNetScene/ObjectDB, outside the managers
 for r in DUMP:
     if r["rec"] == "odb" and r["prefab"] in ("TrophyBearDeepNorth_TW", "SaddleBearDeepNorth_TW"): ITEMS_IN[r["prefab"]] = r
