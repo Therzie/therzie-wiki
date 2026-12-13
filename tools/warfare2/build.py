@@ -28,7 +28,7 @@ drops, mats, aff = (load(n) for n in ["drops.json", "materials.json", "affixes.j
 DUMP = [json.loads(l) for l in open(os.path.join(ROOT, "tools", "codedump", "dump.jsonl"), encoding="utf-8")]
 WF = "Therzie.Warfare"
 # items Warfare adds outside ItemManager (QuiverPouch/JavelinQuiver, DeepNorthEssences) show up as plain ObjectDB entries
-WF_ODB = ("Quiver", "ThrowingBelt", "Essence", "AncestralEmber", "Scythe")   # scythes: runtime clones of the tier battleaxes (Scythes/ScytheMod.cs)
+WF_ODB = ("Quiver", "ThrowingBelt", "Essence", "AncestralEmber", "Scythe", "MoldScythe")   # MoldScytheNord_TW: NordCasts.RegisterLate, ObjectDB only   # scythes: runtime clones of the tier battleaxes (Scythes/ScytheMod.cs)
 CODE = {r["prefab"]: r for r in DUMP if (r["rec"] == "item" and r["mod"] == WF) or (r["rec"] == "odb" and r["prefab"].startswith(WF_ODB))}
 # The two vanilla essences are not in the dump (it only lists what the mods register), but Warfare changes how you get and use
 # them. Same record shape as the own essences, which are runtime clones of these two; weight 0.5 and stack 50 are the values

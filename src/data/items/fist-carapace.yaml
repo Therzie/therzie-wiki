@@ -6,9 +6,9 @@ group: Fists
 skill: Fists
 tier: Carapace
 damage:
-  blunt: 89
+  slash: 89
 damage_max:
-  blunt: 101
+  slash: 101
 stats:
   hands: Dual
   block_armor: 17 (+1 per level)

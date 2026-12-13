@@ -6,9 +6,9 @@ group: Fists
 skill: Fists
 tier: Blackmetal
 damage:
-  blunt: 80
+  slash: 80
 damage_max:
-  blunt: 92
+  slash: 92
 stats:
   hands: Dual
   block_armor: 19 (+1 per level)
