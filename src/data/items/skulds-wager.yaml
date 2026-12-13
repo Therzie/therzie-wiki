@@ -1,0 +1,14 @@
+name: Skuld's Wager
+prefab: SkuldsWager_TW
+mod: warfare
+kind: item
+group: Materials
+stats:
+  weight: 0.1
+  stack: 100
+checks: []
+source:
+  sheet: Warfare 2.0
+  row: 5000
+description: 'A long die of old bone, carved with the rune of lot casting. Drawn from the trophies of Meadows to Plains at the Runeforge. Add it to an infusion to tempt fate: it may fail, or make the infusion Empowered or even Exalted.'
+notes: ''

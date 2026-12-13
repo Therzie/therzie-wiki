@@ -98,6 +98,32 @@ const roleCount = (r: string) => rf.affixes.filter((a) => a.roles.includes(r)).l
       <li>Upgrading the same infusion to a higher level costs only the new runes (and Liquid Frost for level III).</li>
     </ul>
 
+    <h2 id="wager">Skuld's Wager</h2>
+    <p>
+      <a href={url('/items/skulds-wager/')}><strong>Skuld's Wager</strong></a> is an optional gamble on top of an infusion. It is a
+      long bone die, drawn out of trophies at the Runeforge: the <strong>Skuld's Wager</strong> button at the top right of the Power
+      tab switches to the Wager view.
+    </p>
+    <ul>
+      <li><strong>Making Wagers.</strong> Every trophy from Meadows to Plains is worth points, more for tougher and rarer creatures (a Greydwarf about 9, a Lox about 32). <strong>10 points</strong> make one Wager, and leftover points are kept for the next time.</li>
+      <li><strong>Using them.</strong> On the Forge tab, choose an item and an infusion. Behind the materials under Requirements is a slot with a gold <strong>+</strong>: left click adds a Wager (up to <strong>5</strong>), right click takes one out. The Wagers are paid with the rest of the binding.</li>
+      <li><strong>The roll.</strong> When the binding is done, fate is cast once. The chances for your number of Wagers are shown with the infusion, with what one more Wager would add.</li>
+    </ul>
+    <table class="item-table readme-table">
+      <thead><tr><th>Wagers</th><th>Fail</th><th>Empowered (+10%)</th><th>Exalted (+20%)</th></tr></thead>
+      <tbody>
+        {[1, 2, 3, 4, 5].map((n) => (
+          <tr><td>{n}</td><td>{45 - 8 * (n - 1)}%</td><td>{45 + 6 * (n - 1)}%</td><td>{10 + 2 * (n - 1)}%</td></tr>
+        ))}
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>Fail</strong>: the Wagers are lost and the infusion has its normal strength. <strong>Empowered</strong> makes the infusion 10% stronger (an effect of 10% becomes 11%), <strong>Exalted</strong> 20% stronger. This counts for scythe infusions too.</li>
+      <li><strong>Wager again.</strong> An item that already has the infusion can be wagered again for Wagers only. The new result replaces the old one, so a fail brings an Empowered infusion back to normal.</li>
+      <li><strong>Kept and lost.</strong> Upgrading the same infusion from I to II or III keeps Empowered or Exalted, and so does a quality upgrade at the workbench. Binding a different infusion clears it. Gems cannot be wagered.</li>
+      <li><strong>Hardcore option.</strong> With "Skulds Wager failure consumes the binding" switched on (off by default), a fail on a new infusion also costs the runes and materials, and the item comes back without it. All chances, bonuses, the maximum and the points per Wager are config values under Balance.</li>
+    </ul>
+
     <h2 id="runes">Runes and Rune Power</h2>
     <p>Runes are carved at the Runeforge. Each rune needs <strong>Rune Power</strong>, drawn out of trophies at the forge: the harder the creature, the more power its trophy holds. Boss trophies do not count. Now and then a trophy gives double (Munin's Gift) or triple (Odin's Favor) power.</p>
     <div class="rf-power">
