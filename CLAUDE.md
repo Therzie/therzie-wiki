@@ -42,3 +42,6 @@ since the beginning. You assist; editors decide.
   (a placeholder is shown when missing); creatures use the icon of their own trophy; vanilla material icons in `public/icons/vanilla/<prefab lower case>.png`.
 - Legacy pre 1.0 mods (Warfare Fire & Ice, Monstrum Deep North) have item pages prefixed with the mod id.
 - `public/readme/warfare/`: header art and raven portraits from the Warfare README.
+- `src/content/docs/<mod>/changelog.md`: the mod's changelog, newest release first (Tjeb 2026-12-14: the changelog is kept here
+  instead of Discord posts). Generated from the mod's CHANGELOG.md with `tools/changelog/build.py <mod> <CHANGELOG.md or release zip>`
+  (`--oldest-first` for Warfare); rerun on every release, never edit the page by hand.

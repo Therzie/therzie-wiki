@@ -53,6 +53,7 @@ export default defineConfig({
                 { label: 'Veins in an Existing World', link: '/warfare/world-commands/' },
               ],
             },
+            { label: 'Changelog', link: '/warfare/changelog/' },
           ],
         },
         {
@@ -66,6 +67,7 @@ export default defineConfig({
             { label: 'Weaknesses', link: '/monstrum/weaknesses/' },
             { label: 'Food', link: '/monstrum/food/' },
             { label: 'Items', link: '/monstrum/items/' },
+            { label: 'Changelog', link: '/monstrum/changelog/' },
           ],
         },
         {
