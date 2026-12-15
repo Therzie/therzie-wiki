@@ -9,6 +9,11 @@ Every Warfare release, newest first. The same text ships as CHANGELOG.md with th
 Upgrading from 1.9.x: your old Therzie.Warfare.cfg is backed up as Therzie.Warfare.cfg.1.9.bak and a fresh 2.0 config is written on the first start.
 :::
 
+## Early Access patch 7.8 (2026-12-15)
+
+* Bastard Swords: while winding up and charging the secondary you no longer turn at all, and the slash goes off in the direction of your crosshair when you release.
+* Dwarven Scythe: the lightning sparks stay on the blade while the spin is charged (they floated off to the side).
+
 ## Early Access patch 7.7 (2026-12-14)
 
 * Translations: the quiver/belt hints, Runebound, Rune Forge, Volcanic Crystal Vein and the Scythes/Throwing skill names no longer overwrite their translation with English.
