@@ -9,6 +9,13 @@ Every Monstrum release, newest first. The same text ships as CHANGELOG.md with t
 Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: settings you changed are kept, there is no need to delete it anymore.
 :::
 
+## 1.7.3
+
+* Ashlands: Morgen in Putrid Holes respawn now, 30 minutes after they are killed (one in-game day). Config `Ashlands / Putrid Hole Morgen respawn (minutes)`, 0 = vanilla (never). A workbench in the hole still stops the respawn.
+* Ashlands: Morgen in the open world spawn more often (15 % chance every 1500 s, vanilla 5 % every 4000 s) and can have up to 2 stars. Config `Ashlands / World Morgen spawn chance` and `World Morgen spawn interval (seconds)`.
+* Ashlands: up to 2 Fallen Valkyries at the same time (vanilla 1).
+* New config per tameable creature: `Tamed sound volume` (Normal, Damp25, Damp50, Damp75 or Off), only on your own client; cubs follow their adult. Tamed creatures and cubs make their idle sound at most once every 120 s.
+
 ## 1.7.2
 
 * Fixed: the Prowler Saddle can be put on a tamed Prowler again (it was refused since 1.7.0).
