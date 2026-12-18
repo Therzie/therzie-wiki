@@ -9,7 +9,7 @@ Every Warfare release, newest first. The same text ships as CHANGELOG.md with th
 Upgrading from 1.9.x: your old Therzie.Warfare.cfg is backed up as Therzie.Warfare.cfg.1.9.bak and a fresh 2.0 config is written on the first start.
 :::
 
-## Early Access patch 7.10 (2026-12-19)
+## Early Access patch 8.0 (2026-12-19)
 
 * Dual swords: Blade Ward. The wind-up of the spin secondary (0.20 to 0.45 s) parries blockable melee hits from the front like a perfect block; the attacker staggers when it would on a vanilla block.
 * Dual swords: Tempo. Sword Dance swings that hit build up to 4 Tempo charges (4 s); the second hit of the spin gets +10 % damage per charge (max +40 %).
