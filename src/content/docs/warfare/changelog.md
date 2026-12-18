@@ -9,18 +9,32 @@ Every Warfare release, newest first. The same text ships as CHANGELOG.md with th
 Upgrading from 1.9.x: your old Therzie.Warfare.cfg is backed up as Therzie.Warfare.cfg.1.9.bak and a fresh 2.0 config is written on the first start.
 :::
 
+## Early Access patch 8.0 (2026-12-19)
+
+* Dual swords: Blade Ward. The wind-up of the spin secondary (0.20 to 0.45 s) parries blockable melee hits from the front like a perfect block; the attacker staggers when it would on a vanilla block.
+* Dual swords: Tempo. Sword Dance swings that hit build up to 4 Tempo charges (4 s); the second hit of the spin gets +10 % damage per charge (max +40 %).
+* Dual axes: Berserker Leap and Bloodrush. The leap deals up to 30 % more damage as your health drops from 70 % to 30 %, and gives back 5 stamina per creature hit (max 15 per leap).
+* Dual maces: Concussion. The 3rd hit on the same creature within 3 s dazes it for 3 s (its attacks play at 85 % speed).
+* Dual knives: Shadowstab is now on Dwarven, Flametal, Nord and the Viper; Crystal and Blackmetal dual knives are back on the leap.
+* Shadowstab charges 15 % faster (full charge 2.17 s, was 2.5 s). While it is on cooldown the secondary does nothing, also a quick tap no longer leaps.
+* Bastard swords: the full charge of the secondary was too strong. Full charge now x1.35 damage (was x1.6), x1.25 knockback (was x2), x1.15 stagger (was x1.5), and holding a full charge costs 0.5 stamina per second (was 0.3).
+* Throwing weapons: when an enemy you aim at stands in melee range, the right mouse button blocks as normal instead of zooming.
+* Capes no longer shake while a charge attack is held.
+* Scythes: a stagger during the spin charge (for example a Tick bite) now breaks the charge instead of freezing the player.
+* Wizardry 2.0: no more warning and Harmony error on start about the gem compatibility.
+
 ## Early Access patch 7.9 (2026-12-16)
 
 * Knives and dual knives keep up in the late game: the last hit of the main attack chain deals x2 (was x1), like every other one-handed weapon, and damage per upgrade level is 2/2 slash and pierce (was 1/1). Nord knives stay 5/5.
 * Knives and dual knives: Flank. Hits from behind deal +25 % damage, also against alert enemies and bosses (the vanilla sneak attack bonus is unchanged). Not on vanilla knives. The weapon tooltip shows the Flank bonus.
 * Dual knives: the leap secondary now hits everything within 2 m of where you land, x2.5 per enemy (was x3 on one target).
-* Dual knives from Crystal up (Crystal, Blackmetal, Dwarven, Flametal, Nord) and the Viper: new Shadowstep secondary. The earlier tiers keep the leap. Hold the secondary to charge: a ring on the ground shows where you will land, further the longer you hold (9.5 m at Crystal up to 13 m at Nord, 6 m on the Viper, 2.5 s for a full charge, faster with Knives skill). On release you vanish in smoke, appear in smoke at the ring and strike. When an enemy stands at the ring you land behind it. The Viper strikes with a snake hiss and bite. Costs about three times the main attack stamina, then Shadow Stab recovers for 8 s (a tap still leaps). You cannot turn while charging and striking; a full charge glows in both hands and trembles, also for other players.
-* Dual knives and armor: an assassin is not a tank, medium armor is the sweet spot. Above 80 % of the heavy armor set of the knives' biome (for example 48 armor for Iron, 106 for Flametal knives) the Shadowstep and the leap deal less damage and reach less far, down to x0.6 in a full heavy set at max quality. The Shadowstep ring shows the shorter reach, and the dual knife tooltip shows the armor limit, your armor and the strength of the secondary attack.
-* Shadowstep: the landing ring floats above the snow in the Mountains and the Deep North, like the Arrow Rain circle.
-* Shadowstep: after landing the camera turns with you, so behind an enemy you look straight at it and can keep attacking.
-* New option `2 - Gameplay / Dual knife secondary` (server synced, no restart): PerTier (default), ShadowstepAll (every dual knife) or LeapAll (every dual knife only leaps).
-* Dual knives: six new Rune Forge infusions built on the Shadowstep, only for dual knives that have it. Death Mark (Blood): the Shadowstep strike marks its targets for 6 s, Flank on a marked target +36 % instead of +25 %. Umbral Haste (Hunter): Shadow Stab recovers in 6 s. Smoke Veil (Guardian): for 2 s after landing you take 16 % less damage (within the damage reduction cap) and cannot be staggered. Pounce (Fury): the leap hits within 3 m, each enemy hit gives Frenzy (+5 % attack speed for 5 s, up to 3) and hitting 2 or more makes the next Shadowstep within 5 s cost 50 % less stamina. Fade (Craft): a kill with the Shadowstep strike, or within 1.5 s after landing, makes Shadow Stab ready in 2 s (once every 6 s). Eitr Shroud (Arcane): half of the Shadowstep stamina is paid with eitr. Values at level III.
-* Translations: the new Shadowstep and dual knife infusion texts in all 12 languages (AI translated, corrections welcome on the Therzie Discord).
+* Dual knives from Crystal up (Crystal, Blackmetal, Dwarven, Flametal, Nord) and the Viper: new Shadowstab secondary. The earlier tiers keep the leap. Hold the secondary to charge: a ring on the ground shows where you will land, further the longer you hold (9.5 m at Crystal up to 13 m at Nord, 6 m on the Viper, 2.5 s for a full charge, faster with Knives skill). On release you vanish in smoke, appear in smoke at the ring and strike. When an enemy stands at the ring you land behind it. The Viper strikes with a snake hiss and bite. Costs about three times the main attack stamina, then Shadowstab recovers for 8 s (a tap still leaps). You cannot turn while charging and striking; a full charge glows in both hands and trembles, also for other players.
+* Dual knives and armor: an assassin is not a tank, medium armor is the sweet spot. Above 80 % of the heavy armor set of the knives' biome (for example 48 armor for Iron, 106 for Flametal knives) the Shadowstab and the leap deal less damage and reach less far, down to x0.6 in a full heavy set at max quality. The Shadowstab ring shows the shorter reach, and the dual knife tooltip shows the armor limit, your armor and the strength of the secondary attack.
+* Shadowstab: the landing ring floats above the snow in the Mountains and the Deep North, like the Arrow Rain circle.
+* Shadowstab: after landing the camera turns with you, so behind an enemy you look straight at it and can keep attacking.
+* New option `2 - Gameplay / Dual knife secondary` (server synced, no restart): PerTier (default), ShadowstabAll (every dual knife) or LeapAll (every dual knife only leaps).
+* Dual knives: six new Rune Forge infusions built on the Shadowstab, only for dual knives that have it. Death Mark (Blood): the Shadowstab strike marks its targets for 6 s, Flank on a marked target +36 % instead of +25 %. Umbral Haste (Hunter): Shadowstab recovers in 6 s. Smoke Veil (Guardian): for 2 s after landing you take 16 % less damage (within the damage reduction cap) and cannot be staggered. Pounce (Fury): the leap hits within 3 m, each enemy hit gives Frenzy (+5 % attack speed for 5 s, up to 3) and hitting 2 or more makes the next Shadowstab within 5 s cost 50 % less stamina. Fade (Craft): a kill with the Shadowstab strike, or within 1.5 s after landing, makes Shadowstab ready in 2 s (once every 6 s). Eitr Shroud (Arcane): half of the Shadowstab stamina is paid with eitr. Values at level III.
+* Translations: the new Shadowstab and dual knife infusion texts in all 12 languages (AI translated, corrections welcome on the Therzie Discord).
 
 ## Early Access patch 7.8 (2026-12-15)
 
