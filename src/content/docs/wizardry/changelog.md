@@ -55,12 +55,13 @@ Since 1.3.0 there is no need to delete your Therzie.Wizardry.cfg anymore: values
 * Brazilian Portuguese: two missing texts added
 * The Speed potion text now shows its real duration of 60 seconds (English and Chinese said 16)
 * The Magical Carapace Ring text now says +7 blood magic, the bonus the ring really gives (it said +5)
+* The Stoneskin potion text now names pierce too, the resistance it already gave
 
 **Fixes**
 * Fixed boss shards being added to the boss drops again every time you loaded a world in the same game session
 * Fixed recipes that looked for gems that no longer exist when other mods of mine are installed
 * Fixed a spawned Gnarly Staff base not working as an ingredient
-* Potions and scrolls stack again: before, one active Wizardry potion blocked every other Wizardry potion (an Oxen potion blocked them all for 30 minutes), and one scroll blocked the other scrolls. Now each one only waits for itself, like the meads of Valheim. Eitr meads and rejuvenation potions still wait for their own kind
+* Potions and scrolls: one active Wizardry potion no longer blocks all others for its whole duration (an Oxen potion blocked them for 30 minutes). Instead, after a buff potion you wait 5 minutes before the next one, and after a scroll 5 minutes before the next scroll. Eitr meads and rejuvenation potions work like the meads of Valheim
 * Arcane scroll 'Destruction': gives the +10% fire, frost and lightning its text shows. Before, elemental magic got a second 10% on top
 
 ## 1.2.3
