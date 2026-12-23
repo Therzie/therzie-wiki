@@ -3,7 +3,7 @@ prefab: RingMistlands_TW
 mod: wizardry
 kind: armor
 group: Rings
-description: An enchanted ring that gives it's wearer 2% health regeneration bonus and +5 skill in blood magic.
+description: An enchanted ring that gives it's wearer 2% health regeneration bonus and +7 skill in blood magic.
 effect: 'Health regen: +2% • Blood Magic +7'
 recipe:
   yields: 1
