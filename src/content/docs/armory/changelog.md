@@ -17,10 +17,10 @@ Please always delete/move your old Therzie.Armory.cfg file to apply the latest c
 * Evened out three more upgrade costs with the rest of their set: Carapace-reinforced Vidar Visage (Dark Crystal 4 to 3), Frosted Leather Hunting Hood (Wolf Fang 4 to 3), Flametal-reinforced Vidar Hide Leggings (Flametal 12 to 15)
 * Fixed Gjalls getting one more Bilebag drop every time a world was loaded in the same game session
 * Fixed the spelling of the Assassin's set (was "Assasin's"). The config sections of these 15 items are renamed with it
-* Added Japanese, Traditional Chinese and Turkish translations
-* Completed the French, Italian, Korean, Portuguese, Spanish and Thai translations (18 to 27 texts were still English in each)
-* Updated the set bonus percentages in the Chinese, French, German, Italian, Korean, Polish, Portuguese, Spanish and Thai texts: they still showed the values from before the rebalance
-* The Portuguese file is now called Armory.Portuguese_Brazilian.yml so the game loads it (you can delete an old Armory.Portuguese.yml)
+* Added Japanese, Traditional Chinese, Turkish and European Portuguese translations
+* Completed the French, Italian, Korean, Brazilian Portuguese, Spanish and Thai translations (18 to 27 texts were still English in each)
+* Updated the set bonus percentages in the Chinese, French, German, Italian, Korean, Polish, Brazilian Portuguese, Spanish and Thai texts: they still showed the values from before the rebalance
+* Renamed the Brazilian Portuguese file to Armory.Portuguese_Brazilian.yml: under its old name the game never loaded it (you can delete an old Armory.Portuguese.yml)
 * New README with a first look at Armory 2.0: completely new, custom made armor sets are on their way!
 
 ## 1.4.3
