@@ -1,5 +1,4 @@
-biome: Mistlands
-name: Carapace leather hunting hood
+name: Carapace Leather Hunting Hood
 prefab: HelmetHunterCarapace_TW
 mod: armory
 kind: armor
@@ -8,23 +7,44 @@ tier: Carapace
 set:
   name: Hunter
   effects:
-    - Sneak and Run Stamina -10%
-    - Bows and Crossbow +10 Skill
-    - Pierce Damage +10%
+  - 'Sneak stamina usage: -10%'
+  - 'Run stamina usage: -10%'
+  - Bows +10
+  - Crossbows +10
+  - 'Pierce: +8%'
 stats:
-  armor: 25
+  armor: 25 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 2
+  max_level: 4
   upgrade: Carapace
 recipe:
   yields: 1
-  materials:
-    - Blazed Leather Hunting Hood
-    - Carapace
-    - Soft Tissue
-    - Eitr
   station: Armory
-source:
-  sheet: Armory
-  row: 97
-  col: 3
-description: ''
+  materials:
+  - Carapace
+  - Soft Tissue
+  - Refined Eitr
+  - Blazed Leather Hunting Hood
+  amounts:
+  - 25
+  - 12
+  - 12
+  - 1
+  level: 4
+  upgrade:
+  - Carapace
+  - Soft Tissue
+  - Refined Eitr
+  upgrade_amounts:
+  - 8
+  - 6
+  - 6
+description: An intimidating carapace trophy helmet.
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 16

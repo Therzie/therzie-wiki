@@ -1,5 +1,5 @@
-biome: Mistlands
-name: Carapace-Reinforced Assassins Striders
+name: Carapace-reinforced Assassin's Striders
+prefab: ArmorRogueCarapaceLegs_TW
 mod: armory
 kind: armor
 group: Rogue
@@ -7,23 +7,43 @@ tier: Carapace
 set:
   name: Rogue
   effects:
-    - 'Increase damage with Knives: 5%'
-    - 'Knives Skill: +10'
+  - Increases your damage with knives by 5%
+  - 'Sneak stamina usage: -6%'
+  - 'Run stamina usage: -12%'
+  - Knives +10
 stats:
-  armor: 28
+  armor: 28 (+2 per level)
+  durability: 1200 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Carapace
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Blackmetal-Reinforced Assassins Striders
-    - Soft Tissue
-    - Refined Eitr
-    - Dark Crystal
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 160
-  col: 5
-description: ''
+  - Blackmetal-reinforced Assassin's Striders
+  - Soft Tissue
+  - Refined Eitr
+  - Dark Crystal
+  amounts:
+  - 1
+  - 18
+  - 6
+  - 6
+  level: 4
+  upgrade:
+  - Soft Tissue
+  - Refined Eitr
+  - Dark Crystal
+  upgrade_amounts:
+  - 9
+  - 3
+  - 3
+description: Silent as the grave.
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 38

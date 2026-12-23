@@ -1,4 +1,4 @@
-name: Assasin's hood
+name: Assassin's Hood
 prefab: HelmetRogue_TW
 mod: armory
 kind: armor
@@ -6,22 +6,39 @@ group: Rogue
 set:
   name: Rogue
   effects:
-    - 'Increase damage with Knives: 1%'
-    - 'Knives Skill: +2'
+  - Increases your damage with knives by 1%
+  - Knives +2
 stats:
-  armor: 6
+  armor: 6 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 1
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Troll Helmet
-    - Troll Hide
-    - Greydwarf Eye
+  - Troll Leather Hood
+  - Troll Hide
+  - Greydwarf Eye
+  amounts:
+  - 1
+  - 8
+  - 8
+  level: 1
   upgrade:
-    - Coal
-source:
-  sheet: Armory
-  row: 111
-  col: 3
-description: ''
+  - Troll Hide
+  - Greydwarf Eye
+  - Coal
+  upgrade_amounts:
+  - 4
+  - 4
+  - 3
+description: A black dyed leather hood that hides your face.
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 24

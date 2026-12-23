@@ -1,4 +1,4 @@
-name: Assassins Striders
+name: Assassin's Striders
 prefab: ArmorRogueLegs_TW
 mod: armory
 kind: armor
@@ -6,22 +6,39 @@ group: Rogue
 set:
   name: Rogue
   effects:
-    - 'Increase damage with Knives: 1%'
-    - 'Knives Skill: +2'
+  - Increases your damage with knives by 1%
+  - Knives +2
 stats:
-  armor: 6
+  armor: 6 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Troll Leather Pants
-    - Troll Hide
-    - Deer Hide
+  - Troll Leather Trousers
+  - Troll Hide
+  - Deer Hide
+  amounts:
+  - 1
+  - 8
+  - 6
+  level: 1
   upgrade:
-    - Bone Fragments
-source:
-  sheet: Armory
-  row: 111
-  col: 5
-description: ''
+  - Troll Hide
+  - Deer Hide
+  - Bone Fragments
+  upgrade_amounts:
+  - 4
+  - 3
+  - 3
+description: Silent as the grave.
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 26

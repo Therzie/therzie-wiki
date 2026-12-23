@@ -1,5 +1,4 @@
-biome: Mistlands
-name: Carapace hunting vest
+name: Carapace Hunting Vest
 prefab: ArmorHunterChestCarapace_TW
 mod: armory
 kind: armor
@@ -8,23 +7,44 @@ tier: Carapace
 set:
   name: Hunter
   effects:
-    - Sneak and Run Stamina -10%
-    - Bows and Crossbow +10 Skill
-    - Pierce Damage +10%
+  - 'Sneak stamina usage: -10%'
+  - 'Run stamina usage: -10%'
+  - Bows +10
+  - Crossbows +10
+  - 'Pierce: +8%'
 stats:
-  armor: 25
+  armor: 25 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Carapace
 recipe:
   yields: 1
-  materials:
-    - Blazed Hunting Vest
-    - Carapace
-    - Eitr
-    - Dark Crystal
   station: Armory
-source:
-  sheet: Armory
-  row: 97
-  col: 4
-description: ''
+  materials:
+  - Carapace
+  - Refined Eitr
+  - Dark Crystal
+  - Blazed Hunting Vest
+  amounts:
+  - 25
+  - 10
+  - 8
+  - 1
+  level: 4
+  upgrade:
+  - Carapace
+  - Refined Eitr
+  - Dark Crystal
+  upgrade_amounts:
+  - 12
+  - 5
+  - 4
+description: A carapace vest adorned with claw shoulderpads and war paint.
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 17

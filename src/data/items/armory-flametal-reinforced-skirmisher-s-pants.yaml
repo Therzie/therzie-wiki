@@ -1,5 +1,5 @@
-biome: Ashlands
-name: Flametal-Reinforced Skirmisher's pants
+name: Flametal-reinforced Skirmisher's Pants
+prefab: ArmorLegionFlametalLegs_TW
 mod: armory
 kind: armor
 group: Legion
@@ -7,25 +7,43 @@ tier: Flametal
 set:
   name: Legion
   effects:
-    - 'Increase damage with Spears: 6%'
-    - 'Block Stamina Usage: -12%'
-    - 'Run Stamina Usage: -12%'
-    - 'Spears Skill: +12'
+  - Increases your damage with spears by 6%
+  - 'Block stamina cost: -12%'
+  - 'Run stamina usage: -12%'
+  - Spears +12
 stats:
-  armor: 38
+  armor: 38 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Flametal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Skirmisher'S Pants
-    - Flametal
-    - Asksvin Hide
-    - Morgen Sinew
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 452
-  col: 5
-description: ''
+  - Skirmisher's Pants
+  - Flametal
+  - Asksvin Hide
+  - Morgen Sinew
+  amounts:
+  - 1
+  - 30
+  - 12
+  - 8
+  level: 4
+  upgrade:
+  - Flametal
+  - Asksvin Hide
+  - Morgen Sinew
+  upgrade_amounts:
+  - 15
+  - 8
+  - 4
+description: Flametal-reinforced Skirmisher's Pants
+biome: Ashlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 104

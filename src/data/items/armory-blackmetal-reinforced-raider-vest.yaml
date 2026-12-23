@@ -1,5 +1,5 @@
-biome: Plains
-name: Blackmetal-Reinforced Raider Vest
+name: Blackmetal-reinforced Raider Vest
+prefab: ArmorVigorousBMChest_TW
 mod: armory
 kind: armor
 group: Vigorous
@@ -7,25 +7,43 @@ tier: Blackmetal
 set:
   name: Vigorous
   effects:
-    - 'Increase damage with Axes: 4%'
-    - 'Attack Stamina Usage: -8%'
-    - 'Block Stamina Usage: -4%'
-    - 'Axe Skill: +8'
+  - Increases your damage with axes by 4%
+  - 'Attack stamina usage: -8%'
+  - 'Block stamina cost: -4%'
+  - Axes +8
 stats:
-  armor: 26
+  armor: 26 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Blackmetal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Silver-Reinforced Raider Vest
-    - Blackmetal
-    - Lox Pelt
-    - Lox Bone
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 210
-  col: 4
-description: ''
+  - Silver-reinforced Raider Vest
+  - Black Metal
+  - Lox Pelt
+  - Lox Bone
+  amounts:
+  - 1
+  - 25
+  - 8
+  - 6
+  level: 4
+  upgrade:
+  - Black Metal
+  - Lox Pelt
+  - Lox Bone
+  upgrade_amounts:
+  - 12
+  - 4
+  - 3
+description: A loose vest with some metal protection sewn in.
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 49

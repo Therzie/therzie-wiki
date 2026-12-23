@@ -1,5 +1,5 @@
-biome: Mountains
-name: Silver-Reinforced Warrior's skullcage
+name: Silver-reinforced Warrior's Skullcage
+prefab: HelmetWarriorSilver_TW
 mod: armory
 kind: armor
 group: Warrior
@@ -7,26 +7,42 @@ tier: Silver
 set:
   name: Warrior
   effects:
-    - 'Increase damage with Clubs: 3%'
-    - 'Health Regen: +8%'
-    - 'Attack Stamina Usage: -4%'
-    - 'Block Stamina Usage: -2%'
-    - 'Clubs Skill: +6'
+  - Increases your damage with clubs by 3%
+  - 'Attack stamina usage: -4%'
+  - 'Block stamina cost: -2%'
+  - Clubs +6
 stats:
-  armor: 20
+  armor: 20 (+2 per level)
+  durability: 1000 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Silver
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Warrior'S Skullcage
-    - Silver
-    - Obsidian
-    - Wolf Fang
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 250
-  col: 3
-description: ''
+  - Warrior's Skullcage
+  - Silver
+  - Obsidian
+  - Wolf Fang
+  amounts:
+  - 1
+  - 25
+  - 12
+  - 6
+  level: 3
+  upgrade:
+  - Silver
+  - Obsidian
+  - Wolf Fang
+  upgrade_amounts:
+  - 12
+  - 6
+  - 3
+description: A sturdy silver helmet, fit for a warrior.
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 57

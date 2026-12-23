@@ -1,5 +1,5 @@
-biome: Ashlands
-name: Flametal-Reinforced Vidar Visage
+name: Flametal-reinforced Vidar Visage
+prefab: HelmetVidarFlametal_TW
 mod: armory
 kind: armor
 group: Vidar
@@ -7,25 +7,42 @@ tier: Flametal
 set:
   name: Vidar
   effects:
-    - 'Increase damage with Swords: 7%'
-    - 'Attack Stamina Usage: -20%'
-    - 'Block Stamina Usage: -10%'
-    - 'Swords Skill: +12'
+  - Increases your damage with swords by 6%
+  - 'Attack stamina usage: -16%'
+  - 'Block stamina cost: -8%'
+  - Swords +12
 stats:
-  armor: 38
+  armor: 38 (+2 per level)
+  durability: 800 (+100 per level)
+  weight: 3
+  max_level: 4
   upgrade: Flametal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Carapace-Reinforced Vidar Visage
-    - Flametal
-    - Charred Bone
-    - Refined Eitr
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 346
-  col: 3
-description: ''
+  - Carapace-reinforced Vidar Visage
+  - Flametal
+  - Charred Bone
+  - Refined Eitr
+  amounts:
+  - 1
+  - 30
+  - 18
+  - 8
+  level: 4
+  upgrade:
+  - Flametal
+  - Charred Bone
+  - Refined Eitr
+  upgrade_amounts:
+  - 15
+  - 8
+  - 4
+description: An inspiring, flametal visage. Great fit for a Konungr.
+biome: Ashlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 78

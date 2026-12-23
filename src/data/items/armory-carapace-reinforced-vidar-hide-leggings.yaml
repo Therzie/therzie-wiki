@@ -1,5 +1,5 @@
-biome: Mistlands
-name: Carapace-Reinforced Vidar Hide Leggings
+name: Carapace-reinforced Vidar Hide Leggings
+prefab: ArmorVidarCarapaceLegs_TW
 mod: armory
 kind: armor
 group: Vidar
@@ -7,25 +7,43 @@ tier: Carapace
 set:
   name: Vidar
   effects:
-    - 'Increase damage with Swords: 5%'
-    - 'Attack Stamina Usage: -12%'
-    - 'Block Stamina Usage: -6%'
-    - 'Swords Skill: +10'
+  - Increases your damage with swords by 5%
+  - 'Attack stamina usage: -12%'
+  - 'Block stamina cost: -6%'
+  - Swords +10
 stats:
-  armor: 32
+  armor: 32 (+2 per level)
+  durability: 1200 (+200 per level)
+  movement: -5%
+  weight: 15
+  max_level: 4
   upgrade: Carapace
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Blackmetal-Reinforced Vidar Hide Leggings
-    - Soft Tissue
-    - Refined Eitr
-    - Black Jute
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 333
-  col: 5
-description: ''
+  - Blackmetal-reinforced Vidar Hide Leggings
+  - Soft Tissue
+  - Refined Eitr
+  - Black Jute
+  amounts:
+  - 1
+  - 25
+  - 8
+  - 10
+  level: 4
+  upgrade:
+  - Soft Tissue
+  - Refined Eitr
+  - Black Jute
+  upgrade_amounts:
+  - 12
+  - 4
+  - 5
+description: Cozy fur sweat pants, I'm never taking these off!
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 77

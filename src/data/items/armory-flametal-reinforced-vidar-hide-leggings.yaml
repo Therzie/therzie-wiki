@@ -1,5 +1,5 @@
-biome: Ashlands
-name: Flametal-Reinforced Vidar Hide Leggings
+name: Flametal-reinforced Vidar Hide Leggings
+prefab: ArmorVidarFlametalLegs_TW
 mod: armory
 kind: armor
 group: Vidar
@@ -7,25 +7,43 @@ tier: Flametal
 set:
   name: Vidar
   effects:
-    - 'Increase damage with Swords: 7%'
-    - 'Attack Stamina Usage: -20%'
-    - 'Block Stamina Usage: -10%'
-    - 'Swords Skill: +12'
+  - Increases your damage with swords by 6%
+  - 'Attack stamina usage: -16%'
+  - 'Block stamina cost: -8%'
+  - Swords +12
 stats:
-  armor: 38
+  armor: 38 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 15
+  max_level: 4
   upgrade: Flametal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Carapace-Reinforced Vidar Hide Leggings
-    - Flametal
-    - Asksvin Hide
-    - Refined Eitr
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 346
-  col: 5
-description: ''
+  - Carapace-reinforced Vidar Hide Leggings
+  - Flametal
+  - Asksvin Hide
+  - Refined Eitr
+  amounts:
+  - 1
+  - 30
+  - 12
+  - 8
+  level: 4
+  upgrade:
+  - Flametal
+  - Asksvin Hide
+  - Refined Eitr
+  upgrade_amounts:
+  - 15
+  - 6
+  - 4
+description: Cozy fur sweat pants, I'm never taking these off!
+biome: Ashlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 80

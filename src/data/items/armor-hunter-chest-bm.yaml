@@ -1,5 +1,4 @@
-biome: Plains
-name: Blazed hunting vest
+name: Blazed Hunting Vest
 prefab: ArmorHunterChestBM_TW
 mod: armory
 kind: armor
@@ -8,23 +7,44 @@ tier: Blackmetal
 set:
   name: Hunter
   effects:
-    - Sneak and Run Stamina -8%
-    - Bows and Crossbow +8 Skill
-    - Pierce Damage +8%
+  - 'Sneak stamina usage: -8%'
+  - 'Run stamina usage: -8%'
+  - Bows +8
+  - Crossbows +8
+  - 'Pierce: +6%'
 stats:
-  armor: 20
+  armor: 20 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Blackmetal
 recipe:
   yields: 1
-  materials:
-    - Frosted Hunting Vest
-    - Lox Pelt
-    - Blackmetal
-    - Lox Bone
   station: Armory
-source:
-  sheet: Armory
-  row: 83
-  col: 4
-description: ''
+  materials:
+  - Lox Pelt
+  - Black Metal
+  - Lox Bone
+  - Frosted Hunting Vest
+  amounts:
+  - 12
+  - 25
+  - 6
+  - 1
+  level: 4
+  upgrade:
+  - Lox Pelt
+  - Black Metal
+  - Lox Bone
+  upgrade_amounts:
+  - 6
+  - 12
+  - 3
+description: A blazed leather vest adorned with claw shoulderpads and war paint.
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 14

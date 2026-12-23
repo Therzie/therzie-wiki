@@ -3,18 +3,24 @@ prefab: BeltYmir_TW
 mod: armory
 kind: item
 group: Extra
+effect: 'Max carry weight: +300'
 stats:
-  carry_weight: '+300'
+  weight: 2
 recipe:
   yields: 1
+  station: Galdr Table
   materials:
-    - Megingjord
-    - Refined Eitr
-    - Ymir Remains
-  station: Galdr Table Level 2
-source:
-  sheet: Armory
-  row: 3
-  col: 3
-description: ''
+  - Megingjord
+  - Refined Eitr
+  - Ymir Flesh
+  amounts:
+  - 1
+  - 20
+  - 4
+  level: 2
+description: It's said that one can carry worlds wearing this magical belt.
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 19

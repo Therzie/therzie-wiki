@@ -1,29 +1,48 @@
-name: Halberdier's greaves
+name: Halberdier's Greaves
+prefab: ArmorBoldLegs_TW
 mod: armory
 kind: armor
 group: Bold
 set:
   name: Bold
   effects:
-    - 'Increase damage with Polearms: 4%'
-    - 'Run Stamina Usage: -6%'
-    - 'Attack Stamina Usage: -6%'
-    - 'Polearms Skill: +8'
+  - Increases your damage with polearms by 4%
+  - 'Run stamina usage: -6%'
+  - 'Attack stamina usage: -6%'
+  - Polearms +8
 stats:
-  armor: 26
+  armor: 26 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Padded Greaves
-    - Blackmetal
-    - Linen Thread
-    - Needle
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 400
-  col: 5
-description: ''
+  - Padded Greaves
+  - Black Metal
+  - Linen Thread
+  - Needle
+  amounts:
+  - 1
+  - 12
+  - 10
+  - 6
+  level: 4
+  upgrade:
+  - Black Metal
+  - Linen Thread
+  - Needle
+  upgrade_amounts:
+  - 12
+  - 6
+  - 4
+description: Protective greaves that offer quite the kick!
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 92

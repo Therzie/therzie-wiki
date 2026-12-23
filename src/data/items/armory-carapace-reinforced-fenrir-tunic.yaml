@@ -1,5 +1,5 @@
-biome: Mistlands
-name: Carapace-Reinforced Fenrir Tunic
+name: Carapace-reinforced Fenrir Tunic
+prefab: ArmorFenrirCarapaceChest_TW
 mod: armory
 kind: armor
 group: Fenrir
@@ -7,25 +7,43 @@ tier: Carapace
 set:
   name: Fenrir
   effects:
-    - 'Increase damage with Fists: 5%'
-    - 'Attack Stamina Usage: -9%'
-    - 'Run Stamina Usage: -9%'
-    - 'Fists Skill: +10'
+  - Increases your damage with unarmed by 5%
+  - 'Attack stamina usage: -9%'
+  - 'Run stamina usage: -9%'
+  - Fists +10
 stats:
-  armor: 28
+  armor: 28 (+2 per level)
+  durability: 1200 (+200 per level)
+  movement: +2%
+  weight: 10
+  max_level: 4
   upgrade: Carapace
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Blackmetal-Reinforced Fenrir Tunic
-    - Soft Tissue
-    - Black Jute
-    - Refined Eitr
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 386
-  col: 4
-description: ''
+  - Blackmetal-reinforced Fenrir Tunic
+  - Soft Tissue
+  - Refined Eitr
+  - Black Jute
+  amounts:
+  - 1
+  - 25
+  - 8
+  - 10
+  level: 4
+  upgrade:
+  - Soft Tissue
+  - Refined Eitr
+  - Black Jute
+  upgrade_amounts:
+  - 12
+  - 4
+  - 5
+description: A furry tunic made of wolf hair, does it smell like wet dog in here?
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 88

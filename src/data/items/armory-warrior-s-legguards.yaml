@@ -1,27 +1,46 @@
-name: Warrior's Legguards
+name: Warrior's legguards
+prefab: ArmorWarriorLegs_TW
 mod: armory
 kind: armor
 group: Warrior
 set:
   name: Warrior
   effects:
-    - 'Increase damage with Clubs: 2%'
-    - 'Clubs Skill: +4'
+  - Increases your damage with clubs by 2%
+  - Clubs +4
 stats:
-  armor: 14
+  armor: 14 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 15
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Iron Greaves
-    - Iron
-    - Ooze
-    - Entrails
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 238
-  col: 5
-description: ''
+  - Iron Greaves
+  - Iron
+  - Ooze
+  - Entrails
+  amounts:
+  - 1
+  - 12
+  - 5
+  - 6
+  level: 2
+  upgrade:
+  - Iron
+  - Ooze
+  - Entrails
+  upgrade_amounts:
+  - 12
+  - 4
+  - 4
+description: Wooly pants with metal sheen protection.
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 56

@@ -1,5 +1,5 @@
-biome: Mistlands
-name: Carapace-Reinforced Raider Vest
+name: Carapace-reinforced Raider Vest
+prefab: ArmorVigorousCarapaceChest_TW
 mod: armory
 kind: armor
 group: Vigorous
@@ -7,25 +7,43 @@ tier: Carapace
 set:
   name: Vigorous
   effects:
-    - 'Increase damage with Axes: 5%'
-    - 'Attack Stamina Usage: -12%'
-    - 'Block Stamina Usage: -6%'
-    - 'Axe Skill: +10'
+  - Increases your damage with axes by 5%
+  - 'Attack stamina usage: -12%'
+  - 'Block stamina cost: -6%'
+  - Axes +10
 stats:
-  armor: 32
+  armor: 32 (+2 per level)
+  durability: 1200 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Carapace
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Blackmetal-Reinforced Raider Vest
-    - Carapace
-    - Refined Eitr
-    - Scale Hide
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 224
-  col: 4
-description: ''
+  - Blackmetal-reinforced Raider Vest
+  - Carapace
+  - Refined Eitr
+  - Scale Hide
+  amounts:
+  - 1
+  - 25
+  - 8
+  - 10
+  level: 4
+  upgrade:
+  - Carapace
+  - Refined Eitr
+  - Scale Hide
+  upgrade_amounts:
+  - 12
+  - 4
+  - 5
+description: A loose vest with some metal protection sewn in.
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 52

@@ -1,5 +1,5 @@
-biome: Plains
-name: Blackmetal-Reinforced Vidar Visage
+name: Blackmetal-reinforced Vidar Visage
+prefab: HelmetVidarBM_TW
 mod: armory
 kind: armor
 group: Vidar
@@ -7,25 +7,42 @@ tier: Blackmetal
 set:
   name: Vidar
   effects:
-    - 'Increase damage with Swords: 4%'
-    - 'Attack Stamina Usage: -8%'
-    - 'Block Stamina Usage: -4%'
-    - 'Swords Skill: +8'
+  - Increases your damage with swords by 4%
+  - 'Attack stamina usage: -8%'
+  - 'Block stamina cost: -4%'
+  - Swords +8
 stats:
-  armor: 26
+  armor: 26 (+2 per level)
+  durability: 1000 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Blackmetal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Vidar Visage
-    - Blackmetal
-    - Tar
-    - Lox Bone
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 320
-  col: 3
-description: ''
+  - Vidar Visage
+  - Black Metal
+  - Tar
+  - Lox Bone
+  amounts:
+  - 1
+  - 25
+  - 12
+  - 6
+  level: 4
+  upgrade:
+  - Black Metal
+  - Tar
+  - Lox Bone
+  upgrade_amounts:
+  - 12
+  - 6
+  - 3
+description: A brutal, black metal visage adorned with spikes. Great fit for a Huskarl.
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 72

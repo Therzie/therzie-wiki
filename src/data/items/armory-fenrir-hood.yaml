@@ -1,29 +1,47 @@
 name: Fenrir Hood
+prefab: HelmetFenrir_TW
 mod: armory
 kind: armor
 group: Fenrir
 set:
   name: Fenrir
   effects:
-    - 'Increase damage with Fists: 3%'
-    - 'Attack Stamina Usage: -3%'
-    - 'Run Stamina Usage: -3%'
-    - 'Fists Skill: +6'
+  - Increases your damage with unarmed by 3%
+  - 'Attack stamina usage: -3%'
+  - 'Run stamina usage: -3%'
+  - Fists +6
 stats:
-  armor: 16
+  armor: 16 (+2 per level)
+  durability: 1000 (+200 per level)
+  weight: 1
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Fenris Hood
-    - Silver
-    - Red Jute
-    - Wolf Fang
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 360
-  col: 3
-description: ''
+  - Fenris Hood
+  - Silver
+  - Red Jute
+  - Wolf Fang
+  amounts:
+  - 1
+  - 20
+  - 6
+  - 6
+  level: 3
+  upgrade:
+  - Silver
+  - Red Jute
+  - Wolf Fang
+  upgrade_amounts:
+  - 10
+  - 3
+  - 3
+description: A furry hood made of wolf hair, you feel an insatiable lust for blood..
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 81

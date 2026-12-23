@@ -1,5 +1,5 @@
-biome: Plains
-name: Blackmetal-Reinforced Vidar Hide Leggings
+name: Blackmetal-reinforced Vidar Hide Leggings
+prefab: ArmorVidarBMLegs_TW
 mod: armory
 kind: armor
 group: Vidar
@@ -7,25 +7,43 @@ tier: Blackmetal
 set:
   name: Vidar
   effects:
-    - 'Increase damage with Swords: 4%'
-    - 'Attack Stamina Usage: -8%'
-    - 'Block Stamina Usage: -4%'
-    - 'Swords Skill: +8'
+  - Increases your damage with swords by 4%
+  - 'Attack stamina usage: -8%'
+  - 'Block stamina cost: -4%'
+  - Swords +8
 stats:
-  armor: 26
+  armor: 26 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 15
+  max_level: 4
   upgrade: Blackmetal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Vidar Hide Leggings
-    - Blackmetal
-    - Lox Pelt
-    - Needle
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 320
-  col: 5
-description: ''
+  - Vidar Hide Leggings
+  - Black Metal
+  - Lox Pelt
+  - Needle
+  amounts:
+  - 1
+  - 25
+  - 8
+  - 8
+  level: 4
+  upgrade:
+  - Black Metal
+  - Lox Pelt
+  - Needle
+  upgrade_amounts:
+  - 12
+  - 4
+  - 4
+description: Cozy fur sweat pants, I'm never taking these off!
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 74

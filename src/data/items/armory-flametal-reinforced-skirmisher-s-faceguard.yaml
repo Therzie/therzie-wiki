@@ -1,5 +1,5 @@
-biome: Ashlands
-name: Flametal-Reinforced Skirmisher's faceguard
+name: Flametal-reinforced Skirmisher's Faceguard
+prefab: HelmetLegionFlametal_TW
 mod: armory
 kind: armor
 group: Legion
@@ -7,25 +7,42 @@ tier: Flametal
 set:
   name: Legion
   effects:
-    - 'Increase damage with Spears: 6%'
-    - 'Block Stamina Usage: -12%'
-    - 'Run Stamina Usage: -12%'
-    - 'Spears Skill: +12'
+  - Increases your damage with spears by 6%
+  - 'Block stamina cost: -12%'
+  - 'Run stamina usage: -12%'
+  - Spears +12
 stats:
-  armor: 38
+  armor: 38 (+2 per level)
+  durability: 800 (+100 per level)
+  weight: 3
+  max_level: 4
   upgrade: Flametal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Skirmisher'S Faceguard
-    - Flametal
-    - Charred Bone
-    - Refined Eitr
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 452
-  col: 3
-description: ''
+  - Skirmisher's Faceguard
+  - Flametal
+  - Charred Bone
+  - Refined Eitr
+  amounts:
+  - 1
+  - 30
+  - 12
+  - 8
+  level: 4
+  upgrade:
+  - Flametal
+  - Charred Bone
+  - Refined Eitr
+  upgrade_amounts:
+  - 15
+  - 6
+  - 4
+description: A scaly flametal helmet adorned with mandibles.
+biome: Ashlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 102

@@ -1,5 +1,5 @@
-biome: Plains
-name: Blackmetal-Reinforced Raider Helmet
+name: Blackmetal-reinforced Raider Helmet
+prefab: HelmetVigorousBM_TW
 mod: armory
 kind: armor
 group: Vigorous
@@ -7,25 +7,42 @@ tier: Blackmetal
 set:
   name: Vigorous
   effects:
-    - 'Increase damage with Axes: 4%'
-    - 'Attack Stamina Usage: -8%'
-    - 'Block Stamina Usage: -4%'
-    - 'Axe Skill: +8'
+  - Increases your damage with axes by 4%
+  - 'Attack stamina usage: -8%'
+  - 'Block stamina cost: -4%'
+  - Axes +8
 stats:
-  armor: 26
+  armor: 26 (+2 per level)
+  durability: 1000 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Blackmetal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Silver-Reinforced Raider Helmet
-    - Blackmetal
-    - Linen Thread
-    - Tar
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 210
-  col: 3
-description: ''
+  - Silver-reinforced Raider Helmet
+  - Black Metal
+  - Linen Thread
+  - Tar
+  amounts:
+  - 1
+  - 25
+  - 12
+  - 8
+  level: 4
+  upgrade:
+  - Black Metal
+  - Linen Thread
+  - Tar
+  upgrade_amounts:
+  - 12
+  - 6
+  - 4
+description: Black metal helmet that protects your skull from fatal blows.
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 48

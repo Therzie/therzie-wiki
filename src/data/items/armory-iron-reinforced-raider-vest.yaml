@@ -1,5 +1,5 @@
-biome: Swamp
-name: Iron-Reinforced Raider Vest
+name: Iron-reinforced Raider Vest
+prefab: ArmorVigorousIronChest_TW
 mod: armory
 kind: armor
 group: Vigorous
@@ -7,23 +7,41 @@ tier: Iron
 set:
   name: Vigorous
   effects:
-    - 'Increase damage with Axes: 2%'
-    - 'Axe Skill: +4'
+  - Increases your damage with axes by 2%
+  - Axes +4
 stats:
-  armor: 14
+  armor: 14 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Iron
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Raider Vest
-    - Iron
-    - Entrails
-    - Withered Bone
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 184
-  col: 4
-description: ''
+  - Raider Vest
+  - Iron
+  - Entrails
+  - Withered Bone
+  amounts:
+  - 1
+  - 12
+  - 6
+  - 4
+  level: 2
+  upgrade:
+  - Iron
+  - Entrails
+  - Withered Bone
+  upgrade_amounts:
+  - 6
+  - 3
+  - 2
+description: A loose vest with some metal protection sewn in.
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 43

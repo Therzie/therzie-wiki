@@ -1,5 +1,5 @@
-biome: Ashlands
-name: Flametal-Reinforced Halberdier's greaves
+name: Flametal-reinforced Halberdier's Greaves
+prefab: ArmorBoldFlametalLegs_TW
 mod: armory
 kind: armor
 group: Bold
@@ -7,25 +7,43 @@ tier: Flametal
 set:
   name: Bold
   effects:
-    - 'Increase damage with Polearms: 6%'
-    - 'Run Stamina Usage: -12%'
-    - 'Attack Stamina Usage: -12%'
-    - 'Polearms Skill: +12'
+  - Increases your damage with polearms by 6%
+  - 'Run stamina usage: -12%'
+  - 'Attack stamina usage: -12%'
+  - Polearms +12
 stats:
-  armor: 38
+  armor: 38 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Flametal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Carapace-Reinforced Halberdier'S Greaves
-    - Flametal
-    - Morgen Sinew
-    - Refined Eitr
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 426
-  col: 5
-description: ''
+  - Carapace-reinforced Halberdier's Greaves
+  - Flametal
+  - Morgen Sinew
+  - Refined Eitr
+  amounts:
+  - 1
+  - 30
+  - 12
+  - 8
+  level: 4
+  upgrade:
+  - Flametal
+  - Morgen Sinew
+  - Refined Eitr
+  upgrade_amounts:
+  - 15
+  - 6
+  - 4
+description: Protective greaves that offer quite the kick!
+biome: Ashlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 98

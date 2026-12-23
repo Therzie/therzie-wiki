@@ -1,5 +1,5 @@
-biome: Ashlands
-name: Flametal-Reinforced Warrior's Legguards
+name: Flametal-reinforced Warrior's Legguards
+prefab: ArmorWarriorFlametalLegs_TW
 mod: armory
 kind: armor
 group: Warrior
@@ -7,25 +7,43 @@ tier: Flametal
 set:
   name: Warrior
   effects:
-    - 'Increase damage with Clubs: 7%'
-    - 'Attack Stamina Usage: -16%'
-    - 'Block Stamina Usage: -8%'
-    - 'Clubs Skill: +12'
+  - Increases your damage with clubs by 6%
+  - 'Attack stamina usage: -16%'
+  - 'Block stamina cost: -8%'
+  - Clubs +12
 stats:
-  armor: 38
+  armor: 38 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 15
+  max_level: 4
   upgrade: Flametal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Carapace-Reinforced Warrior'S Legguards
-    - Flametal
-    - Asksvin Hide
-    - Refined Eitr
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 293
-  col: 5
-description: ''
+  - Carapace-reinforced Warrior's Legguards
+  - Flametal
+  - Asksvin Hide
+  - Refined Eitr
+  amounts:
+  - 1
+  - 30
+  - 10
+  - 8
+  level: 4
+  upgrade:
+  - Flametal
+  - Asksvin Hide
+  - Refined Eitr
+  upgrade_amounts:
+  - 15
+  - 5
+  - 4
+description: Wooly pants with metal sheen protection.
+biome: Ashlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 68

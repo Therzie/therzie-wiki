@@ -1,5 +1,5 @@
-biome: Mountains
-name: Silver-Reinforced Assassins Tunic
+name: Silver-reinforced Assassin's Tunic
+prefab: ArmorRogueSilverChest_TW
 mod: armory
 kind: armor
 group: Rogue
@@ -7,23 +7,43 @@ tier: Silver
 set:
   name: Rogue
   effects:
-    - 'Increase damage with Knives: 3%'
-    - 'Knives Skill: +6'
+  - Increases your damage with knives by 3%
+  - 'Sneak stamina usage: -2%'
+  - 'Run stamina usage: -4%'
+  - Knives +6
 stats:
-  armor: 16
+  armor: 16 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Silver
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Iron-Reinforced Assassins Tunic
-    - Silver
-    - Red Jute
-    - Wolf Pelt
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 136
-  col: 4
-description: ''
+  - Iron-reinforced Assassin's Tunic
+  - Silver
+  - Red Jute
+  - Wolf Pelt
+  amounts:
+  - 1
+  - 14
+  - 6
+  - 4
+  level: 3
+  upgrade:
+  - Silver
+  - Red Jute
+  - Wolf Pelt
+  upgrade_amounts:
+  - 7
+  - 3
+  - 2
+description: A silver reinforced, leather tunic.
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 31

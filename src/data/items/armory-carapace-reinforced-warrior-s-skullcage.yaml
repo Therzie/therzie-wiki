@@ -1,5 +1,5 @@
-biome: Mistlands
-name: Carapace-Reinforced Warrior's skullcage
+name: Carapace-reinforced Warrior's Skullcage
+prefab: HelmetWarriorCarapace_TW
 mod: armory
 kind: armor
 group: Warrior
@@ -7,25 +7,42 @@ tier: Carapace
 set:
   name: Warrior
   effects:
-    - 'Increase damage with Clubs: 5%'
-    - 'Attack Stamina Usage: -12%'
-    - 'Block Stamina Usage: -6%'
-    - 'Clubs Skill: +10'
+  - Increases your damage with clubs by 5%
+  - 'Attack stamina usage: -12%'
+  - 'Block stamina cost: -6%'
+  - Clubs +10
 stats:
-  armor: 32
+  armor: 32 (+2 per level)
+  durability: 1200 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Carapace
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Blackmetal-Reinforced Warrior'S Skullcage
-    - Carapace
-    - Refined Eitr
-    - Venomous Fang
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 279
-  col: 3
-description: ''
+  - Blackmetal-reinforced Warrior's Skullcage
+  - Carapace
+  - Refined Eitr
+  - Mandible
+  amounts:
+  - 1
+  - 25
+  - 8
+  - 6
+  level: 4
+  upgrade:
+  - Carapace
+  - Refined Eitr
+  - Mandible
+  upgrade_amounts:
+  - 12
+  - 4
+  - 3
+description: A sturdy carapace helmet, fit for a warrior.
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 63

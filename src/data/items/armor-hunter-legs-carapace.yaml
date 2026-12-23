@@ -1,5 +1,4 @@
-biome: Mistlands
-name: Carapace leather hunting leggings
+name: Carapace Leather Hunting Leggings
 prefab: ArmorHunterLegsCarapace_TW
 mod: armory
 kind: armor
@@ -8,23 +7,44 @@ tier: Carapace
 set:
   name: Hunter
   effects:
-    - Sneak and Run Stamina -10%
-    - Bows and Crossbow +10 Skill
-    - Pierce Damage +10%
+  - 'Sneak stamina usage: -10%'
+  - 'Run stamina usage: -10%'
+  - Bows +10
+  - Crossbows +10
+  - 'Pierce: +8%'
 stats:
-  armor: 25
+  armor: 25 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 10
+  max_level: 4
   upgrade: Carapace
 recipe:
   yields: 1
-  materials:
-    - Blazed Leather Hunting Leggings
-    - Carapace
-    - Soft Tissue
-    - Scale Hide
   station: Armory
-source:
-  sheet: Armory
-  row: 97
-  col: 5
-description: ''
+  materials:
+  - Carapace
+  - Soft Tissue
+  - Scale Hide
+  - Blazed Leather Hunting Leggings
+  amounts:
+  - 12
+  - 12
+  - 10
+  - 1
+  level: 4
+  upgrade:
+  - Carapace
+  - Soft Tissue
+  - Scale Hide
+  upgrade_amounts:
+  - 6
+  - 6
+  - 5
+description: A pair of carapace fur boots.
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 18

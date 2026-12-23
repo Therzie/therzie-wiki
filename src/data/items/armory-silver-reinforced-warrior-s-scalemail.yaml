@@ -1,5 +1,5 @@
-biome: Mountains
-name: Silver-Reinforced Warrior's Scalemail
+name: Silver-reinforced Warrior's Scalemail
+prefab: ArmorWarriorSilverChest_TW
 mod: armory
 kind: armor
 group: Warrior
@@ -7,26 +7,43 @@ tier: Silver
 set:
   name: Warrior
   effects:
-    - 'Increase damage with Clubs: 3%'
-    - 'Health Regen: +8%'
-    - 'Attack Stamina Usage: -4%'
-    - 'Block Stamina Usage: -2%'
-    - 'Clubs Skill: +6'
+  - Increases your damage with clubs by 3%
+  - 'Attack stamina usage: -4%'
+  - 'Block stamina cost: -2%'
+  - Clubs +6
 stats:
-  armor: 20
+  armor: 20 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 15
+  max_level: 4
   upgrade: Silver
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Warrior'S Scalemail
-    - Silver
-    - Crystal
-    - Freeze Gland
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 250
-  col: 4
-description: ''
+  - Warrior's Scalemail
+  - Silver
+  - Crystal
+  - Freeze Gland
+  amounts:
+  - 1
+  - 25
+  - 10
+  - 6
+  level: 3
+  upgrade:
+  - Silver
+  - Crystal
+  - Freeze Gland
+  upgrade_amounts:
+  - 12
+  - 5
+  - 3
+description: A sturdy scalemail to protects one's insides.
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 58
