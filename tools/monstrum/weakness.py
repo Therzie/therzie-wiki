@@ -14,14 +14,15 @@ NAMES = {"Skeleton_DeepNorth": "Frozen Souls"}   # Monstrum's three variants liv
 # by biome, Meadows to Deep North, bosses and their summons with their biome; young are shown on their parent's page
 ORDER = ["Fox_TW", "BossAsmodeus_TW", "Razorback_TW", "BlackBear_TW", "GDAncientShaman_TW", "GDAncientShaman_rootspawn_TW", "BossSvalt_TW",
          "BurningHunger_TW", "RottingElk_TW", "Rotmaw_TW", "HelWraith_TW", "BossVrykolathas_TW", "DamnedOne_TW", "Shark_TW", "GrizzlyBear_TW",
-         "ObsidianGolem_TW", "Prowler_TW", "BearDeepNorth_TW", "Skeleton_DeepNorth", "JotunWitch"]
+         "ObsidianGolem_TW", "Prowler_TW", "BearDeepNorth_TW", "Skeleton_DeepNorth"]
 YOUNG = {"FoxCub_TW", "RazorbackPiggy_TW", "BlackBearCub_TW", "GrizzlyBearCub_TW", "ProwlerCub_TW", "BearDeepNorthCub_TW"}
+VANILLA = {"JotunWitch"}   # Hexen: a vanilla creature Monstrum only adjusts, not listed (Tjeb 2026-12-23)
 
 found = {}
 for line in open(SRC, encoding="utf-8"):
     c = line.rstrip("\n").split("\t")
     if c[0] == "C": found[c[1]] = c
-assert set(ORDER) | YOUNG == set(found), set(found) ^ (set(ORDER) | YOUNG)
+assert set(ORDER) | YOUNG | VANILLA == set(found), set(found) ^ (set(ORDER) | YOUNG | VANILLA)
 
 rows = []
 for prefab in ORDER:

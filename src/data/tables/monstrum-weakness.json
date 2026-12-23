@@ -316,22 +316,6 @@
     "pickaxe": "n/a",
     "health": "800"
    }
-  },
-  {
-   "section": "Monstrum",
-   "name": "Hexen",
-   "resist": {
-    "blunt": "normal",
-    "slash": "normal",
-    "pierce": "normal",
-    "fire": "weak",
-    "poison": "immune",
-    "lightning": "normal",
-    "spirit": "immune",
-    "frost": "very resistant",
-    "pickaxe": "n/a",
-    "health": "800"
-   }
   }
  ]
 }
