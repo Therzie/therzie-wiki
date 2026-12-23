@@ -1,27 +1,46 @@
-name: Warlock hood
+name: Electromancer Hood
 prefab: HelmetSpellslinger_Mistlands_TW
 mod: wizardry
 kind: armor
-group: Armor Mistlands Warlock
+group: Armor Mistlands Electromancer
+description: A magical hood, fit for the starting magic weaver.
 set:
-  name: Armor Mistlands Warlock
+  name: Electromancer
   effects:
-    - 'Elemental Magic: +12'
-    - 'Blood Magic: +12'
-stats:
-  armor: 16
-  eitr_regen: 20%
+  - Elemental Magic +12
+  - Blood Magic +12
+  - 'Eitr without food: +40'
 recipe:
   yields: 1
-  materials:
-    - Electromancer Fabric Bundle
-    - Refined Eitr
-    - Queen Shard
-    - Gjall Trophy
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 175
-  col: 3
-description: ''
+  level: 4
+  materials:
+  - Electromancer Fabric Bundle
+  - Refined Eitr
+  - Queen Shard
+  - Gjall Trophy
+  amounts:
+  - 8
+  - 12
+  - 8
+  - 1
+  upgrade:
+  - Electromancer Fabric Bundle
+  - Refined Eitr
+  - Queen Shard
+  upgrade_amounts:
+  - 4
+  - 6
+  - 4
+stats:
+  armor: 16 (+2 per level)
+  eitr_regen: +20%
+  durability: 1000
+  weight: 1
+  max_level: 4
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 71

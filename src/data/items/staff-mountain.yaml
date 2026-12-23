@@ -1,26 +1,39 @@
-name: Crystaline staff
+name: Crystaline Staff
 prefab: StaffMountain_TW
 mod: wizardry
 kind: weapon
 group: Staffs
-effect: 'Use Health: 15% for Secondary · Secondary: Heal AOE'
-info:
-  - 'Upgrades: Wizard Table'
+description: A righteous weapon enchanted with Baldr's magic, great for healing and putrifying enemies!
 damage:
-  pierce: 8
   frost: 12
-stats:
-  eitr: 5
+  pierce: 8
+damage_max:
+  frost: 18
+skill: Elemental Magic
+effect: 'Secondary: healing area'
 recipe:
   yields: 1
-  materials:
-    - Pure Staff Base
-    - Crystalline Core
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 87
-  col: 9
-description: ''
-notes: ''
+  level: 1
+  materials:
+  - Pure Staff base
+  - Crystalline Core
+  amounts:
+  - 1
+  - 1
+  upgrade:
+  - 'Arcane scroll: ''Cleansing'''
+  upgrade_amounts:
+  - 1
+stats:
+  eitr: 5
+  secondary_eitr: 34
+  secondary_health: 15%
+  durability: 300
+  max_level: 4
 biome: Mountains
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 49

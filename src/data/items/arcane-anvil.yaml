@@ -1,22 +1,26 @@
-name: Arcane anvil
+name: Arcane Anvil
 prefab: ArcaneAnvil_TW
 mod: wizardry
 kind: piece
 group: Stations & Extensions
+description: Magic enchantment station, Wizard Table improvement
 info:
-  - Recipes
-  - Craft Rings, Scrolls, Wood, Cores,
-  - Shards, Enchanted Circlets
-  - Upgrades Wizard Table Lvl 2
+- Crafts shards, scrolls, enchanted wood, staff cores, rings and enchanted circlets
+- Adds 1 level to the Wizard Table
+- 'Highest level: 6, with the other five extensions'
 recipe:
   yields: 1
+  station: Wizard Table
   materials:
-    - Stone
-    - Surtling Core
-    - Elder Shard
-source:
-  sheet: Wizardry
-  row: 5
-  col: 4
-description: ''
+  - Stone
+  - Surtling Core
+  - Elder Shard
+  amounts:
+  - 12
+  - 4
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 2

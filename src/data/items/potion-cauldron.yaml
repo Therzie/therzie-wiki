@@ -1,23 +1,27 @@
-name: Potion cauldron
+name: Potion Cauldron
 prefab: PotionCauldron_TW
 mod: wizardry
 kind: piece
 group: Stations & Extensions
+description: Magic potion station, sorcery improvement
 info:
-  - Recipes
-  - Potions
-  - Upgrades Wizard Table Lvl 4
-  - Upgrades Arcane Anvil Lvl 3
+- Brews potions
+- Adds 1 level to the Wizard Table and the Arcane Anvil
 recipe:
   yields: 1
+  station: Wizard Table
   materials:
-    - Iron
-    - Bronze
-    - Guck
-    - Bonemass Shard
-source:
-  sheet: Wizardry
-  row: 5
-  col: 6
-description: ''
+  - Iron
+  - Bronze
+  - Guck
+  - Bonemass Shard
+  amounts:
+  - 8
+  - 4
+  - 8
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 4

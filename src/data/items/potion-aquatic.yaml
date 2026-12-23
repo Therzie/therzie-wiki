@@ -3,18 +3,24 @@ prefab: PotionAquatic_TW
 mod: wizardry
 kind: item
 group: Potions
-effect: 'Swim: 25 · Fishing: 15'
+description: The sea's grace bottled in a potion.
+effect: 'Swim +25 • Fishing +15 • Duration: 30 min'
 recipe:
-  yields: 1
-  materials:
-    - Moder Shard
-    - Wizard Butter
-    - Raw Fish
-    - Chitin
+  yields: 3
   station: Potion Cauldron
-source:
-  sheet: W.Food
-  row: 65
-  col: 3
-description: ''
+  level: 1
+  materials:
+  - Moder Shard
+  - Wizard Butter
+  - Raw Fish
+  - Chitin
+  amounts:
+  - 2
+  - 3
+  - 6
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 129

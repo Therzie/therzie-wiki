@@ -1,21 +1,26 @@
-name: Ancient spell book
+name: Ancient Spell Book
 prefab: WizardTable_ext2_TW
 mod: wizardry
 kind: piece
 group: Stations & Extensions
+description: Wizard Table improvement
 info:
-  - Upgrades Wizard Table Lvl 5
-  - Upgrades Arcane Anvil Lvl 4
+- Adds 1 level to the Wizard Table and the Arcane Anvil
 recipe:
   yields: 1
+  station: Wizard Table
   materials:
-    - Withered Bones
-    - Ancient Wood
-    - Ooze
-    - Bonemass Shard
-source:
-  sheet: Wizardry
-  row: 5
-  col: 7
-description: ''
+  - Withered Bone
+  - Ancient Bark
+  - Ooze
+  - Bonemass Shard
+  amounts:
+  - 4
+  - 10
+  - 3
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 5

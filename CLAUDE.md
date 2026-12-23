@@ -33,6 +33,10 @@ since the beginning. You assist; editors decide.
   materials, food, saddles, boss weapons). Sheet facts the dump cannot see (boss summon items, cooking recipes) are kept.
 - `tools/armory/build.py`: Armory → YAML (sets, belt, cape and station with recipes and amounts) from `tools/armory/dump.jsonl`, the
   Armory part of the same in-game dump. The Armory tab of the sheet is no longer imported (Tjeb 2026-12-23). Rerun on every Armory release.
+- `tools/wizardry/build.py`: Wizardry → YAML (staffs, sets, circlets, rings, scrolls, materials, stations, food, potions, creatures) from
+  `tools/wizardry/dump.jsonl`, the same in-game dump with Wizardry loaded. Facts the menu dump cannot see (set eitr, station level caps, boss and
+  tree drops, wild mushrooms) are tables at the top of the script: check them against the source on every Wizardry release. The Wizardry,
+  W.Food and W.Creatures tabs of the sheet are no longer imported (since Wizardry 1.3.0).
 - Run the Python tools with `PYTHONUTF8=1` on Windows.
 - `src/pages/`: Warfare overview (`warfare/`, based on the Warfare README), section pages per mod (configured in
   `SECTIONS` in `src/lib/wiki.ts`), item pages (`items/[slug]`), Monstrum weaknesses, materials, to-check list.

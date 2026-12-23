@@ -3,17 +3,22 @@ prefab: ArcaneScroll_SlowfallBuff_TW
 mod: wizardry
 kind: item
 group: Scrolls
-effect: Fall Damage -100%
+description: A powerful buff bound in a magic scroll, this can be used to empower yourself.
+effect: 'Limit fall speed: 5m/s • Fall damage: -100% • Duration: 10 min'
 recipe:
   yields: 1
+  station: Arcane Anvil
+  level: 3
   materials:
-    - 'Arcane Scroll: ''Cleansing'''
-    - Fenris Claw
-    - Surtling Core
-  station: Arcane anvil
-source:
-  sheet: W.Food
-  row: 48
-  col: 12
-description: ''
+  - 'Arcane scroll: ''Cleansing'''
+  - Fenris Claw
+  - Surtling Core
+  amounts:
+  - 1
+  - 2
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 124

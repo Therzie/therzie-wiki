@@ -1,21 +1,25 @@
-name: Magical iron ring
+name: Magical Iron Ring
 prefab: RingSwamp_TW
 mod: wizardry
 kind: armor
 group: Rings
-effect: Elemental MagicSkill +3
+description: An enchanted ring that gives it's wearer +3 skill in elemental magic.
+effect: Elemental Magic +3
 recipe:
   yields: 1
-  materials:
-    - Bonemass Shard
-    - Iron
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 2
-  monstrum:
-    - Withered Bone or Onyx
-source:
-  sheet: Wizardry
-  row: 189
-  col: 4
-description: ''
+  materials:
+  - Bonemass Shard
+  - Iron
+  - Withered Bone
+  amounts:
+  - 4
+  - 4
+  - 2
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 76

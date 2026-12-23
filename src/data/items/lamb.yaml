@@ -1,0 +1,26 @@
+name: Darkhorn Lamb
+prefab: Lamb_TW
+mod: wizardry
+kind: creature
+group: Creatures
+creature:
+  health: 20
+  resist:
+    blunt: normal
+    slash: normal
+    pierce: normal
+    fire: normal
+    poison: normal
+    lightning: normal
+    spirit: immune
+    frost: normal
+drops: []
+info:
+- Young of the Darkhorn
+biome: Meadows
+description: ''
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 138

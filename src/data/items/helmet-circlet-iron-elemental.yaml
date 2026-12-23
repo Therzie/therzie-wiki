@@ -1,24 +1,49 @@
-name: 'Enchanted iron circlet: Elemental'
+name: 'Enchanted Iron Circlet: Elemental'
 prefab: HelmetCircletIron_Elemental_TW
 mod: wizardry
 kind: armor
 group: Circlets Iron
+description: Magically enchanted iron circlet that increases it's wearer's elemental skill.
+set:
+  name: Scholar
+  effects:
+  - Elemental Magic +5
+  - Blood Magic +5
+  - 'Eitr without food: +25'
 effect: Elemental Magic +6
-stats:
-  armor: 8+
 recipe:
   yields: 1
-  materials:
-    - Iron Circlet
-    - Bonemass Shard
-    - Root
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Withered Bone or Onyx
-source:
-  sheet: Wizardry
-  row: 215
-  col: 5
-description: ''
+  materials:
+  - Iron Circlet
+  - Withered Bone
+  - Bonemass Shard
+  - Root
+  amounts:
+  - 1
+  - 4
+  - 4
+  - 6
+  upgrade:
+  - Bonemass Shard
+  - Root
+  - Iron
+  upgrade_amounts:
+  - 2
+  - 1
+  - 3
+  max_level: 4
+stats:
+  armor: 8 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Scholar set
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 87

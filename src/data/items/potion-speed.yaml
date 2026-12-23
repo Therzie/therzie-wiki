@@ -3,18 +3,24 @@ prefab: PotionSpeed_TW
 mod: wizardry
 kind: item
 group: Potions
-effect: Movement Speed +20% · Run Stamina usage -20%
+description: Fast as a shark!
+effect: 'Movement speed: +20% • Run stamina usage: -20% • Duration: 1 min'
 recipe:
-  yields: 1
-  materials:
-    - Yagluth Shard
-    - Devils Tounge
-    - Cloudberries
-    - Guck
+  yields: 2
   station: Potion Cauldron
-source:
-  sheet: W.Food
-  row: 74
-  col: 9
-description: ''
+  level: 1
+  materials:
+  - Yagluth Shard
+  - Devil's Tongue
+  - Cloudberries
+  - Guck
+  amounts:
+  - 2
+  - 4
+  - 4
+  - 8
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 135

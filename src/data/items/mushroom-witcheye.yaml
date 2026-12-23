@@ -1,20 +1,25 @@
-name: Witch eye
+name: Witch Eye
 prefab: MushroomWitcheye_TW
 mod: wizardry
 kind: food
 group: Food Black Forest
-effect: Eitr Regen +1, Movement Speed -3%
+description: Uncooked shrooms, these will spin your stomach!
+effect: 'Eitr regen: +1% • Movement speed: -3% • Duration: 5 min'
 food:
   health: 5
   stamina: 0
   eitr: 15
-recipe:
-  yields: 1
-  materials: []
-  station: Black Forest Spawn
-source:
-  sheet: W.Food
-  row: 2
-  col: 12
-description: ''
+stats:
+  duration: 5 min
+  healing: 1 hp/tick
+info:
+- Grows wild in the Black Forest, in groups of 2 to 3
+- Wild mushrooms grow back 4 hours after picking
+- 'Plant 1 with the Cultivator on cultivated ground: 2 mushrooms after 67 to 83 minutes'
+- Since 1.3.0 there are two to three times as many, but only in areas nobody has explored yet
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 108

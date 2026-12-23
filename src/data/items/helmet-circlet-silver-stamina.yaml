@@ -1,24 +1,49 @@
-name: 'Enchanted silver circlet: Stamina'
+name: 'Enchanted Silver Circlet: Stamina'
 prefab: HelmetCircletSilver_Stamina_TW
 mod: wizardry
 kind: armor
 group: Circlets Silver
-effect: Jump/Dodge/Swim/Run Stamina Use · -7%
-stats:
-  armor: 10+
+description: Magically enchanted silver circlet that reduces it's wearer's stamina movement cost.
+set:
+  name: Magus
+  effects:
+  - Elemental Magic +7
+  - Blood Magic +7
+  - 'Eitr without food: +30'
+effect: 'Jump, dodge, swim and run stamina usage: -7%'
 recipe:
   yields: 1
-  materials:
-    - Silver Circlet
-    - Moder Shard
-    - Crystal
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Freeze Gland or Diamond
-source:
-  sheet: Wizardry
-  row: 228
-  col: 4
-description: ''
+  materials:
+  - Silver Circlet
+  - Freeze Gland
+  - Moder Shard
+  - Crystal
+  amounts:
+  - 1
+  - 4
+  - 4
+  - 8
+  upgrade:
+  - Moder Shard
+  - Crystal
+  - Silver
+  upgrade_amounts:
+  - 2
+  - 2
+  - 3
+  max_level: 5
+stats:
+  armor: 10 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Magus set
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 91

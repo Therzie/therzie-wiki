@@ -1,27 +1,46 @@
-name: Wizard robe
+name: Wizard Robe
 prefab: ArmorSpellSlingerChest_Plains_TW
 mod: wizardry
 kind: armor
 group: Armor Plains Wizard
+description: Enchanted robes to focus the wearers mind.
 set:
-  name: Armor Plains Wizard
+  name: Wizard
   effects:
-    - 'Elemental Magic: +9'
-    - 'Blood Magic: +9'
-stats:
-  armor: 12
-  eitr_regen: 30%
+  - Elemental Magic +9
+  - Blood Magic +9
+  - 'Eitr without food: +35'
 recipe:
   yields: 1
-  materials:
-    - Wizard Fabric Bundle
-    - Blackmetal
-    - Yagluth Shard
-    - Lox Pelt
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 161
-  col: 4
-description: ''
+  level: 4
+  materials:
+  - Wizard Fabric Bundle
+  - Black Metal
+  - Yagluth Shard
+  - Lox Pelt
+  amounts:
+  - 10
+  - 30
+  - 8
+  - 8
+  upgrade:
+  - Wizard Fabric Bundle
+  - Black Metal
+  - Yagluth Shard
+  upgrade_amounts:
+  - 5
+  - 7
+  - 3
+stats:
+  armor: 12 (+2 per level)
+  eitr_regen: +30%
+  durability: 1000
+  weight: 10
+  max_level: 4
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 68

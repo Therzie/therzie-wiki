@@ -1,21 +1,26 @@
-name: Spell cabinet
+name: Spell Cabinet
 prefab: WizardTable_ext3_TW
 mod: wizardry
 kind: piece
 group: Stations & Extensions
+description: Wizard Table improvement
 info:
-  - Upgrades Wizard Table Lvl 6
-  - Upgrades Arcane Anvil Lvl 5
+- Adds 1 level to the Wizard Table and the Arcane Anvil
 recipe:
   yields: 1
+  station: Wizard Table
   materials:
-    - Crystal
-    - Fine Wood
-    - Obsidian
-    - Moder Shard
-source:
-  sheet: Wizardry
-  row: 5
-  col: 8
-description: ''
+  - Crystal
+  - Finewood
+  - Obsidian
+  - Moder Shard
+  amounts:
+  - 7
+  - 12
+  - 5
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 6

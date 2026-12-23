@@ -1,22 +1,33 @@
-name: Jellymass dessert
+name: Jellymass Dessert
 prefab: JellyCakeSwamp_TW
 mod: wizardry
 kind: food
 group: Food Swamp
+description: Sweetened eitr jelly cake with whipped ooze cream.
 food:
   health: 22
   stamina: 27
   eitr: 26
 recipe:
   yields: 1
-  materials:
-    - Deathcap
-    - Ooze
-    - Honey
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 14
-  col: 9
-description: ''
+  level: 2
+  materials:
+  - Deathcap
+  - Ooze
+  - Honey
+  amounts:
+  - 3
+  - 2
+  - 3
+stats:
+  duration: 25 min
+  healing: 2 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 111

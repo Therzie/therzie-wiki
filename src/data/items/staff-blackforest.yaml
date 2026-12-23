@@ -1,26 +1,40 @@
-name: Evergrowth staff
+name: Evergrowth Staff
 prefab: StaffBlackforest_TW
 mod: wizardry
 kind: weapon
 group: Staffs
-effect: 'Secondary: Root Spawns'
-info:
-  - 'Upgrades: Wizard Table'
+description: A living weapon enchanted with Freya's magic, great for rooting your enemies to oblivion!
 damage:
   blunt: 35
   spirit: 5
-stats:
-  eitr: 10
+damage_max:
+  blunt: 53
+  spirit: 8
+skill: Elemental Magic
+effect: 'Secondary: summons roots'
 recipe:
   yields: 1
-  materials:
-    - Gnarly Staff Base
-    - Evergrowth Core
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 87
-  col: 4
-description: ''
-notes: ''
+  level: 1
+  materials:
+  - Gnarly Staff base
+  - Evergrowth Core
+  amounts:
+  - 1
+  - 1
+  upgrade:
+  - 'Arcane scroll: ''Evergrowth'''
+  upgrade_amounts:
+  - 1
+  max_level: 3
+stats:
+  eitr: 10
+  secondary_eitr: 26
+  durability: 250
+  max_level: 4
 biome: Black Forest
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 44

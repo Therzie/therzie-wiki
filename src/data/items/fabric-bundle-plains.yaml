@@ -1,21 +1,30 @@
-name: Wizard fabric bundle
+name: Wizard Fabric Bundle
 prefab: FabricBundle_Plains_TW
 mod: wizardry
 kind: item
 group: Fabric Materials
+description: A collection of quality fabrics for crafting the finest clothes.
 recipe:
-  yields: 1
+  yields: 4
+  station: Cloth Weaving Loom
+  level: 1
   materials:
-    - Black Yarn
-    - Red Yarn
+  - Black Yarn
+  - Red Yarn
+  amounts:
+  - 2
+  - 2
   alternative:
-    - Lox Pelt
-    - Needle
-    - Yagluth Shard
-  station: Robe weaving loom
-source:
-  sheet: Wizardry
-  row: 44
-  col: 6
-description: ''
+  - Lox Pelt
+  - Needle
+  - Yagluth Shard
+  alternative_amounts:
+  - 4
+  - 4
+  - 2
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 22

@@ -1,17 +1,21 @@
-name: White yarn
+name: White Yarn
 prefab: WoolYarn_White_TW
 mod: wizardry
 kind: item
 group: Wool Materials
+description: Used for cloth weaving.
 recipe:
-  yields: 1
+  yields: 4
+  station: Cloth Weaving Loom
+  level: 1
   materials:
-    - Wool
-    - Wolf Pelt
-  station: Robe weaving loom
-source:
-  sheet: Wizardry
-  row: 61
-  col: 4
-description: ''
+  - Wool
+  - Crystal
+  amounts:
+  - 4
+  - 1
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 30

@@ -33,9 +33,10 @@ const TABS = {
   Armory: { mod: 'armory', layout: 'cards', skip: true },
   Monstrum: { mod: 'monstrum', layout: 'creatures' },
   'M.Food': { mod: 'monstrum', layout: 'food' },
-  Wizardry: { mod: 'wizardry', layout: 'cards' },
-  'W.Creatures': { mod: 'wizardry', layout: 'creatures' },
-  'W.Food': { mod: 'wizardry', layout: 'food' },
+  // Wizardry comes from the mod itself since Wizardry 1.3.0 (tools/wizardry/build.py).
+  Wizardry: { mod: 'wizardry', layout: 'cards', skip: true },
+  'W.Creatures': { mod: 'wizardry', layout: 'creatures', skip: true },
+  'W.Food': { mod: 'wizardry', layout: 'food', skip: true },
   // legacy pre 1.0 wiki
   'Weapons-F&I': { mod: 'warfare-fi', layout: 'cards', legacy: true },
   'Armor-F&I': { mod: 'warfare-fi', layout: 'cards', kind: 'armor', legacy: true },

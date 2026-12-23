@@ -1,0 +1,15 @@
+name: Darkhorn Sheep Trophy
+prefab: TrophySheep_TW
+mod: wizardry
+kind: item
+group: Materials
+description: You still have that empty spot on your living room wall that needs decorating..
+drops:
+- from: Darkhorn
+  chance: 15%
+biome: Meadows
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 13

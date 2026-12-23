@@ -1,26 +1,35 @@
-name: Moder shard
+name: Moder Shard
 prefab: ShardModer_TW
 mod: wizardry
 kind: item
 group: Materials
-drops:
-  - from: Moder
-    chance: 1-4x
-  - from: Fenring Mage
-    chance: 1-2x
+description: Tranquil and pure, just like the first snow set upon the mountains..
 recipe:
   yields: 1
-  materials:
-    - Silver
-    - Fenris Claw
-    - Cultist Trophy
-  upgrade:
-    - Bonemass Shard
-    - Silver
   station: Arcane Anvil
-source:
-  sheet: Wizardry
-  row: 17
-  col: 5
-description: ''
+  level: 1
+  materials:
+  - Silver
+  - Fenris Claw
+  - Cultist Trophy
+  amounts:
+  - 5
+  - 2
+  - 1
+  alternative:
+  - Bonemass Shard
+  - Silver
+  alternative_amounts:
+  - 3
+  - 1
+drops:
+- from: Moder
+  chance: 100% (1-4)
+- from: Fenring Mage
+  chance: 100% (1-2)
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 10

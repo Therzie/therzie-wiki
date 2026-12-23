@@ -1,26 +1,35 @@
-name: Yagluth shard
+name: Yagluth Shard
 prefab: ShardYagluth_TW
 mod: wizardry
 kind: item
 group: Materials
-drops:
-  - from: Yagluth
-    chance: 1-5x
-  - from: Goblin Mage
-    chance: 1-2x
+description: You feel pure chaos magic pulsing from the shard!
 recipe:
   yields: 1
-  materials:
-    - Blackmetal
-    - Needle
-    - Fuling Shaman Trophy
-  upgrade:
-    - Moder Shard
-    - Blackmetal
   station: Arcane Anvil
-source:
-  sheet: Wizardry
-  row: 17
-  col: 6
-description: ''
+  level: 1
+  materials:
+  - Black Metal
+  - Needle
+  - Fuling Shaman Trophy
+  amounts:
+  - 5
+  - 2
+  - 1
+  alternative:
+  - Moder Shard
+  - Black Metal
+  alternative_amounts:
+  - 3
+  - 1
+drops:
+- from: Yagluth
+  chance: 100% (1-5)
+- from: Fuling Mage
+  chance: 100% (1-2)
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 11

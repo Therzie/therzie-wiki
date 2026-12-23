@@ -1,26 +1,39 @@
-name: Novice cape
-prefab: CapeSpellslingerBlackforest_TW
+name: Novice Cape
+prefab: CapeSpellslinger_Blackforest_TW
 mod: wizardry
 kind: armor
 group: Armor Black Forest Novice
-set:
-  name: Armor Black Forest Novice
-  effects:
-    - 'Elemental Magic: +3'
-    - 'Blood Magic: +3'
-stats:
-  armor: 1
-  eitr_regen: 2%
+description: A runic cape for the long road.
+effect: 'Eitr regen: +2%'
 recipe:
   yields: 1
-  materials:
-    - Novice Fabric Bundle
-    - Bone Fragments
-    - Elder Shard
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 119
-  col: 6
-description: ''
+  level: 1
+  materials:
+  - Novice Fabric Bundle
+  - Bone Fragments
+  - Elder Shard
+  amounts:
+  - 4
+  - 6
+  - 2
+  upgrade:
+  - Novice Fabric Bundle
+  - Bone Fragments
+  - Elder Shard
+  upgrade_amounts:
+  - 2
+  - 3
+  - 1
+  max_level: 3
+stats:
+  armor: 1 (+1 per level)
+  durability: 500
+  weight: 4
+  max_level: 4
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 58

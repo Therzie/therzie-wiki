@@ -3,18 +3,24 @@ prefab: PotionStoneskin_TW
 mod: wizardry
 kind: item
 group: Potions
-effect: Resistant Blunt/Slash/Pierce · Jump Height/Length -80% · Movement Speed -80%
+description: Hardens your skin for battle.
+effect: 'Resistant vs Blunt • Resistant vs Slash • Resistant vs Pierce • Movement speed: -80% • Jump height: -80% • Jump length: -80% • Duration: 30 s'
 recipe:
-  yields: 1
-  materials:
-    - Yagluth Shard
-    - Devils Tounge
-    - Stone
-    - Obsidian
+  yields: 2
   station: Potion Cauldron
-source:
-  sheet: W.Food
-  row: 74
-  col: 12
-description: ''
+  level: 1
+  materials:
+  - Yagluth Shard
+  - Devil's Tongue
+  - Stone
+  - Obsidian
+  amounts:
+  - 4
+  - 6
+  - 14
+  - 8
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 136

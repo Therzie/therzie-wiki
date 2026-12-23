@@ -1,27 +1,46 @@
-name: Magus hood
+name: Magus Hood
 prefab: HelmetSpellslinger_Mountain_TW
 mod: wizardry
 kind: armor
 group: Armor Mountain Magus
+description: A magical hood, fit for the starting magic weaver.
 set:
-  name: Armor Mountain Magus
+  name: Magus
   effects:
-    - 'Elemental Magic: +7'
-    - 'Blood Magic: +7'
-stats:
-  armor: 10
-  eitr_regen: 12%
+  - Elemental Magic +7
+  - Blood Magic +7
+  - 'Eitr without food: +30'
 recipe:
   yields: 1
-  materials:
-    - Magus Fabric Bundle
-    - Wolf Fang
-    - Moder Shard
-    - Cultist Trophy
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 147
-  col: 3
-description: ''
+  level: 3
+  materials:
+  - Magus Fabric Bundle
+  - Wolf Fang
+  - Moder Shard
+  - Cultist Trophy
+  amounts:
+  - 6
+  - 6
+  - 5
+  - 1
+  upgrade:
+  - Magus Fabric Bundle
+  - Wolf Fang
+  - Moder Shard
+  upgrade_amounts:
+  - 3
+  - 3
+  - 2
+stats:
+  armor: 10 (+2 per level)
+  eitr_regen: +12%
+  durability: 1000
+  weight: 1
+  max_level: 4
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 63

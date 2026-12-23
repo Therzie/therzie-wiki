@@ -1,18 +1,24 @@
-name: Underworld core
+name: Underworld Core
 prefab: Staffcore_Swamp_TW
 mod: wizardry
 kind: item
 group: Staffs Items
+description: This magic core can be enchanted into a magical staff.
 recipe:
   yields: 1
+  station: Arcane Anvil
+  level: 3
   materials:
-    - Withered Bone
-    - Bonemass Shard
-    - Darkhorn Trophy
-  station: Arcane Anvil Level 3
-source:
-  sheet: Wizardry
-  row: 69
-  col: 4
-description: ''
+  - Withered Bone
+  - Bonemass Shard
+  - Darkhorn Sheep Trophy
+  amounts:
+  - 8
+  - 3
+  - 1
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 34

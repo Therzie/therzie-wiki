@@ -1,21 +1,29 @@
-name: Magical infused Yggdrasil wood
+name: Magical Infused Yggdrasil Wood
 prefab: EnchantedWoodMistlands_TW
 mod: wizardry
 kind: item
 group: Enchanted Wood Materials
-drops:
-  - from: Yggdrasil Trees
-    chance: 50%
+description: A rare piece of magical wood, this could be used to craft a nice base for a staff.
 recipe:
-  yields: 1
-  materials:
-    - Yggdrasil Wood
-    - Eitr
-    - Queen Shard
+  yields: 5
   station: Arcane Anvil
-source:
-  sheet: Wizardry
-  row: 33
-  col: 7
-description: ''
+  level: 5
+  materials:
+  - Yggdrasil Wood
+  - Refined Eitr
+  - Queen Shard
+  amounts:
+  - 5
+  - 1
+  - 1
+drops:
+- from: Yggdrasil shoot logs in the Mistlands
+  chance: 50% (3)
+- from: Small Yggdrasil shoots in the Mistlands
+  chance: 30%
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 18

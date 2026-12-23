@@ -1,26 +1,44 @@
-name: Scholar robe
+name: Scholar Robe
 prefab: ArmorSpellSlingerChest_Swamp_TW
 mod: wizardry
 kind: armor
 group: Armor Swamp Scholar
+description: Enchanted robes to focus the wearers mind.
 set:
-  name: Armor Swamp Scholar
+  name: Scholar
   effects:
-    - 'Elemental Magic: +5'
-    - 'Blood Magic: +5'
-stats:
-  armor: 8
-  eitr_regen: 18%
+  - Elemental Magic +5
+  - Blood Magic +5
+  - 'Eitr without food: +25'
 recipe:
   yields: 1
-  materials:
-    - Scholar Fabric Bundle
-    - Iron
-    - Bonemass Shard
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 133
-  col: 4
-description: ''
+  level: 2
+  materials:
+  - Scholar Fabric Bundle
+  - Iron
+  - Bonemass Shard
+  amounts:
+  - 8
+  - 16
+  - 5
+  upgrade:
+  - Scholar Fabric Bundle
+  - Iron
+  - Bonemass Shard
+  upgrade_amounts:
+  - 4
+  - 4
+  - 2
+stats:
+  armor: 8 (+2 per level)
+  eitr_regen: +18%
+  durability: 1000
+  weight: 10
+  max_level: 4
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 60

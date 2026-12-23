@@ -1,0 +1,26 @@
+name: Helling
+prefab: SummonedSurtling_TW
+mod: wizardry
+kind: creature
+group: Summons
+creature:
+  health: 70
+  resist:
+    blunt: normal
+    slash: normal
+    pierce: normal
+    fire: immune
+    poison: normal
+    lightning: normal
+    spirit: immune
+    frost: normal
+drops: []
+info:
+- Summoned by the Firestarter
+biome: Swamp
+description: ''
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 145

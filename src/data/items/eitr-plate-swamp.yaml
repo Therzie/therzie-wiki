@@ -1,24 +1,36 @@
-name: Swamp buffet
+name: Swamp Buffet
 prefab: EitrPlateSwamp_TW
 mod: wizardry
 kind: food
 group: Food Swamp
-effect: Eitr Regen +6%
+description: Cooked food buffet with various regional flavors and Deathcap delight.
+effect: 'Eitr regen: +6% • Duration: 30 min'
 food:
   health: 18
   stamina: 8
   eitr: 55
 recipe:
   yields: 1
-  materials:
-    - Deathcap
-    - Entrails
-    - Turnip
-    - Bloodbag
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 14
-  col: 6
-description: ''
+  level: 2
+  materials:
+  - Deathcap
+  - Entrails
+  - Turnip
+  - Bloodbag
+  amounts:
+  - 3
+  - 3
+  - 2
+  - 2
+stats:
+  duration: 30 min
+  healing: 3 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 110

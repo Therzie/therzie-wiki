@@ -3,18 +3,24 @@ prefab: PotionSneak_TW
 mod: wizardry
 kind: item
 group: Potions
-effect: Sneak +20 · Sneak Stamina Usage -20%
+description: As silent as a cat stalking it's prey.
+effect: 'Sneak stamina usage: -20% • Sneak +20 • Duration: 15 min'
 recipe:
-  yields: 1
-  materials:
-    - Bonemass Shard
-    - Witcheye
-    - Deathcap
-    - Carrot
+  yields: 3
   station: Potion Cauldron
-source:
-  sheet: W.Food
-  row: 74
-  col: 3
-description: ''
+  level: 1
+  materials:
+  - Bonemass Shard
+  - Witch Eye
+  - Deathcap
+  - Carrot
+  amounts:
+  - 2
+  - 3
+  - 3
+  - 3
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 133

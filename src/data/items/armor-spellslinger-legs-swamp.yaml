@@ -1,26 +1,44 @@
-name: Scholar jersey
+name: Scholar Jersey
 prefab: ArmorSpellslingerLegs_Swamp_TW
 mod: wizardry
 kind: armor
 group: Armor Swamp Scholar
+description: Comfy spell pants, perfect for wearing on a lazy afternoon.
 set:
-  name: Armor Swamp Scholar
+  name: Scholar
   effects:
-    - 'Elemental Magic: +5'
-    - 'Blood Magic: +5'
-stats:
-  armor: 8
-  eitr_regen: 18%
+  - Elemental Magic +5
+  - Blood Magic +5
+  - 'Eitr without food: +25'
 recipe:
   yields: 1
-  materials:
-    - Scholar Fabric Bundle
-    - Bloodbag
-    - Bonemass Shard
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 133
-  col: 5
-description: ''
+  level: 2
+  materials:
+  - Scholar Fabric Bundle
+  - Bloodbag
+  - Bonemass Shard
+  amounts:
+  - 6
+  - 4
+  - 3
+  upgrade:
+  - Scholar Fabric Bundle
+  - Bloodbag
+  - Bonemass Shard
+  upgrade_amounts:
+  - 3
+  - 2
+  - 2
+stats:
+  armor: 8 (+2 per level)
+  eitr_regen: +18%
+  durability: 1000
+  weight: 5
+  max_level: 4
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 61

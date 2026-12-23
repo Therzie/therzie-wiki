@@ -47,6 +47,8 @@ const item = z.object({
       upgrade: opt(z.array(z.string())),
       upgrade_amounts: opt(z.array(z.number())),
       alternative: opt(z.array(z.string())),
+      alternative_amounts: opt(z.array(z.number())),
+      max_level: opt(z.number().int()),   // upgrading never needs a higher station level than this
     })
     .nullish().transform((v) => v ?? { yields: 1, materials: [] }),
   checks: z.array(z.string()).nullish().transform((v) => v ?? []),

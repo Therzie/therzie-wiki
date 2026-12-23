@@ -1,22 +1,32 @@
-name: Honey glazed eitr berry
+name: Honey Glazed Eitr Berry
 prefab: BerryCandyBlackForest_TW
 mod: wizardry
 kind: food
 group: Food Black Forest
+description: Eating that is gonna cost you your tooth enamel..
 food:
   health: 17
   stamina: 19
-  eitr: 17
+  eitr: 19
 recipe:
   yields: 1
-  materials:
-    - Witch Eye
-    - Blueberries
-    - Honey
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 2
-  col: 9
-description: ''
+  level: 1
+  materials:
+  - Witch Eye
+  - Blueberries
+  - Honey
+  amounts:
+  - 2
+  - 4
+  - 3
+stats:
+  duration: 25 min
+  healing: 2 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 107

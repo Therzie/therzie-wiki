@@ -1,4 +1,3 @@
-biome: Meadows
 name: Darkhorn
 prefab: Sheep_TW
 mod: wizardry
@@ -16,20 +15,23 @@ creature:
     spirit: immune
     frost: normal
   spawn:
-    - when: Day
-      chance: 20%
-    - when: Night
-      chance: 14%
+  - when: Day
+    chance: 20%
+  - when: Night
+    chance: 14%
 drops:
-  - from: Wool
-    chance: 100%
-  - from: Raw Meat
-    chance: 60%
-  - from: Darkhorn Trophy
-    chance: 15%
-source:
-  sheet: W.Creatures
-  row: 2
-  col: 3
+- from: Wool
+  chance: 100%
+- from: Boar Meat
+  chance: 60%
+- from: Darkhorn Sheep Trophy
+  chance: 15%
+info:
+- Tameable; eats Raspberries, Dandelion, Blueberries, Mushroom, Carrot, Onion, Barley, Thistle, Yellow Mushroom, Turnip, Cloudberries
+biome: Meadows
 description: ''
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 137

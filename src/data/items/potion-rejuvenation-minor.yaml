@@ -3,18 +3,24 @@ prefab: PotionRejuvenationMinor_TW
 mod: wizardry
 kind: item
 group: Potions
-effect: 'Health: 32 · Stamina: 28 · Eitr 55'
+description: That kicks like a Abomination!
+effect: 'Health: +32 over 4 s • Stamina: +28 over 4 s • Eitr: +55 over 4 s • Cooldown: 8 min'
 recipe:
-  yields: 1
-  materials:
-    - Bonemass Shard
-    - Minor Healing Mead
-    - Minor Stamina Mead
-    - Small Eitr Mead
+  yields: 3
   station: Potion Cauldron
-source:
-  sheet: W.Food
-  row: 65
-  col: 9
-description: ''
+  level: 1
+  materials:
+  - Bonemass Shard
+  - Minor Healing Mead
+  - Minor Stamina Mead
+  - Small eitr mead
+  amounts:
+  - 2
+  - 2
+  - 2
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 131

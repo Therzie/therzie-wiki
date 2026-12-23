@@ -1,27 +1,40 @@
-name: Wizard cape
+name: Wizard Cape
 prefab: CapeSpellslinger_Plains_TW
 mod: wizardry
 kind: armor
 group: Armor Plains Wizard
-effect: 'Eitr Regen: 5%, Resistant VS Fire'
-set:
-  name: Armor Plains Wizard
-  effects:
-    - 'Elemental Magic: +9'
-    - 'Blood Magic: +9'
-stats:
-  armor: 1
+description: A runic cape for the long road.
+effect: 'Eitr regen: +5% • Resistant vs Fire'
 recipe:
   yields: 1
-  materials:
-    - Wizard Fabric Bundle
-    - Needle
-    - Yagluth Shard
-    - Blackmetal
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 161
-  col: 6
-description: ''
+  level: 4
+  materials:
+  - Wizard Fabric Bundle
+  - Needle
+  - Yagluth Shard
+  - Black Metal
+  amounts:
+  - 6
+  - 6
+  - 4
+  - 4
+  upgrade:
+  - Wizard Fabric Bundle
+  - Needle
+  - Yagluth Shard
+  upgrade_amounts:
+  - 3
+  - 3
+  - 1
+stats:
+  armor: 1 (+1 per level)
+  durability: 500
+  weight: 4
+  max_level: 4
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 70

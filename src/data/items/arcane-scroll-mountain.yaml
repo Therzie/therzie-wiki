@@ -3,16 +3,26 @@ prefab: ArcaneScroll_Mountain_TW
 mod: wizardry
 kind: item
 group: Scrolls (Upgrade Staffs)
+description: A powerful upgrade spell bound in a magic scroll, this can be used to upgrade your staff.
 recipe:
   yields: 1
+  station: Arcane Anvil
+  level: 3
   materials:
-    - Moder Shard
-    - Crystal
-    - Freeze Gland
-  station: Arcane Anvil Level 3
-source:
-  sheet: Wizardry
-  row: 78
-  col: 5
-description: ''
+  - Moder Shard
+  - Crystal
+  - Freeze Gland
+  amounts:
+  - 4
+  - 6
+  - 2
+  alternative:
+  - 'Arcane scroll: ''Underworld'''
+  alternative_amounts:
+  - 3
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 40

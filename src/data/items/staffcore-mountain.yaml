@@ -1,18 +1,24 @@
-name: Crystalline core
+name: Crystalline Core
 prefab: Staffcore_Mountain_TW
 mod: wizardry
 kind: item
 group: Staffs Items
+description: This magic core can be enchanted into a magical staff.
 recipe:
   yields: 1
+  station: Arcane Anvil
+  level: 5
   materials:
-    - Crystal
-    - Obsidian
-    - Moder Shard
-  station: Arcane Anvil Level 5
-source:
-  sheet: Wizardry
-  row: 69
-  col: 5
-description: ''
+  - Crystal
+  - Obsidian
+  - Moder Shard
+  amounts:
+  - 15
+  - 10
+  - 4
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 35

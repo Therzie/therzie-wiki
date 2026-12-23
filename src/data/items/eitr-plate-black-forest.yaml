@@ -1,24 +1,35 @@
-name: Black forest buffet
+name: Black forest Buffet
 prefab: EitrPlateBlackForest_TW
 mod: wizardry
 kind: food
 group: Food Black Forest
-effect: Eitr Regen +4%
+description: Cooked food buffet with various regional flavors and Witcheye delight.
+effect: 'Eitr regen: +4% • Duration: 30 min'
 food:
   health: 14
   stamina: 6
   eitr: 45
 recipe:
   yields: 1
-  materials:
-    - Witch Eye
-    - Raw Deer Meat
-    - Blueberries
-    - Thistle
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 2
-  col: 6
-description: ''
+  level: 1
+  materials:
+  - Witch Eye
+  - Deer Meat
+  - Blueberries
+  - Thistle
+  amounts:
+  - 3
+  - 2
+  - 2
+  - 1
+stats:
+  duration: 25 min
+  healing: 2 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 106

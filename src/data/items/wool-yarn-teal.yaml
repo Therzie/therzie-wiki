@@ -1,17 +1,21 @@
-name: Teal yarn
+name: Teal Yarn
 prefab: WoolYarn_Teal_TW
 mod: wizardry
 kind: item
 group: Wool Materials
+description: Used for cloth weaving.
 recipe:
-  yields: 1
+  yields: 4
+  station: Cloth Weaving Loom
+  level: 1
   materials:
-    - Wool
-    - Refined Eitr
-  station: Robe weaving loom
-source:
-  sheet: Wizardry
-  row: 61
-  col: 6
-description: ''
+  - Wool
+  - Refined Eitr
+  amounts:
+  - 4
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 32

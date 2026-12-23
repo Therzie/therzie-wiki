@@ -1,23 +1,29 @@
-name: Elder shard
+name: Elder Shard
 prefab: ShardElder_TW
 mod: wizardry
 kind: item
 group: Materials
-drops:
-  - from: Elder
-    chance: 1-3x
-  - from: Greydwarf Mage
-    chance: 1-2x
+description: You feel the built up rage of the forest within..
 recipe:
   yields: 1
-  materials:
-    - Bronze
-    - Ancient Seed
-    - Greydwarf Shaman Trophy
   station: Arcane Anvil
-source:
-  sheet: Wizardry
-  row: 17
-  col: 3
-description: ''
+  level: 1
+  materials:
+  - Bronze
+  - Ancient Seed
+  - Greydwarf Shaman Trophy
+  amounts:
+  - 5
+  - 2
+  - 1
+drops:
+- from: The Elder
+  chance: 100% (1-3)
+- from: Greydwarf Mage
+  chance: 100% (1-2)
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 8

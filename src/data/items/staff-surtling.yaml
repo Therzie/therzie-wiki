@@ -3,24 +3,36 @@ prefab: StaffSurtling_TW
 mod: wizardry
 kind: weapon
 group: Staffs
-info:
-  - 'Upgrades: Wizard Table 4+'
+description: A wicked magic infused head to summon demonic friends with..
+damage: {}
+skill: Blood Magic
+recipe:
+  yields: 1
+  station: Wizard Table
+  level: 3
+  materials:
+  - Surtling Core
+  - Bonemass Shard
+  - Surtling Trophy
+  amounts:
+  - 12
+  - 6
+  - 1
+  upgrade:
+  - Surtling Core
+  - 'Arcane scroll: ''Underworld'''
+  upgrade_amounts:
+  - 4
+  - 1
+  max_level: 5
 stats:
   eitr: 40
   use_health: 25%
-recipe:
-  yields: 1
-  materials:
-    - Surtling Core
-    - Bonemass Shard
-    - Surtling Trophy
-  station: Arcane Anvil 3
-checks:
-  - No damage values in the sheet
-source:
-  sheet: Wizardry
-  row: 87
-  col: 7
-description: ''
-notes: 'Blood magic staff. Summons a Surtling.'
+  durability: 200
+  max_level: 4
 biome: Swamp
+notes: Blood magic staff. Summons a Surtling.
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 47

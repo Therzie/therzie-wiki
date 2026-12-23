@@ -1,27 +1,46 @@
-name: Warlock robe
+name: Electromancer Robe
 prefab: ArmorSpellSlingerChest_Mistlands_TW
 mod: wizardry
 kind: armor
-group: Armor Mistlands Warlock
+group: Armor Mistlands Electromancer
+description: Enchanted robes to focus the wearers mind.
 set:
-  name: Armor Mistlands Warlock
+  name: Electromancer
   effects:
-    - 'Elemental Magic: +12'
-    - 'Blood Magic: +12'
-stats:
-  armor: 16
-  eitr_regen: 40%
+  - Elemental Magic +12
+  - Blood Magic +12
+  - 'Eitr without food: +40'
 recipe:
   yields: 1
-  materials:
-    - Electromancer Fabric Bundle
-    - Blackmetal
-    - Queen Shard
-    - Lox Pelt
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 175
-  col: 4
-description: ''
+  level: 4
+  materials:
+  - Electromancer Fabric Bundle
+  - Carapace
+  - Queen Shard
+  - Scale Hide
+  amounts:
+  - 10
+  - 20
+  - 8
+  - 5
+  upgrade:
+  - Electromancer Fabric Bundle
+  - Carapace
+  - Queen Shard
+  upgrade_amounts:
+  - 5
+  - 5
+  - 4
+stats:
+  armor: 16 (+2 per level)
+  eitr_regen: +40%
+  durability: 1000
+  weight: 10
+  max_level: 4
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 72

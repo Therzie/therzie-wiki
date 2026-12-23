@@ -1,21 +1,30 @@
-name: Scholar fabric bundle
+name: Scholar Fabric Bundle
 prefab: FabricBundle_Swamp_TW
 mod: wizardry
 kind: item
 group: Fabric Materials
+description: A collection of quality fabrics for crafting the finest clothes.
 recipe:
-  yields: 1
+  yields: 4
+  station: Cloth Weaving Loom
+  level: 1
   materials:
-    - Brown Yarn
-    - Green Yarn
+  - Brown Yarn
+  - Green Yarn
+  amounts:
+  - 2
+  - 2
   alternative:
-    - Ooze
-    - Guck
-    - Bonemass Shard
-  station: Robe weaving loom
-source:
-  sheet: Wizardry
-  row: 44
-  col: 4
-description: ''
+  - Ooze
+  - Guck
+  - Bonemass Shard
+  alternative_amounts:
+  - 8
+  - 8
+  - 2
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 20

@@ -3,16 +3,20 @@ prefab: ArcaneScroll_SpeedBuff_TW
 mod: wizardry
 kind: item
 group: Scrolls
-effect: Movement Speed +4%
+description: A powerful buff bound in a magic scroll, this can be used to empower yourself.
+effect: 'Movement speed: +4% • Run stamina usage: -20% • Duration: 25 min'
 recipe:
-  yields: 1
+  yields: 2
+  station: Arcane Anvil
+  level: 3
   materials:
-    - 'Arcane Scroll: ''Evergrowth'''
-    - 'Arcane Scroll: ''Cleansing'''
-  station: Arcane anvil
-source:
-  sheet: W.Food
-  row: 48
-  col: 6
-description: ''
+  - 'Arcane scroll: ''Evergrowth'''
+  - 'Arcane scroll: ''Cleansing'''
+  amounts:
+  - 1
+  - 1
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 122

@@ -1,22 +1,33 @@
-name: Brain chill
+name: Brain Chill
 prefab: IceHornMountain_TW
 mod: wizardry
 kind: food
 group: Food Mountain
+description: Delicious eitr icecream in a horn, don't eat too fast!
 food:
   health: 29
-  stamina: 15
+  stamina: 33
   eitr: 33
 recipe:
   yields: 1
-  materials:
-    - Wizard Butter
-    - Freeze Gland
-    - Honey
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 25
-  col: 9
-description: ''
+  level: 3
+  materials:
+  - Wizard Butter
+  - Freeze Gland
+  - Honey
+  amounts:
+  - 3
+  - 1
+  - 4
+stats:
+  duration: 25 min
+  healing: 3 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 115

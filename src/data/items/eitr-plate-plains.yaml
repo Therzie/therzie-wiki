@@ -1,24 +1,36 @@
-name: Plains buffet
+name: Plains Buffet
 prefab: EitrPlatePlains_TW
 mod: wizardry
 kind: food
 group: Food Plains
-effect: Eitr Regen +10%
+description: Spicy food buffet with various regional flavors and Devil's tongue delight
+effect: 'Eitr regen: +10% • Duration: 30 min'
 food:
   health: 24
   stamina: 12
   eitr: 75
 recipe:
   yields: 1
-  materials:
-    - Devil'S Tongue
-    - Lox Meat
-    - Cloudberries
-    - Barley Flour
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 36
-  col: 6
-description: ''
+  level: 4
+  materials:
+  - Devil's Tongue
+  - Lox Meat
+  - Cloudberries
+  - Barley Flour
+  amounts:
+  - 3
+  - 3
+  - 2
+  - 1
+stats:
+  duration: 30 min
+  healing: 4 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 118

@@ -1,20 +1,25 @@
-name: Wizard butter
+name: Wizard Butter
 prefab: MushroomWizardbutter_TW
 mod: wizardry
 kind: food
 group: Food Mountain
-effect: Eitr Regen +2, Weak VS Frost
+description: Uncooked shrooms, these will spin your stomach!
+effect: 'Eitr regen: +2% • Weak vs Frost • Movement speed: -3% • Duration: 5 min'
 food:
   health: 5
   stamina: 0
   eitr: 21
-recipe:
-  yields: 1
-  materials: []
-  station: Mountain Spawn
-source:
-  sheet: W.Food
-  row: 25
-  col: 12
-description: ''
+stats:
+  duration: 5 min
+  healing: 1 hp/tick
+info:
+- Grows wild in the Mountains, in groups of 2 to 3
+- Wild mushrooms grow back 4 hours after picking
+- 'Plant 1 with the Cultivator on cultivated ground: 2 mushrooms after 67 to 83 minutes'
+- Since 1.3.0 there are two to three times as many, but only in areas nobody has explored yet
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 116

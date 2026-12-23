@@ -1,22 +1,32 @@
-name: Witcheye soup
+name: Witcheye Soup
 prefab: ShroomSoupBlackForest_TW
 mod: wizardry
 kind: food
 group: Food Black Forest
+description: A simple yet delicious eitr soup, made with Witcheye mushrooms.
 food:
   health: 25
   stamina: 21
   eitr: 10
 recipe:
   yields: 1
-  materials:
-    - Witch Eye
-    - Mushroom
-    - Raw Meat
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 2
-  col: 3
-description: ''
+  level: 1
+  materials:
+  - Witch Eye
+  - Mushroom
+  - Boar Meat
+  amounts:
+  - 3
+  - 4
+  - 2
+stats:
+  duration: 25 min
+  healing: 2 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 105
