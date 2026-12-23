@@ -1,27 +1,45 @@
-name: Warrior's skullcage
+name: Warrior's Skullcage
+prefab: HelmetWarrior_TW
 mod: armory
 kind: armor
 group: Warrior
 set:
   name: Warrior
   effects:
-    - 'Increase damage with Clubs: 2%'
-    - 'Clubs Skill: +4'
+  - Increases your damage with clubs by 2%
+  - Clubs +4
 stats:
-  armor: 14
+  armor: 14 (+2 per level)
+  durability: 1000 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Iron Helmet
-    - Iron
-    - Rotten Pelt
-    - Withered Bone
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 238
-  col: 3
-description: ''
+  - Iron Helmet
+  - Iron
+  - Rotten Pelt
+  - Withered Bone
+  amounts:
+  - 1
+  - 12
+  - 6
+  - 3
+  level: 2
+  upgrade:
+  - Iron
+  - Rotten Pelt
+  - Withered Bone
+  upgrade_amounts:
+  - 12
+  - 3
+  - 2
+description: A sturdy iron helmet, fit for a warrior.
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 54

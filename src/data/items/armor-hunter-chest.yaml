@@ -1,4 +1,4 @@
-name: Black leather hunting vest
+name: Black Leather Hunting Vest
 prefab: ArmorHunterChest_TW
 mod: armory
 kind: armor
@@ -6,22 +6,38 @@ group: Hunter
 set:
   name: Hunter
   effects:
-    - Sneak and Run Stamina Usage -2%
-    - Bows and Crossbow +2 Skill
-    - Pierce Damage +2%
+  - Bows +2
+  - Crossbows +2
+  - 'Pierce: +2%'
 stats:
-  armor: 5
+  armor: 5 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
-  materials:
-    - Bear Hide
-    - Bronze
-    - Troll Bone
   station: Armory
-source:
-  sheet: Armory
-  row: 41
-  col: 4
-description: ''
+  materials:
+  - Bear Hide
+  - Bronze
+  - Troll Bone
+  amounts:
+  - 8
+  - 6
+  - 2
+  level: 1
+  upgrade:
+  - Bear Hide
+  - Bronze
+  upgrade_amounts:
+  - 4
+  - 3
+description: A black leather vest adorned with claw shoulderpads and war paint.
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 5

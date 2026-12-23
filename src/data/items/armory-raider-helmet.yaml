@@ -1,28 +1,43 @@
 name: Raider Helmet
+prefab: HelmetVigorous_TW
 mod: armory
 kind: armor
 group: Vigorous
 set:
   name: Vigorous
   effects:
-    - 'Increase damage with Axes: 1%'
-    - 'Axe Skill: +2'
+  - Increases your damage with axes by 1%
+  - Axes +2
 stats:
-  armor: 8
+  armor: 8 (+2 per level)
+  durability: 1000 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Bronze Helmet
-    - Bronze
-    - Bone Fragments
+  - Bronze Helmet
+  - Bronze
+  - Bone Fragments
+  amounts:
+  - 1
+  - 6
+  - 4
+  level: 1
   upgrade:
-    - Deer Hide
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 172
-  col: 3
-description: ''
+  - Bronze
+  - Bone Fragments
+  - Deer Hide
+  upgrade_amounts:
+  - 3
+  - 2
+  - 1
+description: Bronze helmet that protects your skull from fatal blows.
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 39

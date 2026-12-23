@@ -1,5 +1,5 @@
-biome: Swamp
-name: Iron-Reinforced Assasin's hood
+name: Iron-reinforced Assassin's Hood
+prefab: HelmetRogueIron_TW
 mod: armory
 kind: armor
 group: Rogue
@@ -7,24 +7,39 @@ tier: Iron
 set:
   name: Rogue
   effects:
-    - 'Increase damage with Knives: 2%'
-    - 'Knives Skill: +4'
+  - Increases your damage with knives by 2%
+  - Knives +4
 stats:
-  armor: 10
+  armor: 10 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 1
+  max_level: 4
   upgrade: Iron
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Assasin'S Hood
-    - Iron
-    - Rotten Pelt
+  - Assassin's Hood
+  - Iron
+  - Rotten Pelt
+  amounts:
+  - 1
+  - 12
+  - 4
+  level: 2
   upgrade:
-    - Ooze
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 124
-  col: 3
-description: ''
+  - Iron
+  - Rotten Pelt
+  - Ooze
+  upgrade_amounts:
+  - 6
+  - 2
+  - 3
+description: A leather hood that hides your face.
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 27

@@ -31,6 +31,8 @@ since the beginning. You assist; editors decide.
   `extract_affixes.py` reads the infusion texts from the mod source.
 - `tools/monstrum/build.py`: Monstrum → YAML (creatures with health, resistances, drops, spawns, tameable; trophies,
   materials, food, saddles, boss weapons). Sheet facts the dump cannot see (boss summon items, cooking recipes) are kept.
+- `tools/armory/build.py`: Armory → YAML (sets, belt, cape and station with recipes and amounts) from `tools/armory/dump.jsonl`, the
+  Armory part of the same in-game dump. The Armory tab of the sheet is no longer imported (Tjeb 2026-12-23). Rerun on every Armory release.
 - Run the Python tools with `PYTHONUTF8=1` on Windows.
 - `src/pages/`: Warfare overview (`warfare/`, based on the Warfare README), section pages per mod (configured in
   `SECTIONS` in `src/lib/wiki.ts`), item pages (`items/[slug]`), Monstrum weaknesses, materials, to-check list.

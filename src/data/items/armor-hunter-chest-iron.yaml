@@ -1,5 +1,4 @@
-biome: Swamp
-name: Rotten hunting vest
+name: Rotten Hunting Vest
 prefab: ArmorHunterChestIron_TW
 mod: armory
 kind: armor
@@ -8,22 +7,38 @@ tier: Iron
 set:
   name: Hunter
   effects:
-    - Sneak and Run Stamina -4%
-    - Bows and Crossbow +4 Skill
-    - Pierce Damage +4%
+  - Bows +4
+  - Crossbows +4
+  - 'Pierce: +4%'
 stats:
-  armor: 10
+  armor: 10 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Iron
 recipe:
   yields: 1
-  materials:
-    - Black Leather Hunting Vest
-    - Iron
-    - Rotten Pelt
   station: Armory
-source:
-  sheet: Armory
-  row: 55
-  col: 4
-description: ''
+  materials:
+  - Rotten Pelt
+  - Iron
+  - Black Leather Hunting Vest
+  amounts:
+  - 10
+  - 12
+  - 1
+  level: 2
+  upgrade:
+  - Rotten Pelt
+  - Iron
+  upgrade_amounts:
+  - 4
+  - 6
+description: A rotten leather vest adorned with claw shoulderpads and war paint.
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 8

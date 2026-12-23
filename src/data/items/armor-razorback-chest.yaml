@@ -1,4 +1,4 @@
-name: Razorback bronze vest
+name: Razorback Bronze Vest
 prefab: ArmorRazorbackChest_TW
 mod: armory
 kind: armor
@@ -6,21 +6,40 @@ group: Razortusker
 set:
   name: Razortusker
   effects:
-    - 'Stamina Regen: +5%'
-    - Attack and Block Stamina Usage -2%
-    - 'Polearms/Spears Skill: +5'
+  - 'Stamina regen: +5%'
+  - 'Attack stamina usage: -2%'
+  - 'Block stamina cost: -2%'
+  - Polearms +5
+  - Spears +5
 stats:
-  armor: 7
+  armor: 7 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -4%
+  weight: 5
+  max_level: 4
+  upgrade: Base
 recipe:
   yields: 1
-  materials:
-    - Razorback Leather
-    - Razorback Tusk
-    - Bronze
   station: Armory
-source:
-  sheet: Armory
-  row: 28
-  col: 4
-description: ''
+  materials:
+  - Razorback Leather
+  - Bronze
+  - Razorback Tusk
+  amounts:
+  - 12
+  - 6
+  - 2
+  level: 1
+  upgrade:
+  - Razorback Leather
+  - Bronze
+  upgrade_amounts:
+  - 6
+  - 3
+description: A black leather bronze vest with tusk shoulderpads.
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 2

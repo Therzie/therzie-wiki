@@ -1,5 +1,5 @@
-biome: Mountains
-name: Silver-Reinforced Raider Vest
+name: Silver-reinforced Raider Vest
+prefab: ArmorVigorousSilverChest_TW
 mod: armory
 kind: armor
 group: Vigorous
@@ -7,25 +7,43 @@ tier: Silver
 set:
   name: Vigorous
   effects:
-    - 'Increase damage with Axes: 3%'
-    - 'Attack Stamina Usage: -4%'
-    - 'Block Stamina Usage: -2%'
-    - 'Axe Skill: +6'
+  - Increases your damage with axes by 3%
+  - 'Attack stamina usage: -4%'
+  - 'Block stamina cost: -2%'
+  - Axes +6
 stats:
-  armor: 20
+  armor: 20 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Silver
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Iron-Reinforced Raider Vest
-    - Silver
-    - Wolf Pelt
-    - Crystal
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 196
-  col: 4
-description: ''
+  - Iron-reinforced Raider Vest
+  - Silver
+  - Wolf Pelt
+  - Crystal
+  amounts:
+  - 1
+  - 25
+  - 6
+  - 6
+  level: 3
+  upgrade:
+  - Silver
+  - Wolf Pelt
+  - Crystal
+  upgrade_amounts:
+  - 12
+  - 3
+  - 3
+description: A loose vest with some metal protection sewn in.
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 46

@@ -1,5 +1,5 @@
-biome: Mistlands
-name: Carapace-Reinforced Fenrir Hood
+name: Carapace-reinforced Fenrir Hood
+prefab: HelmetFenrirCarapace_TW
 mod: armory
 kind: armor
 group: Fenrir
@@ -7,25 +7,43 @@ tier: Carapace
 set:
   name: Fenrir
   effects:
-    - 'Increase damage with Fists: 5%'
-    - 'Attack Stamina Usage: -9%'
-    - 'Run Stamina Usage: -9%'
-    - 'Fists Skill: +10'
+  - Increases your damage with unarmed by 5%
+  - 'Attack stamina usage: -9%'
+  - 'Run stamina usage: -9%'
+  - Fists +10
 stats:
-  armor: 28
+  armor: 28 (+2 per level)
+  durability: 1200 (+200 per level)
+  movement: +2%
+  weight: 1
+  max_level: 4
   upgrade: Carapace
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Blackmetal-Reinforced Fenrir Hood
-    - Carapace
-    - Refined Eitr
-    - Venomous Fang
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 386
-  col: 3
-description: ''
+  - Blackmetal-reinforced Fenrir Hood
+  - Carapace
+  - Refined Eitr
+  - Mandible
+  amounts:
+  - 1
+  - 25
+  - 8
+  - 6
+  level: 4
+  upgrade:
+  - Carapace
+  - Refined Eitr
+  - Mandible
+  upgrade_amounts:
+  - 12
+  - 4
+  - 3
+description: A furry hood made of wolf hair, you feel an insatiable lust for blood..
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 87

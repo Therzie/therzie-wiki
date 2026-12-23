@@ -1,4 +1,4 @@
-name: Assassins Tunic
+name: Assassin's Tunic
 prefab: ArmorRogueChest_TW
 mod: armory
 kind: armor
@@ -6,22 +6,39 @@ group: Rogue
 set:
   name: Rogue
   effects:
-    - 'Increase damage with Knives: 1%'
-    - 'Knives Skill: +2'
+  - Increases your damage with knives by 1%
+  - Knives +2
 stats:
-  armor: 6
+  armor: 6 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Troll Leather Tunic
-    - Bone Fragments
-    - Troll Bone
+  - Troll Leather Tunic
+  - Bone Fragments
+  - Troll Bone
+  amounts:
+  - 1
+  - 10
+  - 2
+  level: 1
   upgrade:
-    - Troll Hide
-source:
-  sheet: Armory
-  row: 111
-  col: 4
-description: ''
+  - Bone Fragments
+  - Troll Bone
+  - Troll Hide
+  upgrade_amounts:
+  - 4
+  - 1
+  - 3
+description: A black dyed leather tunic.
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 25

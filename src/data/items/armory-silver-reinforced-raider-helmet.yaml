@@ -1,5 +1,5 @@
-biome: Mountains
-name: Silver-Reinforced Raider Helmet
+name: Silver-reinforced Raider Helmet
+prefab: HelmetVigorousSilver_TW
 mod: armory
 kind: armor
 group: Vigorous
@@ -7,25 +7,42 @@ tier: Silver
 set:
   name: Vigorous
   effects:
-    - 'Increase damage with Axes: 3%'
-    - 'Attack Stamina Usage: -4%'
-    - 'Block Stamina Usage: -2%'
-    - 'Axe Skill: +6'
+  - Increases your damage with axes by 3%
+  - 'Attack stamina usage: -4%'
+  - 'Block stamina cost: -2%'
+  - Axes +6
 stats:
-  armor: 20
+  armor: 20 (+2 per level)
+  durability: 1000 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Silver
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Iron-Reinforced Raider Helmet
-    - Silver
-    - Obsidian
-    - Wolf Fang
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 196
-  col: 3
-description: ''
+  - Iron-reinforced Raider Helmet
+  - Silver
+  - Obsidian
+  - Wolf Fang
+  amounts:
+  - 1
+  - 25
+  - 12
+  - 6
+  level: 3
+  upgrade:
+  - Silver
+  - Obsidian
+  - Wolf Fang
+  upgrade_amounts:
+  - 12
+  - 6
+  - 3
+description: Silver helmet that protects your skull from fatal blows.
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 45

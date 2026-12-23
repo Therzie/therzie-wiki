@@ -1,5 +1,5 @@
-biome: Plains
-name: Blackmetal-Reinforced Fenrir Hood
+name: Blackmetal-reinforced Fenrir Hood
+prefab: HelmetFenrirBM_TW
 mod: armory
 kind: armor
 group: Fenrir
@@ -7,25 +7,43 @@ tier: Blackmetal
 set:
   name: Fenrir
   effects:
-    - 'Increase damage with Fists: 4%'
-    - 'Attack Stamina Usage: -6%'
-    - 'Run Stamina Usage: -6%'
-    - 'Fists Skill: +8'
+  - Increases your damage with unarmed by 4%
+  - 'Attack stamina usage: -6%'
+  - 'Run stamina usage: -6%'
+  - Fists +8
 stats:
-  armor: 22
+  armor: 22 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +2%
+  weight: 1
+  max_level: 4
   upgrade: Blackmetal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Fenrir Hood
-    - Blackmetal
-    - Linen Thread
-    - Lox Pelt
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 373
-  col: 3
-description: ''
+  - Fenrir Hood
+  - Black Metal
+  - Linen Thread
+  - Lox Pelt
+  amounts:
+  - 1
+  - 20
+  - 12
+  - 8
+  level: 4
+  upgrade:
+  - Black Metal
+  - Linen Thread
+  - Lox Pelt
+  upgrade_amounts:
+  - 10
+  - 6
+  - 4
+description: A furry hood made of wolf hair, you feel an insatiable lust for blood..
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 84

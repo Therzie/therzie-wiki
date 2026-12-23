@@ -1,29 +1,47 @@
-name: Skirmisher's faceguard
+name: Skirmisher's Faceguard
+prefab: HelmetLegion_TW
 mod: armory
 kind: armor
 group: Legion
 set:
   name: Legion
   effects:
-    - 'Increase damage with Spears: 5%'
-    - 'Block Stamina Usage: -9%'
-    - 'Run Stamina Usage: -9%'
-    - 'Spears Skill: +10'
+  - Increases your damage with spears by 5%
+  - 'Block stamina cost: -9%'
+  - 'Run stamina usage: -9%'
+  - Spears +10
 stats:
-  armor: 32
+  armor: 32 (+2 per level)
+  durability: 1200 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Carapace Helmet
-    - Carapace
-    - Refined Eitr
-    - Mandible
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 439
-  col: 3
-description: ''
+  - Carapace Helmet
+  - Carapace
+  - Refined Eitr
+  - Mandible
+  amounts:
+  - 1
+  - 12
+  - 8
+  - 4
+  level: 4
+  upgrade:
+  - Carapace
+  - Refined Eitr
+  - Mandible
+  upgrade_amounts:
+  - 12
+  - 4
+  - 2
+description: A scaly carapace helmet adorned with mandibles.
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 99

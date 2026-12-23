@@ -29,7 +29,8 @@ const TABS = {
   Weapons: { mod: 'warfare', layout: 'cards', skip: true },
   Pieces: { mod: 'warfare', layout: 'cards', kind: 'piece' },
   Items: { mod: 'warfare', layout: 'cards', kind: 'item' },
-  Armory: { mod: 'armory', layout: 'cards' },
+  // Armory comes from the mod itself since Armory 1.4.4 (tools/armory/build.py).
+  Armory: { mod: 'armory', layout: 'cards', skip: true },
   Monstrum: { mod: 'monstrum', layout: 'creatures' },
   'M.Food': { mod: 'monstrum', layout: 'food' },
   'Mon.Weakness': { mod: 'monstrum', layout: 'weakness' },
@@ -532,7 +533,7 @@ for (const data of await loadSources()) {
   const tab = tabRaw.replace(/''/g, "'");
   const cfg = TABS[tab];
   if (!cfg) { ctx.skipped.push(`Tab ${tab}: not configured in TABS`); continue; }
-  if (cfg.skip) { ctx.skipped.push(`Tab ${tab}: skipped, these items come from the mod (tools/warfare2)`); continue; }
+  if (cfg.skip) { ctx.skipped.push(`Tab ${tab}: skipped, these items come from the mod (tools/${cfg.mod === 'armory' ? 'armory' : 'warfare2'})`); continue; }
   const rows = (data.values ?? []).map((r) => r ?? []);
   const parser = { cards: parseCards, creatures: parseCreatures, food: parseFood, weakness: parseWeakness, progression: parseProgression }[cfg.layout];
   all.push(...parser(rows, tab, cfg, Number(startRow), ctx));

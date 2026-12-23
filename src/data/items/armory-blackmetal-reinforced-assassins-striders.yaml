@@ -1,5 +1,5 @@
-biome: Plains
-name: Blackmetal-Reinforced Assassins Striders
+name: Blackmetal-reinforced Assassin's Striders
+prefab: ArmorRogueBMLegs_TW
 mod: armory
 kind: armor
 group: Rogue
@@ -7,23 +7,43 @@ tier: Blackmetal
 set:
   name: Rogue
   effects:
-    - 'Increase damage with Knives: 4%'
-    - 'Knives Skill: +8'
+  - Increases your damage with knives by 4%
+  - 'Sneak stamina usage: -4%'
+  - 'Run stamina usage: -8%'
+  - Knives +8
 stats:
-  armor: 22
+  armor: 22 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Blackmetal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Silver-Reinforced Assassins Striders
-    - Blackmetal
-    - Linen Thread
-    - Needle
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 148
-  col: 5
-description: ''
+  - Silver-reinforced Assassin's Striders
+  - Black Metal
+  - Linen Thread
+  - Needle
+  amounts:
+  - 1
+  - 16
+  - 6
+  - 6
+  level: 4
+  upgrade:
+  - Black Metal
+  - Linen Thread
+  - Needle
+  upgrade_amounts:
+  - 8
+  - 3
+  - 3
+description: Silent as the grave.
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 35

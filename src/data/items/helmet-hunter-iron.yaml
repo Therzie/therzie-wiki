@@ -1,5 +1,4 @@
-biome: Swamp
-name: Rotten leather hunting hood
+name: Rotten Leather Hunting Hood
 prefab: HelmetHunterIron_TW
 mod: armory
 kind: armor
@@ -8,22 +7,38 @@ tier: Iron
 set:
   name: Hunter
   effects:
-    - Sneak and Run Stamina -4%
-    - Bows and Crossbow +4 Skill
-    - Pierce Damage +4%
+  - Bows +4
+  - Crossbows +4
+  - 'Pierce: +4%'
 stats:
-  armor: 10
+  armor: 10 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 2
+  max_level: 4
   upgrade: Iron
 recipe:
   yields: 1
-  materials:
-    - Black Leather Hunting Hood
-    - Iron
-    - Rotten Pelt
   station: Armory
-source:
-  sheet: Armory
-  row: 55
-  col: 3
-description: ''
+  materials:
+  - Rotten Pelt
+  - Iron
+  - Black Leather Hunting Hood
+  amounts:
+  - 8
+  - 10
+  - 1
+  level: 2
+  upgrade:
+  - Rotten Pelt
+  - Iron
+  upgrade_amounts:
+  - 3
+  - 4
+description: An intimidating rotten trophy helmet.
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 7

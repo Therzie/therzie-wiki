@@ -1,4 +1,4 @@
-name: Stag leather pants
+name: Stag Leather Pants
 prefab: ArmorLeatherLegs_TW
 mod: armory
 kind: armor
@@ -6,22 +6,41 @@ group: Stag
 set:
   name: Stag
   effects:
-    - 'Movement Speed: +3%'
-    - 'Run Skill: +10'
-    - Jump +50%, Jump and Run Stamina Usage -5%
+  - 'Movement speed: +3%'
+  - 'Jump length: +50%'
+  - 'Jump stamina usage: -5%'
+  - 'Run stamina usage: -5%'
+  - Run +10
 stats:
-  armor: 2
+  armor: 2 (+2 per level)
+  durability: 400 (+100 per level)
+  weight: 5
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
-  materials:
-    - Leather Pants
-    - Leather Scraps
-    - Deer Hide Or Fox Pelt
   station: Workbench
-source:
-  sheet: Armory
-  row: 14
-  col: 5
-description: ''
+  materials:
+  - Leather Trousers
+  - Leather Scraps
+  - Deer Hide
+  amounts:
+  - 1
+  - 6
+  - 3
+  level: 2
+  upgrade:
+  - Leather Scraps
+  - Deer Hide
+  upgrade_amounts:
+  - 3
+  - 2
+info:
+- 'With Monstrum installed: 3 Fox Pelt instead of Deer Hide (+2 per level)'
+description: A soft pair of red leather pants.
+biome: Meadows
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 23

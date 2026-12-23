@@ -1,28 +1,44 @@
 name: Raider Vest
+prefab: ArmorVigorousChest_TW
 mod: armory
 kind: armor
 group: Vigorous
 set:
   name: Vigorous
   effects:
-    - 'Increase damage with Axes: 1%'
-    - 'Axe Skill: +2'
+  - Increases your damage with axes by 1%
+  - Axes +2
 stats:
-  armor: 8
+  armor: 8 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Bronze Chest
-    - Bronze
-    - Troll Bone
+  - Bronze Plate Tunic
+  - Bronze
+  - Troll Bone
+  amounts:
+  - 1
+  - 8
+  - 4
+  level: 1
   upgrade:
-    - Deer Hide
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 172
-  col: 4
-description: ''
+  - Bronze
+  - Troll Bone
+  - Deer Hide
+  upgrade_amounts:
+  - 4
+  - 2
+  - 2
+description: A loose vest with some metal protection sewn in.
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 40

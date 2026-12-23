@@ -1,5 +1,5 @@
-biome: Plains
-name: Blackmetal-Reinforced Warrior's Legguards
+name: Blackmetal-reinforced Warrior's Legguards
+prefab: ArmorWarriorBMLegs_TW
 mod: armory
 kind: armor
 group: Warrior
@@ -7,25 +7,43 @@ tier: Blackmetal
 set:
   name: Warrior
   effects:
-    - 'Increase damage with Clubs: 4%'
-    - 'Attack Stamina Usage: -8%'
-    - 'Block Stamina Usage: -4%'
-    - 'Clubs Skill: +8'
+  - Increases your damage with clubs by 4%
+  - 'Attack stamina usage: -8%'
+  - 'Block stamina cost: -4%'
+  - Clubs +8
 stats:
-  armor: 26
+  armor: 26 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 15
+  max_level: 4
   upgrade: Blackmetal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Silver-Reinforced Warrior'S Legguards
-    - Blackmetal
-    - Linen Thread
-    - Lox Pelt
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 265
-  col: 5
-description: ''
+  - Silver-reinforced Warrior's Legguards
+  - Black Metal
+  - Linen Thread
+  - Lox Pelt
+  amounts:
+  - 1
+  - 25
+  - 12
+  - 8
+  level: 4
+  upgrade:
+  - Black Metal
+  - Linen Thread
+  - Lox Pelt
+  upgrade_amounts:
+  - 12
+  - 6
+  - 4
+description: Wooly pants with metal sheen protection.
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 62

@@ -3,18 +3,25 @@ prefab: Armory_TW
 mod: armory
 kind: item
 group: Extra
-effect: Built in Smelter+Chest - Upgrades with Forge
+effect: Built in smelter and chest; station level from Forge extensions
 recipe:
   yields: 1
+  station: Forge
   materials:
-    - Bronze
-    - Stone
-    - Bronze Nails
-    - Surtling Core
-    - Eikthyr Trophy
-source:
-  sheet: Armory
-  row: 3
-  col: 5
+  - Stone
+  - Bronze Nails
+  - Bronze
+  - Surtling Core
+  - Eikthyr Trophy
+  amounts:
+  - 20
+  - 40
+  - 10
+  - 5
+  - 1
 description: ''
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 105

@@ -1,29 +1,48 @@
-name: Skirmisher's pants
+name: Skirmisher's Pants
+prefab: ArmorLegionLegs_TW
 mod: armory
 kind: armor
 group: Legion
 set:
   name: Legion
   effects:
-    - 'Increase damage with Spears: 5%'
-    - 'Block Stamina Usage: -9%'
-    - 'Run Stamina Usage: -9%'
-    - 'Spears Skill: +10'
+  - Increases your damage with spears by 5%
+  - 'Block stamina cost: -9%'
+  - 'Run stamina usage: -9%'
+  - Spears +10
 stats:
-  armor: 32
+  armor: 32 (+2 per level)
+  durability: 1200 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Carapace Greaves
-    - Soft Tissue
-    - Refined Eitr
-    - Scale Hide
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 439
-  col: 5
-description: ''
+  - Carapace Greaves
+  - Soft Tissue
+  - Refined Eitr
+  - Scale Hide
+  amounts:
+  - 1
+  - 12
+  - 8
+  - 8
+  level: 4
+  upgrade:
+  - Soft Tissue
+  - Refined Eitr
+  - Scale Hide
+  upgrade_amounts:
+  - 12
+  - 4
+  - 4
+description: A pair of coated leather pants to keep ticks at a distance.
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 101

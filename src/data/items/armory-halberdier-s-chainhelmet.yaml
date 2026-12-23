@@ -1,29 +1,47 @@
-name: Halberdier's chainhelmet
+name: Halberdier's Chainhelmet
+prefab: HelmetBold_TW
 mod: armory
 kind: armor
 group: Bold
 set:
   name: Bold
   effects:
-    - 'Increase damage with Polearms: 4%'
-    - 'Run Stamina Usage: -6%'
-    - 'Attack Stamina Usage: -6%'
-    - 'Polearms Skill: +8'
+  - Increases your damage with polearms by 4%
+  - 'Run stamina usage: -6%'
+  - 'Attack stamina usage: -6%'
+  - Polearms +8
 stats:
-  armor: 26
+  armor: 26 (+2 per level)
+  durability: 1000 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Base
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Padded Helmet
-    - Blackmetal
-    - Lox Pelt
-    - Lox Bone
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 400
-  col: 3
-description: ''
+  - Padded Helmet
+  - Black Metal
+  - Lox Pelt
+  - Lox Bone
+  amounts:
+  - 1
+  - 12
+  - 6
+  - 4
+  level: 4
+  upgrade:
+  - Black Metal
+  - Lox Pelt
+  - Lox Bone
+  upgrade_amounts:
+  - 12
+  - 4
+  - 3
+description: A strong black metal chainhelmet to protect your pretty face from nasty things!
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 90

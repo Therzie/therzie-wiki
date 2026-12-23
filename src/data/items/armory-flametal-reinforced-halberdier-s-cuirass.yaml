@@ -1,5 +1,5 @@
-biome: Ashlands
-name: Flametal-Reinforced Halberdier's cuirass
+name: Flametal-reinforced Halberdier's Cuirass
+prefab: ArmorBoldFlametalChest_TW
 mod: armory
 kind: armor
 group: Bold
@@ -7,25 +7,43 @@ tier: Flametal
 set:
   name: Bold
   effects:
-    - 'Increase damage with Polearms: 6%'
-    - 'Run Stamina Usage: -12%'
-    - 'Attack Stamina Usage: -12%'
-    - 'Polearms Skill: +12'
+  - Increases your damage with polearms by 6%
+  - 'Run stamina usage: -12%'
+  - 'Attack stamina usage: -12%'
+  - Polearms +12
 stats:
-  armor: 38
+  armor: 38 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 10
+  max_level: 4
   upgrade: Flametal
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Carapace-Reinforced Halberdier'S Cuirass
-    - Flametal
-    - Bonemaw Tooth
-    - Morgen Heart
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 426
-  col: 4
-description: ''
+  - Carapace-reinforced Halberdier's Cuirass
+  - Flametal
+  - Bonemaw Tooth
+  - Morgen Heart
+  amounts:
+  - 1
+  - 30
+  - 24
+  - 6
+  level: 4
+  upgrade:
+  - Flametal
+  - Bonemaw Tooth
+  - Morgen Heart
+  upgrade_amounts:
+  - 15
+  - 8
+  - 2
+description: A cuirass made out of metal plating and leathers to move freely in combat.
+biome: Ashlands
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 97

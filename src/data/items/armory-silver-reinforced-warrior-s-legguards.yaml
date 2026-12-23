@@ -1,5 +1,5 @@
-biome: Mountains
-name: Silver-Reinforced Warrior's Legguards
+name: Silver-reinforced Warrior's Legguards
+prefab: ArmorWarriorSilverLegs_TW
 mod: armory
 kind: armor
 group: Warrior
@@ -7,26 +7,43 @@ tier: Silver
 set:
   name: Warrior
   effects:
-    - 'Increase damage with Clubs: 3%'
-    - 'Health Regen: +8%'
-    - 'Attack Stamina Usage: -4%'
-    - 'Block Stamina Usage: -2%'
-    - 'Clubs Skill: +6'
+  - Increases your damage with clubs by 3%
+  - 'Attack stamina usage: -4%'
+  - 'Block stamina cost: -2%'
+  - Clubs +6
 stats:
-  armor: 20
+  armor: 20 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: -5%
+  weight: 15
+  max_level: 4
   upgrade: Silver
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Warrior'S Legguards
-    - Silver
-    - Fenris Hair
-    - Wolf Pelt
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 250
-  col: 5
-description: ''
+  - Warrior's legguards
+  - Silver
+  - Fenris Hair
+  - Wolf Pelt
+  amounts:
+  - 1
+  - 20
+  - 15
+  - 8
+  level: 3
+  upgrade:
+  - Silver
+  - Fenris Hair
+  - Wolf Pelt
+  upgrade_amounts:
+  - 10
+  - 8
+  - 4
+description: Wooly pants with metal sheen protection.
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 59

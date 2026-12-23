@@ -1,5 +1,5 @@
-biome: Swamp
-name: Iron-Reinforced Assassins Striders
+name: Iron-reinforced Assassin's Striders
+prefab: ArmorRogueIronLegs_TW
 mod: armory
 kind: armor
 group: Rogue
@@ -7,24 +7,39 @@ tier: Iron
 set:
   name: Rogue
   effects:
-    - 'Increase damage with Knives: 2%'
-    - 'Knives Skill: +4'
+  - Increases your damage with knives by 2%
+  - Knives +4
 stats:
-  armor: 10
+  armor: 10 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 5
+  max_level: 4
   upgrade: Iron
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Assassins Striders
-    - Iron
-    - Rotten Pelt
+  - Assassin's Striders
+  - Iron
+  - Rotten Pelt
+  amounts:
+  - 1
+  - 12
+  - 4
+  level: 2
   upgrade:
-    - Entrails
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 124
-  col: 5
-description: ''
+  - Iron
+  - Rotten Pelt
+  - Entrails
+  upgrade_amounts:
+  - 6
+  - 2
+  - 4
+description: Silent as the grave.
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 29

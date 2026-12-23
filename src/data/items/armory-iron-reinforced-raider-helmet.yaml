@@ -1,5 +1,5 @@
-biome: Swamp
-name: Iron-Reinforced Raider Helmet
+name: Iron-reinforced Raider Helmet
+prefab: HelmetVigorousIron_TW
 mod: armory
 kind: armor
 group: Vigorous
@@ -7,23 +7,40 @@ tier: Iron
 set:
   name: Vigorous
   effects:
-    - 'Increase damage with Axes: 2%'
-    - 'Axe Skill: +4'
+  - Increases your damage with axes by 2%
+  - Axes +4
 stats:
-  armor: 14
+  armor: 14 (+2 per level)
+  durability: 1000 (+200 per level)
+  weight: 3
+  max_level: 4
   upgrade: Iron
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Raider Helmet
-    - Iron
-    - Rotten Pelt
-    - Ooze
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 184
-  col: 3
-description: ''
+  - Raider Helmet
+  - Iron
+  - Rotten Pelt
+  - Ooze
+  amounts:
+  - 1
+  - 12
+  - 4
+  - 4
+  level: 2
+  upgrade:
+  - Iron
+  - Rotten Pelt
+  - Ooze
+  upgrade_amounts:
+  - 6
+  - 2
+  - 2
+description: Iron helmet that protects your skull from fatal blows.
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 42

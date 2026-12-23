@@ -1,5 +1,5 @@
-biome: Mountains
-name: Silver-Reinforced Assasin's hood
+name: Silver-reinforced Assassin's Hood
+prefab: HelmetRogueSilver_TW
 mod: armory
 kind: armor
 group: Rogue
@@ -7,23 +7,43 @@ tier: Silver
 set:
   name: Rogue
   effects:
-    - 'Increase damage with Knives: 3%'
-    - 'Knives Skill: +6'
+  - Increases your damage with knives by 3%
+  - 'Sneak stamina usage: -2%'
+  - 'Run stamina usage: -4%'
+  - Knives +6
 stats:
-  armor: 16
+  armor: 16 (+2 per level)
+  durability: 1000 (+200 per level)
+  movement: +1%
+  weight: 1
+  max_level: 4
   upgrade: Silver
 recipe:
   yields: 1
+  station: Armory
   materials:
-    - Iron-Reinforced Assasin'S Hood
-    - Silver
-    - Wolf Fang
-    - Red Jute
-checks:
-  - No prefab in the sheet
-source:
-  sheet: Armory
-  row: 136
-  col: 3
-description: ''
+  - Iron-reinforced Assassin's Hood
+  - Silver
+  - Wolf Fang
+  - Red Jute
+  amounts:
+  - 1
+  - 14
+  - 4
+  - 2
+  level: 3
+  upgrade:
+  - Silver
+  - Wolf Fang
+  - Red Jute
+  upgrade_amounts:
+  - 7
+  - 2
+  - 1
+description: A leather hood that hides your face.
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 30

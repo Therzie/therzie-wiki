@@ -1,20 +1,38 @@
-name: Black troll cape
+name: Black Troll Cape
 prefab: CapeTrollBlack_TW
 mod: armory
 kind: item
 group: Extra
-effect: Sneak +15 (Troll Hide Set)
+effect: Sneak +15 (set of 4)
+stats:
+  armor: 1 (+1 per level)
+  durability: 500 (+50 per level)
+  weight: 4
+  max_level: 4
 recipe:
   yields: 1
+  station: Workbench
   materials:
-    - Troll Hide Cape
-    - Troll Hide
-    - Coal
-    - Bone Fragments (Upgrade
-  station: Workbench Level 2
-source:
-  sheet: Armory
-  row: 3
-  col: 4
-description: ''
+  - Troll Hide
+  - Coal
+  - Troll Hide Cape
+  amounts:
+  - 8
+  - 8
+  - 1
+  level: 2
+  upgrade:
+  - Troll Hide
+  - Coal
+  - Bone Fragments
+  upgrade_amounts:
+  - 3
+  - 3
+  - 2
+description: Perfect to cloak yourself in the shadows with.
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Armory mod
+  row: 20
