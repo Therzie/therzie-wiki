@@ -9,7 +9,7 @@ Every Armory release, newest first. The same text ships as CHANGELOG.md with the
 Please always delete/move your old Therzie.Armory.cfg file to apply the latest changes!
 :::
 
-## 1.4.4
+## 1.5.0
 
 * Updated dependencies for Warfare 2.0.0 and the new TherzieLibrary (shared materials now live there under the same names)
 * Fixed the Carapace-reinforced Assasins Hood, Fenrir Hood and Warriors Skullcage asking for Venomous Fang, an item that no longer exists: they now use Mandible, like the Carapace-reinforced Raider Helmet

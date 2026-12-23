@@ -29,7 +29,7 @@ const TABS = {
   Weapons: { mod: 'warfare', layout: 'cards', skip: true },
   Pieces: { mod: 'warfare', layout: 'cards', kind: 'piece' },
   Items: { mod: 'warfare', layout: 'cards', kind: 'item' },
-  // Armory comes from the mod itself since Armory 1.4.4 (tools/armory/build.py).
+  // Armory comes from the mod itself since Armory 1.5.0 (tools/armory/build.py).
   Armory: { mod: 'armory', layout: 'cards', skip: true },
   Monstrum: { mod: 'monstrum', layout: 'creatures' },
   'M.Food': { mod: 'monstrum', layout: 'food' },
