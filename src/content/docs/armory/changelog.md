@@ -15,6 +15,7 @@ Please always delete/move your old Therzie.Armory.cfg file to apply the latest c
 * Fixed the Carapace-reinforced Assassin's Hood, Fenrir Hood and Warrior's Skullcage asking for Venomous Fang, an item that no longer exists: they now use Mandible, like the Carapace-reinforced Raider Helmet
 * Fixed upgrade costs that were twice as high as the rest of their set: Blackmetal-reinforced Raider Helmet (Black Metal 25 to 12), Iron-reinforced Raider Trousers (Iron 12 to 6), Flametal-reinforced Halberdier's Greaves (Eitr 8 to 4)
 * Evened out three more upgrade costs with the rest of their set: Carapace-reinforced Vidar Visage (Dark Crystal 4 to 3), Frosted Leather Hunting Hood (Wolf Fang 4 to 3), Flametal-reinforced Vidar Hide Leggings (Flametal 12 to 15)
+* Without Monstrum, the Razorback set and the Silver and Blackmetal Hunter pieces ask Troll Hide, Bone Fragments, Wolf Pelt or Needle instead of the Monstrum materials (before, those costs fell away and the Razorback chest cost only Bronze). With Monstrum nothing changes
 * Fixed Gjalls getting one more Bilebag drop every time a world was loaded in the same game session
 * Fixed the spelling of the Assassin's set (was "Assasin's"). The config sections of these 15 items are renamed with it
 * Added Japanese, Traditional Chinese, Turkish and European Portuguese translations
