@@ -1,27 +1,40 @@
-name: Warlock cape
+name: Electromancer Cape
 prefab: CapeSpellslinger_Mistlands_TW
 mod: wizardry
 kind: armor
-group: Armor Mistlands Warlock
-effect: 'Eitr Regen: 6%, FeatherFall'
-set:
-  name: Armor Mistlands Warlock
-  effects:
-    - 'Elemental Magic: +12'
-    - 'Blood Magic: +12'
-stats:
-  armor: 1
+group: Armor Mistlands Electromancer
+description: A runic cape for the long road.
+effect: 'Eitr regen: +6% • Limit fall speed: 3m/s • Fall damage: -100% • Jump height: +10% • Jump stamina usage: -10%'
 recipe:
   yields: 1
-  materials:
-    - Electromancer Fabric Bundle
-    - Needle
-    - Queen Shard
-    - Carapace
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 175
-  col: 6
-description: ''
+  level: 4
+  materials:
+  - Electromancer Fabric Bundle
+  - Feathers
+  - Queen Shard
+  - Carapace
+  amounts:
+  - 6
+  - 10
+  - 6
+  - 8
+  upgrade:
+  - Electromancer Fabric Bundle
+  - Feathers
+  - Queen Shard
+  upgrade_amounts:
+  - 3
+  - 3
+  - 1
+stats:
+  armor: 1 (+1 per level)
+  durability: 500
+  weight: 4
+  max_level: 4
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 74

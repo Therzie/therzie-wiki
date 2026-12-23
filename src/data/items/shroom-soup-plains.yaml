@@ -1,22 +1,33 @@
-name: Devils tongue soup
+name: Devils Tongue soup
 prefab: ShroomSoupPlains_TW
 mod: wizardry
 kind: food
 group: Food Plains
+description: A simple yet delicious eitr soup, made with Devil's tongue mushrooms.
 food:
   health: 52
   stamina: 37
   eitr: 26
 recipe:
   yields: 1
-  materials:
-    - Devil'S Tongue
-    - Barley
-    - Lox Meat
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 36
-  col: 3
-description: ''
+  level: 4
+  materials:
+  - Devil's Tongue
+  - Barley
+  - Lox Meat
+  amounts:
+  - 3
+  - 2
+  - 2
+stats:
+  duration: 30 min
+  healing: 4 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 117

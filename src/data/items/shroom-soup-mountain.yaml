@@ -1,22 +1,33 @@
-name: Wizard butter soup
+name: Wizard Butter Soup
 prefab: ShroomSoupMountain_TW
 mod: wizardry
 kind: food
 group: Food Mountain
+description: A simple yet delicious eitr soup, made with Wizard butter mushrooms.
 food:
   health: 40
   stamina: 35
   eitr: 20
 recipe:
   yields: 1
-  materials:
-    - Wizard Butter
-    - Onion
-    - Wolf Meat
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 25
-  col: 3
-description: ''
+  level: 3
+  materials:
+  - Wizard Butter
+  - Onion
+  - Wolf Meat
+  amounts:
+  - 2
+  - 2
+  - 2
+stats:
+  duration: 25 min
+  healing: 3 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 113

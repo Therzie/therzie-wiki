@@ -84,6 +84,7 @@ export default defineConfig({
             { label: 'Meads - Potions', link: '/wizardry/meads/' },
             { label: 'Scrolls', link: '/wizardry/scrolls/' },
             { label: 'Creatures', link: '/wizardry/creatures/' },
+            { label: 'Changelog', link: '/wizardry/changelog/' },
           ],
         },
         {

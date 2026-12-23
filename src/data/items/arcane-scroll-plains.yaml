@@ -3,16 +3,26 @@ prefab: ArcaneScroll_Plains_TW
 mod: wizardry
 kind: item
 group: Scrolls (Upgrade Staffs)
+description: A powerful upgrade spell bound in a magic scroll, this can be used to upgrade your staff.
 recipe:
   yields: 1
+  station: Arcane Anvil
+  level: 4
   materials:
-    - Yagluth Shard
-    - Goblin Totem
-    - Tar
-  station: Arcane Anvil Level 4
-source:
-  sheet: Wizardry
-  row: 78
-  col: 6
-description: ''
+  - Yagluth Shard
+  - Fuling Totem
+  - Tar
+  amounts:
+  - 4
+  - 2
+  - 6
+  alternative:
+  - 'Arcane scroll: ''Cleansing'''
+  alternative_amounts:
+  - 3
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 41

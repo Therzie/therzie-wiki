@@ -3,16 +3,26 @@ prefab: ArcaneScroll_Swamp_TW
 mod: wizardry
 kind: item
 group: Scrolls (Upgrade Staffs)
+description: A powerful upgrade spell bound in a magic scroll, this can be used to upgrade your staff.
 recipe:
   yields: 1
+  station: Arcane Anvil
+  level: 2
   materials:
-    - Bonemass Shard
-    - Guck
-    - Bloodbag
-  station: Arcane Anvil Level 2
-source:
-  sheet: Wizardry
-  row: 78
-  col: 4
-description: ''
+  - Bonemass Shard
+  - Guck
+  - Bloodbag
+  amounts:
+  - 3
+  - 8
+  - 3
+  alternative:
+  - 'Arcane scroll: ''Evergrowth'''
+  alternative_amounts:
+  - 4
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 39

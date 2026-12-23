@@ -1,21 +1,30 @@
-name: Novice fabric bundle
+name: Novice Fabric Bundle
 prefab: FabricBundle_Blackforest_TW
 mod: wizardry
 kind: item
 group: Fabric Materials
+description: A collection of quality fabrics for crafting the finest clothes.
 recipe:
-  yields: 1
+  yields: 4
+  station: Cloth Weaving Loom
+  level: 1
   materials:
-    - Brown Yarn
-    - Yellow Yarn
+  - Brown Yarn
+  - Yellow Yarn
+  amounts:
+  - 2
+  - 2
   alternative:
-    - Deer Hide
-    - Resin
-    - Elder Shard
-  station: Robe weaving loom
-source:
-  sheet: Wizardry
-  row: 44
-  col: 3
-description: ''
+  - Deer Hide
+  - Resin
+  - Elder Shard
+  alternative_amounts:
+  - 4
+  - 6
+  - 2
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 19

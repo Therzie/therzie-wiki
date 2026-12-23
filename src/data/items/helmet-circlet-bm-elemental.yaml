@@ -1,24 +1,48 @@
-name: 'Enchanted blackmetal circlet: Elemental'
+name: 'Enchanted Blackmetal Circlet: Elemental'
 prefab: HelmetCircletBM_Elemental_TW
 mod: wizardry
 kind: armor
 group: Circlets Blackmetal
+description: Magically enchanted blackmetal circlet that increases it's wearer's elemental skill.
+set:
+  name: Wizard
+  effects:
+  - Elemental Magic +9
+  - Blood Magic +9
+  - 'Eitr without food: +35'
 effect: Elemental Magic +10
-stats:
-  armor: 12+
 recipe:
   yields: 1
-  materials:
-    - Blackmetal Circlet
-    - Yagluth Shard
-    - Fuling Shaman Trophy
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Fuling Totem or Emerald
-source:
-  sheet: Wizardry
-  row: 241
-  col: 5
-description: ''
+  materials:
+  - Blackmetal Circlet
+  - Fuling Totem
+  - Yagluth Shard
+  - Fuling Shaman Trophy
+  amounts:
+  - 1
+  - 2
+  - 5
+  - 1
+  upgrade:
+  - Fuling Totem
+  - Yagluth Shard
+  - Black Metal
+  upgrade_amounts:
+  - 1
+  - 2
+  - 4
+stats:
+  armor: 12 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Wizard set
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 97

@@ -1,5 +1,4 @@
-biome: Swamp
-name: Skeletal mage
+name: Skeletal Mage
 prefab: SkeletonMage_TW
 mod: wizardry
 kind: creature
@@ -13,25 +12,26 @@ creature:
     fire: immune
     poison: immune
     lightning: resistant
-    spirit: weak
+    spirit: normal
     frost: resistant
   spawn:
-    - when: Day
-      chance: 16%
-    - when: Night
-      chance: 22%
+  - when: Day
+    chance: 16%
+  - when: Night
+    chance: 23%
 drops:
-  - from: Bone Fragments
-    chance: 100%
-  - from: Withered Bone
-    chance: 15%
-  - from: Bonemass Shard
-    chance: 100%
-  - from: Rancid Trophy
-    chance: 20%
-source:
-  sheet: W.Creatures
-  row: 2
-  col: 7
+- from: Bone Fragments
+  chance: 100%
+- from: Withered Bone
+  chance: 15%
+- from: Bonemass Shard
+  chance: 100% (1-2)
+- from: Rancid Remains Trophy
+  chance: 20%
+biome: Swamp
 description: ''
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 140

@@ -1,0 +1,26 @@
+name: Tar golem
+prefab: SummonedGolem_TW
+mod: wizardry
+kind: creature
+group: Summons
+creature:
+  health: 250
+  resist:
+    blunt: normal
+    slash: normal
+    pierce: normal
+    fire: weak
+    poison: immune
+    lightning: normal
+    spirit: immune
+    frost: normal
+drops: []
+info:
+- Summoned by the Tarmancer
+biome: Plains
+description: ''
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 146

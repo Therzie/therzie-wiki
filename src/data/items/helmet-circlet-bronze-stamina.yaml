@@ -1,23 +1,47 @@
-name: 'Enchanted bronze circlet: Stamina'
+name: 'Enchanted Bronze Circlet: Stamina'
 prefab: HelmetCircletBronze_Stamina_TW
 mod: wizardry
 kind: armor
 group: Circlets Bronze
-effect: Jump/Dodge/Swim/Run Stamina Use · -3%
-stats:
-  armor: 6+
+description: Magically enchanted bronze circlet that reduces it's wearer's stamina movement cost.
+set:
+  name: Novice
+  effects:
+  - Elemental Magic +3
+  - Blood Magic +3
+  - 'Eitr without food: +20'
+effect: 'Jump, dodge, swim and run stamina usage: -3%'
 recipe:
   yields: 1
-  materials:
-    - Bronze Circlet
-    - Ruby
-    - Elder Shard
-    - Thistle
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 2
-source:
-  sheet: Wizardry
-  row: 202
-  col: 4
-description: ''
+  materials:
+  - Bronze Circlet
+  - Ruby
+  - Elder Shard
+  - Thistle
+  amounts:
+  - 1
+  - 1
+  - 3
+  - 4
+  upgrade:
+  - Elder Shard
+  - Bronze
+  upgrade_amounts:
+  - 1
+  - 2
+  max_level: 2
+stats:
+  armor: 6 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Novice set
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 81

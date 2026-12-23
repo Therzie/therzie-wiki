@@ -1,21 +1,24 @@
-name: Magical bronze ring
+name: Magical Bronze Ring
 prefab: RingBlackForest_TW
 mod: wizardry
 kind: armor
 group: Rings
+description: An enchanted ring that gives it's wearer +5 skill in sneaking.
 effect: Sneak +5
 recipe:
   yields: 1
-  materials:
-    - Elder Shard
-    - Bronze
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 1
-  monstrum:
-    - Ruby
-source:
-  sheet: Wizardry
-  row: 189
-  col: 3
-description: ''
+  materials:
+  - Elder Shard
+  - Bronze
+  - Ruby
+  amounts:
+  - 4
+  - 4
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 75

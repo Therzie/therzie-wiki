@@ -1,21 +1,29 @@
-name: Pure staff base
+name: Pure Staff base
 prefab: Staffbase_Mountain_TW
 mod: wizardry
 kind: weapon
 group: Staffs
+description: This staff base can be enchanted into a magical staff or for smacking a foe on the head!
 damage:
   blunt: 37
+skill: Clubs
 recipe:
   yields: 1
-  materials:
-    - Infused Fir Wood
-    - Silver
-    - Freeze Gland
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 87
-  col: 8
-description: ''
-notes: ''
+  level: 1
+  materials:
+  - Magical Infused Fir Wood
+  - Silver
+  - Freeze Gland
+  amounts:
+  - 18
+  - 10
+  - 4
+stats:
+  durability: 200
 biome: Mountains
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 48

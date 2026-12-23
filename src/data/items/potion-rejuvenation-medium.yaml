@@ -3,18 +3,24 @@ prefab: PotionRejuvenationMedium_TW
 mod: wizardry
 kind: item
 group: Potions
-effect: 'Health: 70 · Stamina: 63 · Eitr 90'
+description: That kicks like a Lox!
+effect: 'Health: +70 over 4 s • Stamina: +63 over 4 s • Eitr: +90 over 4 s • Cooldown: 8 min'
 recipe:
-  yields: 1
-  materials:
-    - Yagluth Shard
-    - Medium Healing Mead
-    - Medium Stamina Mead
-    - Medium Eitr Mead
+  yields: 3
   station: Potion Cauldron
-source:
-  sheet: W.Food
-  row: 65
-  col: 12
-description: ''
+  level: 1
+  materials:
+  - Yagluth Shard
+  - Medium Healing Mead
+  - Medium Stamina Mead
+  - Medium eitr mead
+  amounts:
+  - 2
+  - 2
+  - 2
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 132

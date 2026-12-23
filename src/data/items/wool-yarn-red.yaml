@@ -1,17 +1,21 @@
-name: Red yarn
+name: Red Yarn
 prefab: WoolYarn_Red_TW
 mod: wizardry
 kind: item
 group: Wool Materials
+description: Used for cloth weaving.
 recipe:
-  yields: 1
+  yields: 4
+  station: Cloth Weaving Loom
+  level: 1
   materials:
-    - Wool
-    - Red Jute
-  station: Robe weaving loom
-source:
-  sheet: Wizardry
-  row: 61
-  col: 3
-description: ''
+  - Wool
+  - Bloodbag
+  amounts:
+  - 4
+  - 2
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 29

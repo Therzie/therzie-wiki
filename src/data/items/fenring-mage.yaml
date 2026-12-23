@@ -1,5 +1,4 @@
-biome: Mountains
-name: Fenring mage
+name: Fenring Mage
 prefab: FenringMage_TW
 mod: wizardry
 kind: creature
@@ -13,25 +12,26 @@ creature:
     fire: normal
     poison: resistant
     lightning: resistant
-    spirit: weak
+    spirit: resistant
     frost: resistant
   spawn:
-    - when: Day
-      chance: 16%
-    - when: Night
-      chance: 22%
+  - when: Day
+    chance: 18%
+  - when: Night
+    chance: 24%
 drops:
-  - from: Fenris Claw
-    chance: 100%
-  - from: Crystal
-    chance: 15%
-  - from: Moder Shard
-    chance: 100%
-  - from: Cultist Trophy
-    chance: 20%
-source:
-  sheet: W.Creatures
-  row: 2
-  col: 9
+- from: Fenris Claw
+  chance: 100%
+- from: Crystal
+  chance: 15%
+- from: Moder Shard
+  chance: 100% (1-2)
+- from: Cultist Trophy
+  chance: 20%
+biome: Mountains
 description: ''
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 141

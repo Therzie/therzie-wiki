@@ -1,26 +1,39 @@
-name: Underworld staff
+name: Underworld Staff
 prefab: StaffSwamp_TW
 mod: wizardry
 kind: weapon
 group: Staffs
-effect: 'Secondary: Poison AOE'
-info:
-  - 'Upgrades: Wizard Table'
+description: A horrific weapon enchanted with Hel's magic, great for sickening your enemies to their doom!
 damage:
   blunt: 25
   poison: 60
-stats:
-  eitr: 15
+damage_max:
+  blunt: 28
+  poison: 75
+skill: Elemental Magic
+effect: 'Secondary: poison area'
 recipe:
   yields: 1
-  materials:
-    - Rotting Staff Base
-    - Underworld Core
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 87
-  col: 6
-description: ''
-notes: ''
+  level: 1
+  materials:
+  - Rotting Staff base
+  - Underworld Core
+  amounts:
+  - 1
+  - 1
+  upgrade:
+  - 'Arcane scroll: ''Underworld'''
+  upgrade_amounts:
+  - 1
+stats:
+  eitr: 15
+  secondary_eitr: 38
+  durability: 300
+  max_level: 4
 biome: Swamp
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 46

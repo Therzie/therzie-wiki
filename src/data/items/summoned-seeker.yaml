@@ -1,10 +1,8 @@
-biome: Mistlands
-name: Conjured seeker
+name: Conjured Seeker
 prefab: SummonedSeeker_TW
 mod: wizardry
 kind: creature
 group: Creatures
-effect: Summoned from Corrupted
 creature:
   health: 200
   resist:
@@ -13,17 +11,20 @@ creature:
     pierce: normal
     fire: normal
     poison: normal
-    lightning: resistant
+    lightning: very resistant
     spirit: immune
     frost: normal
 drops:
-  - from: Carapace
-    chance: 60%
-  - from: Queen Shard
-    chance: 10%
-source:
-  sheet: W.Creatures
-  row: 2
-  col: 15
+- from: Carapace
+  chance: 60%
+- from: Queen Shard
+  chance: 10%
+info:
+- Summoned by the Corrupted Mage
+biome: Mistlands
 description: ''
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 144

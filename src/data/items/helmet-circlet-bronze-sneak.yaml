@@ -1,23 +1,48 @@
-name: 'Enchanted bronze circlet: Sneak'
+name: 'Enchanted Bronze Circlet: Sneak'
 prefab: HelmetCircletBronze_Sneak_TW
 mod: wizardry
 kind: armor
 group: Circlets Bronze
-effect: 'Sneak +3 · Sneak Stamina Usage: -5%'
-stats:
-  armor: 6+
+description: Magically enchanted bronze circlet that increases it's wearer's sneak skill.
+set:
+  name: Novice
+  effects:
+  - Elemental Magic +3
+  - Blood Magic +3
+  - 'Eitr without food: +20'
+effect: 'Sneak stamina usage: -5% • Sneak +3'
 recipe:
   yields: 1
-  materials:
-    - Bronze Circlet
-    - Ruby
-    - Elder Shard
-    - Troll Hide
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 2
-source:
-  sheet: Wizardry
-  row: 202
-  col: 7
-description: ''
+  materials:
+  - Bronze Circlet
+  - Ruby
+  - Elder Shard
+  - Troll Hide
+  amounts:
+  - 1
+  - 1
+  - 3
+  - 3
+  upgrade:
+  - Elder Shard
+  - Bronze
+  upgrade_amounts:
+  - 1
+  - 2
+  max_level: 2
+stats:
+  armor: 6 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Novice set
+- 'With Monstrum installed: 5 Razorback Leather instead of Troll Hide'
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 84

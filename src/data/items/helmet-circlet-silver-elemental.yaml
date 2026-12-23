@@ -1,24 +1,49 @@
-name: 'Enchanted silver circlet: Elemental'
+name: 'Enchanted Silver Circlet: Elemental'
 prefab: HelmetCircletSilver_Elemental_TW
 mod: wizardry
 kind: armor
 group: Circlets Silver
+description: Magically enchanted silver circlet that increases it's wearer's elemental skill.
+set:
+  name: Magus
+  effects:
+  - Elemental Magic +7
+  - Blood Magic +7
+  - 'Eitr without food: +30'
 effect: Elemental Magic +8
-stats:
-  armor: 10+
 recipe:
   yields: 1
-  materials:
-    - Silver Circlet
-    - Moder Shard
-    - Freeze Gland
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Wolf Fang or Diamond
-source:
-  sheet: Wizardry
-  row: 228
-  col: 5
-description: ''
+  materials:
+  - Silver Circlet
+  - Wolf Fang
+  - Moder Shard
+  - Freeze Gland
+  amounts:
+  - 1
+  - 6
+  - 4
+  - 4
+  upgrade:
+  - Moder Shard
+  - Freeze Gland
+  - Silver
+  upgrade_amounts:
+  - 2
+  - 1
+  - 3
+  max_level: 5
+stats:
+  armor: 10 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Magus set
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 92

@@ -1,19 +1,24 @@
-name: Blackmetal circlet
+name: Blackmetal Circlet
 prefab: HelmetCircletBM_TW
 mod: wizardry
 kind: armor
 group: Circlets Blackmetal
-stats:
-  armor: 2
+description: A simple but elegant circlet forged from blackmetal.
 recipe:
   yields: 1
-  materials:
-    - Blackmetal
   station: Wizard Table
   level: 6
-source:
-  sheet: Wizardry
-  row: 241
-  col: 3
-description: ''
+  materials:
+  - Black Metal
+  amounts:
+  - 14
+stats:
+  armor: 2
+  durability: 1000
+  weight: 1
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 95

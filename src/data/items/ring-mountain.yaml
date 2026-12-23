@@ -1,21 +1,25 @@
-name: Magical silver ring
+name: Magical Silver Ring
 prefab: RingMountain_TW
 mod: wizardry
 kind: armor
 group: Rings
-effect: Eitr Regen +4%
+description: An enchanted ring that gives it's wearer 4% increased eitr regeneration.
+effect: 'Eitr regen: +4%'
 recipe:
   yields: 1
-  materials:
-    - Moder Shard
-    - Silver
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Fenris Claw or Diamond
-source:
-  sheet: Wizardry
-  row: 189
-  col: 5
-description: ''
+  materials:
+  - Moder Shard
+  - Silver
+  - Fenris Claw
+  amounts:
+  - 4
+  - 4
+  - 2
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 77

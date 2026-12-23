@@ -1,23 +1,48 @@
-name: 'Enchanted bronze circlet: Hunter'
+name: 'Enchanted Bronze Circlet: Hunter'
 prefab: HelmetCircletBronze_Hunter_TW
 mod: wizardry
 kind: armor
 group: Circlets Bronze
-effect: Bows +3 · Crossbows +3
-stats:
-  armor: 6+
+description: Magically enchanted bronze circlet that increases it's wearer's bow and crossbow skill.
+set:
+  name: Novice
+  effects:
+  - Elemental Magic +3
+  - Blood Magic +3
+  - 'Eitr without food: +20'
+effect: Bows +3 • Crossbows +3
 recipe:
   yields: 1
-  materials:
-    - Bronze Circlet
-    - Ruby
-    - Elder Shard
-    - Bone Fragments
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 2
-source:
-  sheet: Wizardry
-  row: 202
-  col: 6
-description: ''
+  materials:
+  - Bronze Circlet
+  - Ruby
+  - Elder Shard
+  - Bone Fragments
+  amounts:
+  - 1
+  - 1
+  - 3
+  - 6
+  upgrade:
+  - Elder Shard
+  - Bronze
+  upgrade_amounts:
+  - 1
+  - 2
+  max_level: 2
+stats:
+  armor: 6 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Novice set
+- 'With Monstrum installed: 2 Troll Bone instead of Bone Fragments'
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 83

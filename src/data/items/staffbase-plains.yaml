@@ -1,20 +1,27 @@
-name: Wicked staff base
+name: Wicked Staff base
 prefab: Staffbase_Plains_TW
 mod: wizardry
 kind: weapon
 group: Staffs
+description: This staff base can be enchanted into a magical staff or for smacking a foe on the head!
 damage:
   blunt: 47
+skill: Clubs
 recipe:
   yields: 1
-  materials:
-    - Infused Birch Wood
-    - Blackmetal
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 102
-  col: 3
-description: ''
-notes: ''
+  level: 1
+  materials:
+  - Magical Infused Birch Wood
+  - Black Metal
+  amounts:
+  - 24
+  - 10
+stats:
+  durability: 250
 biome: Plains
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 50

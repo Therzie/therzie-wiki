@@ -1,19 +1,27 @@
-name: Lumberjack mead
-prefab: MeadLumberjack_TW
+name: Lumberjack potion
+prefab: PotionLumberjack_TW
 mod: wizardry
 kind: item
 group: Potions
-effect: Wood Cutting skill +10 · Chopping Damage +25%
+description: Yggdrasil's forbidden knowledge.
+effect: 'Wood Cutting +10 • Chop: +25% • Duration: 10 min'
 recipe:
-  yields: 1
-  materials:
-    - Elder Shard
-    - Witch Eye
-    - Honey
+  yields: 3
   station: Potion Cauldron
-source:
-  sheet: W.Food
-  row: 57
-  col: 9
-description: ''
+  level: 1
+  materials:
+  - Elder Shard
+  - Witch Eye
+  - Ancient Seed
+  - Thistle
+  amounts:
+  - 2
+  - 4
+  - 1
+  - 2
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 127

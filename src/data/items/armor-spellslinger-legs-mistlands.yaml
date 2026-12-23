@@ -1,27 +1,48 @@
-name: Warlock jersey
+name: Electromancer Jersey
 prefab: ArmorSpellslingerLegs_Mistlands_TW
 mod: wizardry
 kind: armor
-group: Armor Mistlands Warlock
+group: Armor Mistlands Electromancer
+description: Comfy spell pants, perfect for wearing on a lazy afternoon.
 set:
-  name: Armor Mistlands Warlock
+  name: Electromancer
   effects:
-    - 'Elemental Magic: +12'
-    - 'Blood Magic: +12'
-stats:
-  armor: 16
-  eitr_regen: 40%
+  - Elemental Magic +12
+  - Blood Magic +12
+  - 'Eitr without food: +40'
 recipe:
   yields: 1
-  materials:
-    - Electromancer Fabric Bundle
-    - Soft Tissue
-    - Queen Shard
-    - Carapace
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 175
-  col: 5
-description: ''
+  level: 4
+  materials:
+  - Electromancer Fabric Bundle
+  - Soft Tissue
+  - Queen Shard
+  - Carapace
+  amounts:
+  - 8
+  - 12
+  - 6
+  - 8
+  upgrade:
+  - Electromancer Fabric Bundle
+  - Soft Tissue
+  - Queen Shard
+  - Carapace
+  upgrade_amounts:
+  - 4
+  - 6
+  - 3
+  - 4
+stats:
+  armor: 16 (+2 per level)
+  eitr_regen: +40%
+  durability: 1000
+  weight: 5
+  max_level: 4
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 73

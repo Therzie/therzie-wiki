@@ -3,16 +3,21 @@ prefab: ArcaneScroll_BlackForest_TW
 mod: wizardry
 kind: item
 group: Scrolls (Upgrade Staffs)
+description: A powerful upgrade spell bound in a magic scroll, this can be used to upgrade your staff.
 recipe:
   yields: 1
-  materials:
-    - Elder Shard
-    - Surtling Core
-    - Ancient Seed
   station: Arcane Anvil
-source:
-  sheet: Wizardry
-  row: 78
-  col: 3
-description: ''
+  level: 1
+  materials:
+  - Elder Shard
+  - Surtling Core
+  - Ancient Seed
+  amounts:
+  - 2
+  - 3
+  - 1
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 38

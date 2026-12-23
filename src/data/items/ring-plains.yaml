@@ -1,22 +1,27 @@
-name: Magical blackmetal ring
+name: Magical Blackmetal Ring
 prefab: RingPlains_TW
 mod: wizardry
 kind: armor
 group: Rings
-effect: Elemental Damage +3%
+description: An enchanted ring that gives it's wearer 3% increased damage with elemental magic.
+effect: 'Elemental magic damage: +3%'
 recipe:
   yields: 1
-  materials:
-    - Yagluth Shard
-    - Blackmetal
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 4
-  monstrum:
-    - Fuling Totem or Emerald
-    - Growth Trophy
-source:
-  sheet: Wizardry
-  row: 189
-  col: 6
-description: ''
+  materials:
+  - Yagluth Shard
+  - Black Metal
+  - Fuling Totem
+  - Growth Trophy
+  amounts:
+  - 4
+  - 4
+  - 2
+  - 1
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 78

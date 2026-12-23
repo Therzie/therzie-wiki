@@ -1,24 +1,36 @@
-name: Mountain buffet
+name: Mountain Buffet
 prefab: EitrPlateMountain_TW
 mod: wizardry
 kind: food
 group: Food Mountain
-effect: Eitr Regen +8%
+description: Cooked food buffet with various regional flavors and Wizard butter delight.
+effect: 'Eitr regen: +8% • Duration: 30 min'
 food:
   health: 22
   stamina: 10
   eitr: 65
 recipe:
   yields: 1
-  materials:
-    - Wizard Butter
-    - Wolf Meat
-    - Onion
-    - Serpent Meat
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 25
-  col: 6
-description: ''
+  level: 3
+  materials:
+  - Wizard Butter
+  - Wolf Meat
+  - Onion
+  - Freeze Gland
+  amounts:
+  - 3
+  - 3
+  - 2
+  - 1
+stats:
+  duration: 30 min
+  healing: 3 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 114

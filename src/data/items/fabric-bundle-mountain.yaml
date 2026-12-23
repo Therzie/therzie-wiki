@@ -1,21 +1,30 @@
-name: Magus fabric bundle
+name: Magus Fabric Bundle
 prefab: FabricBundle_Mountain_TW
 mod: wizardry
 kind: item
 group: Fabric Materials
+description: A collection of quality fabrics for crafting the finest clothes.
 recipe:
-  yields: 1
+  yields: 4
+  station: Cloth Weaving Loom
+  level: 1
   materials:
-    - White Yarn
-    - Blue Yarn
+  - White Yarn
+  - Blue Yarn
+  amounts:
+  - 2
+  - 2
   alternative:
-    - Wolf Pelt
-    - Fenris Hair Bundle
-    - Moder Shard
-  station: Robe weaving loom
-source:
-  sheet: Wizardry
-  row: 44
-  col: 5
-description: ''
+  - Wolf Pelt
+  - Fenris Hair
+  - Moder Shard
+  alternative_amounts:
+  - 4
+  - 4
+  - 2
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 21

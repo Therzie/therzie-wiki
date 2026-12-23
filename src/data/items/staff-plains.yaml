@@ -1,26 +1,40 @@
-name: Chaos staff
+name: Chaos Staff
 prefab: StaffPlains_TW
 mod: wizardry
 kind: weapon
 group: Staffs
-effect: 'Secondary: Meteors'
-info:
-  - 'Upgrades: Wizard Table'
+description: A destructive weapon enchanted with Surtr's magic, great for reigning destruction down upon your enemies!
 damage:
   blunt: 30
   fire: 20
-stats:
-  eitr: 24
+damage_max:
+  blunt: 36
+  fire: 26
+skill: Elemental Magic
+effect: 'Secondary: meteors'
 recipe:
   yields: 1
-  materials:
-    - Wicked Staff Base
-    - Chaos Core
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 102
-  col: 4
-description: ''
-notes: ''
+  level: 1
+  materials:
+  - Wicked Staff base
+  - Chaos Core
+  amounts:
+  - 1
+  - 1
+  upgrade:
+  - 'Arcane scroll: ''Hellfire'''
+  upgrade_amounts:
+  - 1
+stats:
+  eitr: 24
+  secondary_eitr: 46
+  secondary_health: 12.5%
+  durability: 350
+  max_level: 4
 biome: Plains
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 51

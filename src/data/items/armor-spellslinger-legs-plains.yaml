@@ -1,27 +1,46 @@
-name: Wizard jersey
+name: Wizard Jersey
 prefab: ArmorSpellslingerLegs_Plains_TW
 mod: wizardry
 kind: armor
 group: Armor Plains Wizard
+description: Comfy spell pants, perfect for wearing on a lazy afternoon.
 set:
-  name: Armor Plains Wizard
+  name: Wizard
   effects:
-    - 'Elemental Magic: +9'
-    - 'Blood Magic: +9'
-stats:
-  armor: 12
-  eitr_regen: 30%
+  - Elemental Magic +9
+  - Blood Magic +9
+  - 'Eitr without food: +35'
 recipe:
   yields: 1
-  materials:
-    - Wizard Fabric Bundle
-    - Needle
-    - Yagluth Shard
-    - Tar
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 161
-  col: 5
-description: ''
+  level: 4
+  materials:
+  - Wizard Fabric Bundle
+  - Needle
+  - Yagluth Shard
+  - Tar
+  amounts:
+  - 8
+  - 12
+  - 7
+  - 8
+  upgrade:
+  - Wizard Fabric Bundle
+  - Needle
+  - Yagluth Shard
+  upgrade_amounts:
+  - 4
+  - 6
+  - 3
+stats:
+  armor: 12 (+2 per level)
+  eitr_regen: +30%
+  durability: 1000
+  weight: 5
+  max_level: 4
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 69

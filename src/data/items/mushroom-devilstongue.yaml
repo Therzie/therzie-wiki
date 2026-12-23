@@ -1,20 +1,25 @@
-name: Devil's tongue
+name: Devil's Tongue
 prefab: MushroomDevilstongue_TW
 mod: wizardry
 kind: food
 group: Food Plains
-effect: Eitr Regen +4, Weak VS Fire
+description: Uncooked shrooms, these will spin your stomach!
+effect: 'Eitr regen: +4% • Weak vs Fire • Movement speed: -3% • Duration: 5 min'
 food:
   health: 5
   stamina: 0
   eitr: 24
-recipe:
-  yields: 1
-  materials: []
-  station: Plains Spawn
-source:
-  sheet: W.Food
-  row: 36
-  col: 12
-description: ''
+stats:
+  duration: 5 min
+  healing: 1 hp/tick
+info:
+- Grows wild in the Plains, in groups of 2 to 3
+- Wild mushrooms grow back 4 hours after picking
+- 'Plant 1 with the Cultivator on cultivated ground: 2 mushrooms after 67 to 83 minutes'
+- Since 1.3.0 there are two to three times as many, but only in areas nobody has explored yet
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 120

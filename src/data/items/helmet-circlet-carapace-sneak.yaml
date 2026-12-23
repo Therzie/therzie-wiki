@@ -1,24 +1,48 @@
-name: 'Enchanted carapace circlet: Sneak'
+name: 'Enchanted Carapace Circlet: Sneak'
 prefab: HelmetCircletCarapace_Sneak_TW
 mod: wizardry
 kind: armor
 group: Circlets Carapace
-effect: 'Sneak +16 · Sneak Stamina Usage: -13%'
-stats:
-  armor: 14+
+description: Magically enchanted carapace circlet that increases it's wearer's sneak skill.
+set:
+  name: Electromancer
+  effects:
+  - Elemental Magic +12
+  - Blood Magic +12
+  - 'Eitr without food: +40'
+effect: 'Sneak stamina usage: -13% • Sneak +16'
 recipe:
   yields: 1
-  materials:
-    - Carapace Circlet
-    - Queen Shard
-    - Tick Trophy
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Eitr or Amethyst
-source:
-  sheet: Wizardry
-  row: 254
-  col: 7
-description: ''
+  materials:
+  - Carapace Circlet
+  - Refined Eitr
+  - Queen Shard
+  - Tick Trophy
+  amounts:
+  - 1
+  - 15
+  - 7
+  - 1
+  upgrade:
+  - Queen Shard
+  - Carapace
+  - Blue Jute
+  upgrade_amounts:
+  - 2
+  - 5
+  - 1
+stats:
+  armor: 16 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Electromancer set
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 104

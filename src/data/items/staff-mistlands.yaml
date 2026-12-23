@@ -1,26 +1,37 @@
-name: Tempest staff
+name: Tempest Staff
 prefab: StaffMistlands_TW
 mod: wizardry
 kind: weapon
 group: Staffs
-effect: 'Secondary: Lightning AOE'
-info:
-  - 'Upgrades: Wizard Table'
+description: A electrifying weapon enchanted with Thor's magic, great for shocking your enemies to obliteration!
 damage:
   lightning: 125
-stats:
-  eitr: 28
+damage_max:
+  lightning: 143
+skill: Elemental Magic
+effect: 'Secondary: lightning area'
 recipe:
   yields: 1
-  materials:
-    - Mysterious Staff Base
-    - Tempest Core
-    - Gjall Trophy
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 102
-  col: 7
-description: ''
-notes: ''
+  level: 1
+  materials:
+  - Mysterious Staff base
+  - Tempest Core
+  amounts:
+  - 1
+  - 1
+  upgrade:
+  - 'Arcane scroll: ''Storm'''
+  upgrade_amounts:
+  - 1
+stats:
+  eitr: 28
+  secondary_eitr: 50
+  durability: 350
+  max_level: 4
 biome: Mistlands
+notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 54

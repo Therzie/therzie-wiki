@@ -1,24 +1,48 @@
-name: 'Enchanted carapace circlet: Hunter'
+name: 'Enchanted Carapace Circlet: Hunter'
 prefab: HelmetCircletCarapace_Hunter_TW
 mod: wizardry
 kind: armor
 group: Circlets Carapace
-effect: Bows +13 · Crossbows +13
-stats:
-  armor: 14+
+description: Magically enchanted carapace circlet that increases it's wearer's bow and crossbow skill.
+set:
+  name: Electromancer
+  effects:
+  - Elemental Magic +12
+  - Blood Magic +12
+  - 'Eitr without food: +40'
+effect: Bows +13 • Crossbows +13
 recipe:
   yields: 1
-  materials:
-    - Carapace Circlet
-    - Queen Shard
-    - Gjall Trophy
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Eitr or Amethyst
-source:
-  sheet: Wizardry
-  row: 254
-  col: 6
-description: ''
+  materials:
+  - Carapace Circlet
+  - Refined Eitr
+  - Queen Shard
+  - Gjall Trophy
+  amounts:
+  - 1
+  - 15
+  - 7
+  - 1
+  upgrade:
+  - Queen Shard
+  - Carapace
+  - Soft Tissue
+  upgrade_amounts:
+  - 2
+  - 5
+  - 2
+stats:
+  armor: 16 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Electromancer set
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 103

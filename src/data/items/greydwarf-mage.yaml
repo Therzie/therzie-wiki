@@ -1,5 +1,4 @@
-biome: Black Forest
-name: Greydwarf mage
+name: Greydwarf Mage
 prefab: GreydwarfMage_TW
 mod: wizardry
 kind: creature
@@ -16,22 +15,23 @@ creature:
     spirit: immune
     frost: resistant
   spawn:
-    - when: Day
-      chance: 16%
-    - when: Night
-      chance: 22%
+  - when: Day
+    chance: 16%
+  - when: Night
+    chance: 22%
 drops:
-  - from: Ancient Seed
-    chance: 20%
-  - from: Surtling Core
-    chance: 15%
-  - from: Elder Shard
-    chance: 100%
-  - from: G.Shaman Trophy
-    chance: 20%
-source:
-  sheet: W.Creatures
-  row: 2
-  col: 5
+- from: Ancient Seed
+  chance: 20%
+- from: Surtling Core
+  chance: 15%
+- from: Elder Shard
+  chance: 100% (1-2)
+- from: Greydwarf Shaman Trophy
+  chance: 20%
+biome: Black Forest
 description: ''
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 139

@@ -1,20 +1,27 @@
-name: Gnarly staff base
+name: Gnarly Staff base
 prefab: Staffbase_BlackForest_TW
 mod: wizardry
 kind: weapon
 group: Staffs
+description: This staff base can be enchanted into a magical staff or for smacking a foe on the head!
 damage:
   blunt: 17
+skill: Clubs
 recipe:
   yields: 1
-  materials:
-    - Infused Pine Wood
-    - Surtling Core
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 87
-  col: 3
-description: ''
+  level: 1
+  materials:
+  - Magical Infused Pine Wood
+  - Surtling Core
+  amounts:
+  - 10
+  - 4
+stats:
+  durability: 150
 notes: ''
 biome: Black Forest
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 43

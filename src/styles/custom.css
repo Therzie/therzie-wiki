@@ -548,7 +548,7 @@ body:has(.readme__logo) .content-panel:first-of-type { display: none; }
 .mod--legacy { opacity: 0.8; filter: saturate(0.7); }
 .mod--legacy:hover { opacity: 1; filter: none; border-color: var(--tw-bronze); }
 
-.slot__box img { width: 82%; height: 82%; object-fit: contain; filter: drop-shadow(1px 2px 1px rgb(0 0 0 / 0.7)); }
+.slot__box img { position: absolute; inset: 9%; width: 82%; height: 82%; object-fit: contain; filter: drop-shadow(1px 2px 1px rgb(0 0 0 / 0.7)); }
 
 /* ---------- Warfare guide: navigation panel and topic pages ---------- */
 .guide-head { font-family: var(--tw-head); color: var(--tw-bronze-hi); font-size: 1.45rem; margin-top: 2.25rem !important; margin-bottom: 0.25rem; }

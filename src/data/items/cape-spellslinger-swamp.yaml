@@ -1,26 +1,38 @@
-name: Scholar cape
+name: Scholar Cape
 prefab: CapeSpellslinger_Swamp_TW
 mod: wizardry
 kind: armor
 group: Armor Swamp Scholar
-effect: 'Eitr Regen: 3%, Resistant VS Poison'
-set:
-  name: Armor Swamp Scholar
-  effects:
-    - 'Elemental Magic: +5'
-    - 'Blood Magic: +5'
-stats:
-  armor: 1
+description: A runic cape for the long road.
+effect: 'Eitr regen: +3% • Resistant vs Poison'
 recipe:
   yields: 1
-  materials:
-    - Scholar Fabric Bundle
-    - Withered Bone
-    - Bonemass Shard
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 133
-  col: 6
-description: ''
+  level: 2
+  materials:
+  - Scholar Fabric Bundle
+  - Withered Bone
+  - Bonemass Shard
+  amounts:
+  - 4
+  - 2
+  - 3
+  upgrade:
+  - Scholar Fabric Bundle
+  - Withered Bone
+  - Bonemass Shard
+  upgrade_amounts:
+  - 2
+  - 1
+  - 1
+stats:
+  armor: 1 (+1 per level)
+  durability: 500
+  weight: 4
+  max_level: 4
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 62

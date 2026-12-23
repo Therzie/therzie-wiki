@@ -1,24 +1,48 @@
-name: 'Enchanted blackmetal circlet: Stamina'
+name: 'Enchanted Blackmetal Circlet: Stamina'
 prefab: HelmetCircletBM_Stamina_TW
 mod: wizardry
 kind: armor
 group: Circlets Blackmetal
-effect: Jump/Dodge/Swim/Run Stamina Use · -9%
-stats:
-  armor: 12+
+description: Magically enchanted blackmetal circlet that reduces it's wearer's stamina movement cost.
+set:
+  name: Wizard
+  effects:
+  - Elemental Magic +9
+  - Blood Magic +9
+  - 'Eitr without food: +35'
+effect: 'Jump, dodge, swim and run stamina usage: -9%'
 recipe:
   yields: 1
-  materials:
-    - Blackmetal Circlet
-    - Yagluth Shard
-    - Growth Trophy
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Needle or Emerald
-source:
-  sheet: Wizardry
-  row: 241
-  col: 4
-description: ''
+  materials:
+  - Blackmetal Circlet
+  - Needle
+  - Yagluth Shard
+  - Growth Trophy
+  amounts:
+  - 1
+  - 12
+  - 5
+  - 1
+  upgrade:
+  - Needle
+  - Yagluth Shard
+  - Black Metal
+  upgrade_amounts:
+  - 3
+  - 2
+  - 4
+stats:
+  armor: 12 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Wizard set
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 96

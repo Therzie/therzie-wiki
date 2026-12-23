@@ -3,12 +3,12 @@ prefab: WoolScraps_TW
 mod: wizardry
 kind: item
 group: Wool Materials
+description: Warm and fluffy, ideal for cloth weaving.
 drops:
-  - from: Darkhorn
-    chance: Wool%
-source:
-  sheet: Wizardry
-  row: 55
-  col: 3
-description: ''
+- from: Darkhorn
+  chance: 100%
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 24

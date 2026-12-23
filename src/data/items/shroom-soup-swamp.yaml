@@ -1,22 +1,33 @@
-name: Deathcap soup
+name: Deathcap Soup
 prefab: ShroomSoupSwamp_TW
 mod: wizardry
 kind: food
 group: Food Swamp
+description: A simple yet delicious eitr soup, made with Deathcap mushrooms.
 food:
   health: 32
   stamina: 27
   eitr: 14
 recipe:
   yields: 1
-  materials:
-    - Deathcap
-    - Carrot
-    - Entrails
   station: Cauldron
-source:
-  sheet: W.Food
-  row: 14
-  col: 3
-description: ''
+  level: 2
+  materials:
+  - Deathcap
+  - Carrot
+  - Entrails
+  amounts:
+  - 2
+  - 2
+  - 3
+stats:
+  duration: 25 min
+  healing: 2 hp/tick
+info:
+- Can be placed on a table with the Serving Tray
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 109

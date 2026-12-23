@@ -1,24 +1,49 @@
-name: 'Enchanted iron circlet: Hunter'
+name: 'Enchanted Iron Circlet: Hunter'
 prefab: HelmetCircletIron_Hunter_TW
 mod: wizardry
 kind: armor
 group: Circlets Iron
-effect: Bows +5 · Crossbows +5
-stats:
-  armor: 8+
+description: Magically enchanted iron circlet that increases it's wearer's bow and crossbow skill.
+set:
+  name: Scholar
+  effects:
+  - Elemental Magic +5
+  - Blood Magic +5
+  - 'Eitr without food: +25'
+effect: Bows +5 • Crossbows +5
 recipe:
   yields: 1
-  materials:
-    - Iron Circlet
-    - Bonemass Shard
-    - Bloodbag
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Withered Bone or Onyx
-source:
-  sheet: Wizardry
-  row: 215
-  col: 6
-description: ''
+  materials:
+  - Iron Circlet
+  - Withered Bone
+  - Bonemass Shard
+  - Bloodbag
+  amounts:
+  - 1
+  - 4
+  - 4
+  - 6
+  upgrade:
+  - Bonemass Shard
+  - Bloodbag
+  - Iron
+  upgrade_amounts:
+  - 2
+  - 1
+  - 3
+  max_level: 4
+stats:
+  armor: 8 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Scholar set
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 88

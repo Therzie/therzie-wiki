@@ -1,26 +1,44 @@
-name: Scholar hood
+name: Scholar Hood
 prefab: HelmetSpellslinger_Swamp_TW
 mod: wizardry
 kind: armor
 group: Armor Swamp Scholar
+description: A magical hood, fit for the starting magic weaver.
 set:
-  name: Armor Swamp Scholar
+  name: Scholar
   effects:
-    - 'Elemental Magic: +5'
-    - 'Blood Magic: +5'
-stats:
-  armor: 8
-  eitr_regen: 9%
+  - Elemental Magic +5
+  - Blood Magic +5
+  - 'Eitr without food: +25'
 recipe:
   yields: 1
-  materials:
-    - Scholar Fabric Bundle
-    - Guck
-    - Bonemass Shard
   station: Wizard Table
-source:
-  sheet: Wizardry
-  row: 133
-  col: 3
-description: ''
+  level: 2
+  materials:
+  - Scholar Fabric Bundle
+  - Guck
+  - Bonemass Shard
+  amounts:
+  - 6
+  - 8
+  - 3
+  upgrade:
+  - Scholar Fabric Bundle
+  - Guck
+  - Bonemass Shard
+  upgrade_amounts:
+  - 3
+  - 4
+  - 2
+stats:
+  armor: 8 (+2 per level)
+  eitr_regen: +9%
+  durability: 1000
+  weight: 1
+  max_level: 4
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 59

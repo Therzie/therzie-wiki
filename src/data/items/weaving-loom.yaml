@@ -1,23 +1,27 @@
-name: Robe weaving loom
+name: Cloth Weaving Loom
 prefab: WeavingLoom_TW
 mod: wizardry
 kind: piece
 group: Stations & Extensions
+description: Cloth crafting station, Wizard Table improvement
 info:
-  - Recipes
-  - Fabric, Yarn
-  - Upgrades Wizard Table Lvl 3
-  - Upgrades Arcane Anvil Lvl 2
+- Crafts yarn and fabric bundles
+- Adds 1 level to the Wizard Table and the Arcane Anvil
 recipe:
   yields: 1
+  station: Wizard Table
   materials:
-    - Core Wood
-    - Hard Antler
-    - Thistle
-    - Bone Fragments
-source:
-  sheet: Wizardry
-  row: 5
-  col: 5
-description: ''
+  - Corewood
+  - Hard Antler
+  - Thistle
+  - Bone Fragments
+  amounts:
+  - 12
+  - 2
+  - 6
+  - 3
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 3

@@ -3,17 +3,22 @@ prefab: HelmetCircletIron_TW
 mod: wizardry
 kind: armor
 group: Circlets Iron
-stats:
-  armor: 2
+description: A simple but elegant circlet forged from iron.
 recipe:
   yields: 1
-  materials:
-    - Iron
   station: Wizard Table
   level: 4
-source:
-  sheet: Wizardry
-  row: 215
-  col: 3
-description: ''
+  materials:
+  - Iron
+  amounts:
+  - 10
+stats:
+  armor: 2
+  durability: 1000
+  weight: 1
+biome: Swamp
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 85

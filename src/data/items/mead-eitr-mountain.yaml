@@ -3,17 +3,25 @@ prefab: MeadEitrMountain_TW
 mod: wizardry
 kind: item
 group: Potions
-effect: 85 Eitr over time
+description: Restores eitr.
+effect: 'Eitr: +85 over 8 s • Cooldown: 2 min'
 recipe:
   yields: 1
+  station: Mead Ketill
+  level: 1
   materials:
-    - Tasty Mead
-    - Wizard Butter
-    - Honey
-  station: Cauldron
-source:
-  sheet: W.Food
-  row: 57
-  col: 6
-description: ''
+  - Tasty Mead
+  - Wizard Butter
+  - Honey
+  amounts:
+  - 3
+  - 5
+  - 10
+info:
+- The recipe makes the mead base, the Fermenter turns it into 6 meads
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 126

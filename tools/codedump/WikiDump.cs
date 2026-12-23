@@ -15,6 +15,7 @@ using UnityEngine;
 [BepInDependency("Therzie.Warfare", BepInDependency.DependencyFlags.SoftDependency)]
 [BepInDependency("Therzie.Monstrum", BepInDependency.DependencyFlags.SoftDependency)]
 [BepInDependency("Therzie.Armory", BepInDependency.DependencyFlags.SoftDependency)]
+[BepInDependency("Therzie.Wizardry", BepInDependency.DependencyFlags.SoftDependency)]
 public class WikiDump : BaseUnityPlugin
 {
     void Awake() { StartCoroutine(Run()); }
@@ -244,6 +245,22 @@ public class WikiDump : BaseUnityPlugin
                 Line("piece", pieceOwner.TryGetValue(p.name, out var m) ? m : "?", PieceInfo(p, tool.name));
         // every _TW item in ObjectDB, so items added outside ItemManager are not missed
         foreach (var g in ObjectDB.instance.m_items.Where(g => g && g.name.EndsWith("_TW"))) Line("odb", "?", ItemInfo(g));
+        // Wizardry: the values behind the set, ring, circlet, food and potion effects (the tooltip leaves some out)
+        if (BepInEx.Bootstrap.Chainloader.PluginInfos.ContainsKey("Therzie.Wizardry"))
+        {
+            var used = ObjectDB.instance.m_items.Where(g => g && g.name.EndsWith("_TW")).Select(g => g.GetComponent<ItemDrop>()).Where(i => i).Select(i => i.m_itemData.m_shared)
+                .SelectMany(s => new[] { s.m_setStatusEffect, s.m_equipStatusEffect, s.m_consumeStatusEffect, s.m_attackStatusEffect }).Where(e => e).GroupBy(e => e.name).Select(g => g.First());
+            foreach (var se in used)
+            {
+                var d = SE(se); d["fields"] = Fields(se).Where(f => !(f.Value is string || f.Value is bool b && !b || f.Value is float x && x == 0 || f.Value is int n && n == 0)).ToDictionary(f => f.Key, f => f.Value);
+                if (se is SE_Stats st)
+                {
+                    if (st.m_mods != null) d["mods"] = st.m_mods.Select(m => m.m_type + ":" + m.m_modifier).ToList();
+                    d["percentageDamage"] = Dmg(st.m_percentigeDamageModifiers);
+                }
+                Line("se", "Therzie.Wizardry", d);
+            }
+        }
         // creatures that register themselves in ZNetScene.Awake (no ZNetScene in the menu): read them from the loaded bundles
         foreach (var ab in AssetBundle.GetAllLoadedAssetBundles())
             foreach (var n in new[] { "BearDeepNorth_TW", "BearDeepNorthCub_TW" })

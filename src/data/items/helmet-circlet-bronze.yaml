@@ -1,19 +1,24 @@
-name: Bronze circlet
+name: Bronze Circlet
 prefab: HelmetCircletBronze_TW
 mod: wizardry
 kind: armor
 group: Circlets Bronze
-stats:
-  armor: 2
+description: A simple but elegant circlet forged from bronze.
 recipe:
   yields: 1
-  materials:
-    - Bronze
   station: Wizard Table
   level: 3
-source:
-  sheet: Wizardry
-  row: 202
-  col: 3
-description: ''
+  materials:
+  - Bronze
+  amounts:
+  - 6
+stats:
+  armor: 2
+  durability: 1000
+  weight: 1
+biome: Black Forest
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 80

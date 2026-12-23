@@ -1,19 +1,24 @@
-name: Silver circlet
+name: Silver Circlet
 prefab: HelmetCircletSilver_TW
 mod: wizardry
 kind: armor
 group: Circlets Silver
-stats:
-  armor: 2
+description: A simple but elegant circlet forged from silver.
 recipe:
   yields: 1
-  materials:
-    - Silver
   station: Wizard Table
   level: 5
-source:
-  sheet: Wizardry
-  row: 228
-  col: 3
-description: ''
+  materials:
+  - Silver
+  amounts:
+  - 12
+stats:
+  armor: 2
+  durability: 1000
+  weight: 1
+biome: Mountains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 90

@@ -1,17 +1,21 @@
-name: Evergrowth core
+name: Evergrowth Core
 prefab: Staffcore_BlackForest_TW
 mod: wizardry
 kind: item
 group: Staffs Items
+description: This magic core can be enchanted into a magical staff.
 recipe:
   yields: 1
+  station: Arcane Anvil
+  level: 2
   materials:
-    - Ancient Seed
-    - Elder Shard
-  station: Arcane Anvil Level 2
-source:
-  sheet: Wizardry
-  row: 69
-  col: 3
-description: ''
+  - Ancient Seed
+  - Elder Shard
+  amounts:
+  - 9
+  - 3
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 33

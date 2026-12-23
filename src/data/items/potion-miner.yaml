@@ -3,17 +3,24 @@ prefab: PotionMiner_TW
 mod: wizardry
 kind: item
 group: Potions
-effect: Pickaxe skill +25 · Pickage Damage +25%
+description: A treasure hunter's favorite soft drink.
+effect: 'Pickaxes +10 • Pickaxe: +25% • Duration: 10 min'
 recipe:
-  yields: 1
-  materials:
-    - Bonemass Shard
-    - Deathcap
-    - Bone Fragments
+  yields: 3
   station: Potion Cauldron
-source:
-  sheet: W.Food
-  row: 57
-  col: 12
-description: ''
+  level: 1
+  materials:
+  - Bonemass Shard
+  - Deathcap
+  - Bone Fragments
+  - Blueberries
+  amounts:
+  - 2
+  - 4
+  - 6
+  - 6
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 128

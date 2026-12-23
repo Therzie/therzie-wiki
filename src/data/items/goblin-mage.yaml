@@ -1,5 +1,4 @@
-biome: Plains
-name: Goblin mage
+name: Fuling Mage
 prefab: GoblinMage_TW
 mod: wizardry
 kind: creature
@@ -16,22 +15,23 @@ creature:
     spirit: immune
     frost: resistant
   spawn:
-    - when: Day
-      chance: 16%
-    - when: Night
-      chance: 22%
+  - when: Day
+    chance: 16%
+  - when: Night
+    chance: 22%
 drops:
-  - from: Blackmetal
-    chance: 100%
-  - from: Fuling Totem
-    chance: 15%
-  - from: Yagluth Shard
-    chance: 100%
-  - from: Fuling Shaman Trophy
-    chance: 20%
-source:
-  sheet: W.Creatures
-  row: 2
-  col: 11
+- from: Black Metal Scrap
+  chance: 100%
+- from: Fuling Totem
+  chance: 15%
+- from: Yagluth Shard
+  chance: 100% (1-2)
+- from: Fuling Shaman Trophy
+  chance: 20%
+biome: Plains
 description: ''
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 142

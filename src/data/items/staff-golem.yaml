@@ -3,26 +3,39 @@ prefab: StaffGolem_TW
 mod: wizardry
 kind: weapon
 group: Staffs
-info:
-  - 'Upgrades: Wizard Table 5+'
+description: A black magic infused head to summon demonic friends with..
+damage: {}
+skill: Blood Magic
+recipe:
+  yields: 1
+  station: Wizard Table
+  level: 4
+  materials:
+  - Tar
+  - Yagluth Shard
+  - Fuling Totem
+  - Growth Trophy
+  amounts:
+  - 30
+  - 10
+  - 4
+  - 1
+  upgrade:
+  - Tar
+  - Yagluth Shard
+  - Fuling Totem
+  upgrade_amounts:
+  - 15
+  - 6
+  - 2
 stats:
   eitr: 85
   use_health: 40%
-recipe:
-  yields: 1
-  materials:
-    - Tar
-    - Yagluth Shard
-    - Goblin Totem
-    - Growth Trophy
-    - Tar, Yagluth Shard, Goblin Totem
-  station: Arcane Anvil 6
-checks:
-  - No damage values in the sheet
-source:
-  sheet: Wizardry
-  row: 102
-  col: 5
-description: ''
-notes: 'Blood magic staff. Summons a Tar Golem.'
+  durability: 200
+  max_level: 2
 biome: Plains
+notes: Blood magic staff. Summons a Tar Golem.
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 52

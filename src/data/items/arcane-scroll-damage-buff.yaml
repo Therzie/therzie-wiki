@@ -3,16 +3,20 @@ prefab: ArcaneScroll_DamageBuff_TW
 mod: wizardry
 kind: item
 group: Scrolls
-effect: Elemental Damage +5%
+description: A powerful buff bound in a magic scroll, this can be used to empower yourself.
+effect: 'Fire: +10% • Frost: +10% • Lightning: +10% • Duration: 15 min'
 recipe:
-  yields: 1
+  yields: 2
+  station: Arcane Anvil
+  level: 4
   materials:
-    - 'Arcane Scroll: ''Underworld'''
-    - 'Arcane Scroll: ''Hellfire'''
-  station: Arcane anvil
-source:
-  sheet: W.Food
-  row: 48
-  col: 3
-description: ''
+  - 'Arcane scroll: ''Underworld'''
+  - 'Arcane scroll: ''Hellfire'''
+  amounts:
+  - 1
+  - 1
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 121

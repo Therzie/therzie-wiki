@@ -1,24 +1,48 @@
-name: 'Enchanted carapace circlet: Stamina'
+name: 'Enchanted Carapace Circlet: Stamina'
 prefab: HelmetCircletCarapace_Stamina_TW
 mod: wizardry
 kind: armor
 group: Circlets Carapace
-effect: Jump/Dodge/Swim/Run Stamina Use · -11%
-stats:
-  armor: 14+
+description: Magically enchanted carapace circlet that reduces it's wearer's stamina movement cost.
+set:
+  name: Electromancer
+  effects:
+  - Elemental Magic +12
+  - Blood Magic +12
+  - 'Eitr without food: +40'
+effect: 'Jump, dodge, swim and run stamina usage: -11%'
 recipe:
   yields: 1
-  materials:
-    - Carapace Circlet
-    - Queen Shard
-    - Seeker Trophy
-  station: Arcane anvil
+  station: Arcane Anvil
   level: 3
-  monstrum:
-    - Eitr or Amethyst
-source:
-  sheet: Wizardry
-  row: 254
-  col: 4
-description: ''
+  materials:
+  - Carapace Circlet
+  - Refined Eitr
+  - Queen Shard
+  - Seeker Trophy
+  amounts:
+  - 1
+  - 15
+  - 7
+  - 1
+  upgrade:
+  - Refined Eitr
+  - Queen Shard
+  - Carapace
+  upgrade_amounts:
+  - 4
+  - 2
+  - 5
+stats:
+  armor: 16 (+2 per level)
+  durability: 1000
+  weight: 1
+  max_level: 4
+info:
+- Counts as the hood of the Electromancer set
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 101

@@ -1,23 +1,26 @@
-name: Magical infused pine wood
+name: Magical Infused Pine Wood
 prefab: EnchantedWoodBlackForest_TW
 mod: wizardry
 kind: item
 group: Enchanted Wood Materials
-drops:
-  - from: Pine Trees (Black Forest)
-    chance: Ancient Trees (Swamp)%
-  - from: 40%
-    chance: 40%
+description: A rare piece of magical wood, this could be used to craft a nice base for a staff.
 recipe:
-  yields: 1
-  materials:
-    - Core Wood
-    - Greywarf Eye
-    - Elder Shard
+  yields: 5
   station: Arcane Anvil
-source:
-  sheet: Wizardry
-  row: 33
-  col: 3
-description: ''
+  level: 1
+  materials:
+  - Corewood
+  - Greydwarf Eye
+  - Elder Shard
+  amounts:
+  - 5
+  - 2
+  - 1
+drops:
+- from: Pine trees in the Black Forest
+  chance: 35%
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 14

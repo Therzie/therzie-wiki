@@ -3,16 +3,26 @@ prefab: ArcaneScroll_Mistlands_TW
 mod: wizardry
 kind: item
 group: Scrolls (Upgrade Staffs)
+description: A powerful upgrade spell bound in a magic scroll, this can be used to upgrade your staff.
 recipe:
   yields: 1
+  station: Arcane Anvil
+  level: 4
   materials:
-    - Queen Shard
-    - Refined Eitr
-    - Carapace
-  station: Arcane Anvil Level 4
-source:
-  sheet: Wizardry
-  row: 78
-  col: 7
-description: ''
+  - Queen Shard
+  - Refined Eitr
+  - Carapace
+  amounts:
+  - 4
+  - 4
+  - 4
+  alternative:
+  - 'Arcane scroll: ''Hellfire'''
+  alternative_amounts:
+  - 3
+biome: Mistlands
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 42

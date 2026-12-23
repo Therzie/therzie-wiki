@@ -1,23 +1,27 @@
-name: Magical infused birch wood
+name: Magical Infused Birch Wood
 prefab: EnchantedWoodPlains_TW
 mod: wizardry
 kind: item
 group: Enchanted Wood Materials
-drops:
-  - from: Birch Trees (Plains)
-    chance: Yggdrasil Trees%
-  - from: 40%
-    chance: 50%
+description: A rare piece of magical wood, this could be used to craft a nice base for a staff.
 recipe:
-  yields: 1
-  materials:
-    - Fine Wood
-    - Linen Thread
-    - Yagluth Shard
+  yields: 5
   station: Arcane Anvil
-source:
-  sheet: Wizardry
-  row: 33
-  col: 6
-description: ''
+  level: 4
+  materials:
+  - Finewood
+  - Linen Thread
+  - Yagluth Shard
+  amounts:
+  - 5
+  - 2
+  - 1
+drops:
+- from: Birch trees in the Plains
+  chance: 35%
+biome: Plains
 notes: ''
+checks: []
+source:
+  sheet: Wizardry mod
+  row: 17

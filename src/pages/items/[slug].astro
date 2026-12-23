@@ -80,12 +80,12 @@ const repo = repoUrl;
         {d.recipe.alternative && (
           <div class="monstrum">
             <h3>Alternative recipe</h3>
-            <CraftingSlots materials={d.recipe.alternative} />
+            <CraftingSlots materials={d.recipe.alternative} amounts={d.recipe.alternative_amounts} />
           </div>
         )}
         {d.recipe.upgrade && (
           <div class="monstrum">
-            <h3>To upgrade{d.recipe.upgrade_amounts && <span class="muted small"> per level{d.recipe.station ? `, station level +1 per level` : ''}</span>}</h3>
+            <h3>To upgrade{d.recipe.upgrade_amounts && <span class="muted small"> per level{d.recipe.station ? `, station level +1 per level${d.recipe.max_level ? ` up to level ${d.recipe.max_level}` : ''}` : ''}</span>}</h3>
             <CraftingSlots materials={d.recipe.upgrade} amounts={d.recipe.upgrade_amounts} variant="upgrade" />
           </div>
         )}
@@ -98,7 +98,7 @@ const repo = repoUrl;
         {!d.recipe.amounts && <p class="small slots-note">Quantities are not in the spreadsheet yet.</p>}
       </section>
     ) : d.drops?.length || d.creature ? null : (
-      <section class="panel panel--craft"><h2>Crafting</h2><p class="muted">No recipe in the spreadsheet.</p></section>
+      <section class="panel panel--craft"><h2>Crafting</h2><p class="muted">{d.source?.sheet === 'Wizardry mod' ? 'Not crafted, see the notes.' : 'No recipe in the spreadsheet.'}</p></section>
     )}
 
     {resist.length > 0 && (
