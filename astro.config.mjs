@@ -58,7 +58,10 @@ export default defineConfig({
         },
         {
           label: 'Armory',
-          items: [{ label: 'Armor sets', link: '/armory/' }],
+          items: [
+            { label: 'Armor sets', link: '/armory/' },
+            { label: 'Changelog', link: '/armory/changelog/' },
+          ],
         },
         {
           label: 'Monstrum',
