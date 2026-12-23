@@ -11,9 +11,9 @@ Please always delete/move your old Therzie.Armory.cfg file to apply the latest c
 
 ## 1.5.0
 
-* Updated dependencies for Warfare 2.0.0 and the new TherzieLibrary (shared materials now live there under the same names)
-* Fixed the Carapace-reinforced Assasins Hood, Fenrir Hood and Warriors Skullcage asking for Venomous Fang, an item that no longer exists: they now use Mandible, like the Carapace-reinforced Raider Helmet
-* Fixed upgrade costs that were twice as high as the rest of their set: Blackmetal-reinforced Raider Helmet (Black Metal 25 to 12), Iron-reinforced Raider Trousers (Iron 12 to 6), Flametal-reinforced Halberdiers Greaves (Eitr 8 to 4)
+* Made compatible with Warfare 2.0.0 and the new TherzieLibrary, both are required (shared materials now live in the library under the same names)
+* Fixed the Carapace-reinforced Assassin's Hood, Fenrir Hood and Warrior's Skullcage asking for Venomous Fang, an item that no longer exists: they now use Mandible, like the Carapace-reinforced Raider Helmet
+* Fixed upgrade costs that were twice as high as the rest of their set: Blackmetal-reinforced Raider Helmet (Black Metal 25 to 12), Iron-reinforced Raider Trousers (Iron 12 to 6), Flametal-reinforced Halberdier's Greaves (Eitr 8 to 4)
 * Evened out three more upgrade costs with the rest of their set: Carapace-reinforced Vidar Visage (Dark Crystal 4 to 3), Frosted Leather Hunting Hood (Wolf Fang 4 to 3), Flametal-reinforced Vidar Hide Leggings (Flametal 12 to 15)
 * Fixed Gjalls getting one more Bilebag drop every time a world was loaded in the same game session
 * Fixed the spelling of the Assassin's set (was "Assasin's"). The config sections of these 15 items are renamed with it
@@ -21,6 +21,7 @@ Please always delete/move your old Therzie.Armory.cfg file to apply the latest c
 * Completed the French, Italian, Korean, Portuguese, Spanish and Thai translations (18 to 27 texts were still English in each)
 * Updated the set bonus percentages in the Chinese, French, German, Italian, Korean, Polish, Portuguese, Spanish and Thai texts: they still showed the values from before the rebalance
 * The Portuguese file is now called Armory.Portuguese_Brazilian.yml so the game loads it (you can delete an old Armory.Portuguese.yml)
+* New README with a first look at Armory 2.0: completely new, custom made armor sets are on their way!
 
 ## 1.4.3
 
