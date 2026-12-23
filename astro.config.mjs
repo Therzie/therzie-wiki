@@ -17,6 +17,7 @@ export default defineConfig({
       title: 'Therzie Mods Wiki',
       description: 'Weapons, armor, creatures and progression for the Therzie mods for Valheim.',
       logo: { src: './src/assets/mark.svg' },
+      favicon: '/favicon.png',
       customCss: [
         '@fontsource/noto-sans-runic/400.css',
         './src/styles/custom.css',
