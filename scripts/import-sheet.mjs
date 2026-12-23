@@ -33,7 +33,6 @@ const TABS = {
   Armory: { mod: 'armory', layout: 'cards', skip: true },
   Monstrum: { mod: 'monstrum', layout: 'creatures' },
   'M.Food': { mod: 'monstrum', layout: 'food' },
-  'Mon.Weakness': { mod: 'monstrum', layout: 'weakness' },
   Wizardry: { mod: 'wizardry', layout: 'cards' },
   'W.Creatures': { mod: 'wizardry', layout: 'creatures' },
   'W.Food': { mod: 'wizardry', layout: 'food' },
@@ -471,28 +470,6 @@ function parseFood(rows, tab, cfg, startRow) {
   return items;
 }
 
-// ---------- weakness table (Mon.Weakness) ----------
-function parseWeakness(rows, tab) {
-  const head = rows.findIndex((r) => r.some((x) => /^blunt$/i.test(clean(x))));
-  if (head < 0) return [];
-  // drop legend cells such as "s= slash b= blunt"
-  const types = rows[head].map((x) => (/=/.test(x) ? '' : clean(x).toLowerCase()));
-  const out = [];
-  let section = '';
-  for (let r = head + 1; r < rows.length; r++) {
-    const row = rows[r] ?? [];
-    if (clean(row[1])) section = clean(row[1]);
-    const name = clean(row[2]);
-    if (!name) continue;
-    const resist = {};
-    types.forEach((t, c) => { if (c > 2 && t && clean(row[c])) resist[t] = clean(row[c]).toLowerCase(); });
-    out.push({ section, name, resist });
-  }
-  fs.mkdirSync(TABLES_DIR, { recursive: true });
-  fs.writeFileSync(path.join(TABLES_DIR, 'monstrum-weakness.json'), JSON.stringify({ source: tab, types: types.filter((t, c) => c > 2 && t), rows: out }, null, 1));
-  return [];
-}
-
 // ---------- tool progression table (DN-Progression) ----------
 function parseProgression(rows, tab) {
   const out = [];
@@ -535,7 +512,7 @@ for (const data of await loadSources()) {
   if (!cfg) { ctx.skipped.push(`Tab ${tab}: not configured in TABS`); continue; }
   if (cfg.skip) { ctx.skipped.push(`Tab ${tab}: skipped, these items come from the mod (tools/${cfg.mod === 'armory' ? 'armory' : 'warfare2'})`); continue; }
   const rows = (data.values ?? []).map((r) => r ?? []);
-  const parser = { cards: parseCards, creatures: parseCreatures, food: parseFood, weakness: parseWeakness, progression: parseProgression }[cfg.layout];
+  const parser = { cards: parseCards, creatures: parseCreatures, food: parseFood, progression: parseProgression }[cfg.layout];
   all.push(...parser(rows, tab, cfg, Number(startRow), ctx));
 }
 

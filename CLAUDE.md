@@ -36,7 +36,7 @@ since the beginning. You assist; editors decide.
 - Run the Python tools with `PYTHONUTF8=1` on Windows.
 - `src/pages/`: Warfare overview (`warfare/`, based on the Warfare README), section pages per mod (configured in
   `SECTIONS` in `src/lib/wiki.ts`), item pages (`items/[slug]`), Monstrum weaknesses, materials, to-check list.
-- `src/data/tables/`: tables from the sheet that are not items (Monstrum weaknesses).
+- `src/data/tables/`: tables that are not items (Monstrum weaknesses come from the running game: `tools/monstrum/weakness.py`).
 - `src/data/tiers.json`: the 12 Warfare tiers with rune, biome and text (from the Warfare README). The importer
   takes the tier from the prefab name (`<Class><Tier>_TW`) and the biome from the tier.
 - `public/admin/config.yml`: the form editor.

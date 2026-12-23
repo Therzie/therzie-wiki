@@ -4,8 +4,8 @@ mod: monstrum
 kind: food
 group: Food
 food:
-  health: 40
-  stamina: 74
+  health: 23
+  stamina: 70
   eitr: 0
 stats:
   duration: 20 min

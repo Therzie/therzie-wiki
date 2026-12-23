@@ -42,7 +42,7 @@ CUB_OF = {"FoxCub_TW": "Fox_TW", "RazorbackPiggy_TW": "Razorback_TW", "BlackBear
           "ProwlerCub_TW": "Prowler_TW", "BearDeepNorthCub_TW": "BearDeepNorth_TW"}
 # BearDeepNorth.cs: world spawn rule (Deep North, day, 10 % per 10 min, max 2); not a CreatureManager spawner
 EXTRA_SPAWN = {"BearDeepNorth_TW": ("Deep North", [{"when": "Day", "chance": "10%"}])}
-EXTRA_INFO = {"BlackBear_TW": ["Off by default: turn on 'Enable Black Bear' in the Monstrum config, which also sets its spawn chance"]}
+EXTRA_INFO = {"BlackBear_TW": ["Can be turned off with 'Enable Black Bear' in the Monstrum config, which also sets its spawn chance"]}
 BOSS_BIOME = {}   # filled from the existing boss pages (bosses come from locations, not spawners)
 
 def num(v):

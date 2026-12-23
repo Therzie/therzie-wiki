@@ -4,11 +4,11 @@ mod: monstrum
 kind: food
 group: Food
 food:
-  health: 38
-  stamina: 23
+  health: 47
+  stamina: 16
   eitr: 0
 stats:
-  duration: 30 min
+  duration: 25 min
   healing: 3 hp/tick
 description: Add salt and pepper for a delicious treat!
 recipe:
