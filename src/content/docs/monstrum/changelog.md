@@ -9,51 +9,71 @@ Every Monstrum release, newest first. The same text ships as CHANGELOG.md with t
 Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: settings you changed are kept, there is no need to delete it anymore.
 :::
 
-## 1.7.2
-
-* Fixed: the Prowler Saddle can be put on a tamed Prowler again (it was refused since 1.7.0).
-
-## 1.7.1
-
-* Fixed: Monstrum 1.7.0 broke the game on load (a renamed mini-boss weapon was missing). Blood Thirster is now a scythe.
-* Fixed: mounting a Razorback, bear, Prowler or Snowmauler no longer throws you off right away (it happened about half the time).
-* The Swamp Mount Treat has its new icon.
-
 ## 1.7.0
 
-* Requires Warfare 2.0.0.
-* New Swamp creature: the Rotmaw, an undead crocodile that replaces the Crawler. It hunts in and around the swamp water (rarely by day, more often at night, with stars only at night), bites, snaps to the side, lunges out of the water, and turns round to smash its tail on players who flank it or climb onto its back. Drops Rotten Pelt, Guck, Withered Bone and the Rotmaw Trophy. The Crawler, its trophy and its config section are removed: Crawlers and Crawler Trophies in existing worlds and inventories disappear.
-* Translations for 12 languages (Chinese, French, German, Italian, Korean, Polish, Portuguese Brazilian/European, Russian, Spanish, Thai, Ukrainian) in config/TherzieTranslations/Monstrum. Texts that did not change keep the community translation, the rest is AI translated: corrections are welcome.
-* New config options per creature: Enable <creature> and Spawn chance (day/night where it has two spawns) for Fox, Razorback, Rotting Elk, Rotmaw, Obsidian Golem, Grizzly Bear, Prowler and Bloodgill (day/night), and Taming time and Fed duration for every tameable creature (Fox, Razorback, Black Bear, Grizzly Bear, Prowler, Snowmauler). Defaults are the previous values, except the Bloodgill (see below).
-* Deep North creatures moved here from Warfare: Frozen Souls (Deep North skeletons with warrior, ranger and magus loadouts, Frozen Soul Trophy), the Snowmauler (rideable Deep North bear with saddle, pelt and trophy), the Hexen behaviour fix and the Deep North spawn changes. Prefab names stay the same, so existing worlds and items keep working. Their settings are now in Therzie.Monstrum.cfg (defaults on the first start).
-* Svalt and Vrykolathas have their own boss fight music.
-* Svalt fight reworked: the fight now builds up in three phases. Above 67 % health he only bites, slaps and gores with his antlers, with more room between attacks; at 67 % he roars and adds his bite grab and the Burning Hunger summon; below 33 % (was 35 %) he enters Blood Frenzy with the Leap Slam. His attack tempo and run speed rise with each phase (up to 7.5, with quicker acceleration and turning and a faster run animation). Svalt is now a fire beast. His hind legs, tail and antlers burn permanently and his footprints set the ground on fire, which also lights up the dark temple. The poison drip is gone and his kit is slash and fire only (no more poison damage); his slow is now Crippling Bite. His summon glows like fire instead of green, and his taunt roar flickers the room blood red and shakes the camera.
-* Blood in the Svalt temple during the fight: blood drips from the ceiling, pools grow as Svalt loses health and a blood wave bursts out at his Blood Frenzy.
-* Burning Hunger skeletons look like walking torches: charred, glowing bones, flames all over the body and a light around them. Their fireball is a burning, tumbling skull with a lava trail.
-* The Svalt Trophy has burning antlers, also on item stands.
-* Svalt temple door reworked: it is closed only while Svalt is alive in the arena and a living player is inside; after a wipe it opens right away (no more waiting or relogging). Svalt keeps his remaining health.
-* Mini-boss weapons are now part of Monstrum: Viper Fangs (Asmodeus), Hellblade Cleavers (Svalt) and Blood Thirster (Vrykolathas). Blood Drinker (ScytheVampiric) is retired.
-* Mini-boss weapons can be upgraded and repaired (Viper Fangs at the Workbench, Hellblade Cleavers and Blood Thirster at the Forge), with materials of their biome, a Monstrum trophy at level 3 and the boss trophy at level 4, and beyond level 4 at the Forge of Potentials. They still only drop from their boss; config option Boss weapons craftable (default off) makes them craftable too.
-* Blood Thirster: lifesteal (10 % of the damage dealt, at most 5 % of your health per hit, configurable), blood red glow, and a new secondary attack: a bloody 360 spin that pulls enemies towards you instead of pushing them away. It no longer deals more damage at low health.
-* Fixed missing materials and pink effects: Burning Hunger fire hands and spawn effects, Vrykolathas ice explosion, monster hit/death/slam effects, the Shark and the bear saddle.
-* Fire effects now use Valheim's own fire: Svalt's burning hands and summon, the Burning Hunger fireball, impact, burning ground, fire nova, summon and death.
-* Boss altars, vegvisirs and the Svalt temple use Valheim's own fire (braziers, green flames, the temple door fire wall); the Asmodeus altar has a proper poison vapour instead of white squares.
-* Native Linux (Vulkan) support: monsters, effects and materials no longer turn pink.
-* Bloodgill spawns reworked: it now appears in open sea only, where the seabed is at least 5 m deep (no more Bloodgills stuck in the surf or on beaches), and is found a lot more often: every 1000 seconds a 3 % chance by day and 6 % by night (was 1 % every 2000 seconds).
-* Serpent rework (vanilla Serpent): it now rams the boat when its target is aboard, damaging the ship and the players on it and rocking the boat, engages faster, gives up on targets beyond 80 m and no longer gets stuck on boats. One config switch: Serpent rework (default on).
-* Serpent ram against fast ships: the Serpent now keeps pace with a sailing ship during its ram, so the ram also lands when you sail at full speed. A Serpent that falls behind a fast ship keeps chasing instead of turning away and starting over.
-* Serpent spawns: Serpents now also appear by day in clear weather (vanilla only spawns them at night or in rain and storms). New config section Serpent with Spawn chance (night) 5 %, Spawn chance (day) 1.5 % and Spawn chance (rain and storm) 8 % (vanilla 5 / 0 / 5). On a server with Lock Configuration on, the server's values are used.
-* Riding Monstrum mounts: Jump no longer throws you off. Dismount with Crouch + Jump (Left Ctrl + Space, gamepad: alt key + Jump) or with Use as before. A key hint bar shows the mount's attacks and controls while you ride, and mount attacks now follow your own Attack, Block and Secondary attack key bindings (gamepad works too).
-* Smoother riding camera: less bobbing from the mount's gait and the horizon stays level.
-* Snowmauler saddle redesigned: a narrow riding saddle that fits the rider instead of the wide box, with a rein bar you hold, a bridle and reins, and one wide cinch round the belly. The saddle item on the ground has the new look too.
-* Snowmauler while ridden: the run no longer judders, it only uses its four-legged attacks (bite, maul and charge; no more standing up on two legs with you on its back), and those come 25 % faster. Wild Snowmaulers are unchanged.
-* Performance: less work every frame and nothing piles up anymore when you log out and back in. Weapon effects of Viper Fangs, Hellblade Cleavers and Blood Thirster, Deep North skeletons, cooking station, oven and fermenter recipes, ballista targets and config handlers no longer stack per world load, and changing a Monstrum creature's taming option no longer affects vanilla creatures.
-* Config file reorganised into drawers per type and biome, for example "3 - Creatures | 1 Meadows | Snarler (Fox_TW)", "4 - Bosses | 2 Black Forest | Svalt (BossSvalt_TW)" and "6 - Items | Food | Bear Jerky", with the prefab name behind every creature. Settings you changed move along automatically, untouched settings follow the new defaults and old sections are cleaned up.
-* The Fox is now called Snarler.
-* With Warfare installed, Warfare's "Boss weapons craftable" option decides for the Monstrum mini-boss weapons too.
-* New Swamp food: Rotting Elks and Rotmaws drop Rotten Meat (eating it makes you puke); it replaces Rotten Elk Meat, which is removed. Purify it in the cauldron (2 Rotten Meat + Thistle) into Purified Swamp Meat and cook that with a Turnip into 2 Swamp Mount Treats. Feed a treat to your mount while riding: it restores 20 % of its stamina over 15 seconds (3 minute cooldown).
-* Rotmaw: no longer weak to fire and blunt, and it now staggers for about 2.25 seconds like vanilla creatures (was about 1 second).
-* Bear meat: the Mixed Grill now uses Bjorn Meat instead of Bear Steak. Bear Steak only drops from the Grizzly Bear in the Mountains, and Cooked Bear Steak is now Mountain food: 47 health, 16 stamina, 3 regen, 25 minutes. The Black Bear drops Bjorn Meat.
+**Highlights**
+* Works without Warfare now: only the new TherzieLibrary is required
+* New creatures: Rotmaw (Swamp), Frozen Souls and Snowmauler (Deep North), and the Black Bear is back
+* All three mini-bosses now fight in phases, and Svalt and Vrykolathas have their own boss music
+* Mini-boss weapons moved to Monstrum, with upgrades and their own special attacks
+* New Vegvisirs, Swamp food, better mounts, a reorganised config and new languages
+
+**Before you update**
+* Requires TherzieLibrary 1.0.0 (mod managers install it for you). Warfare is optional; if you use it, update it to 2.0.0
+* Make a backup of your world. Crawlers, Crawler Trophies, Rotten Elk Meat and placed rugs disappear from it
+* Your config is reorganised on the first start and keeps the settings you changed
+
+**Creatures**
+* New: Rotmaw, an undead crocodile that hunts in and around the Swamp water and smashes its tail on players who flank it. It replaces the Crawler
+* New: Frozen Souls, Deep North skeletons that fight as warrior, ranger or magus
+* New: Snowmauler, a Deep North bear you can tame and ride, with its own saddle, pelt and trophy
+* Hexen rework (Deep North witches): no more constant zigzag. They only dodge when you swing or draw a bow within 8 m, with at least 9 seconds between dodges, and strike back right after it. They now have a ground phase: about 16 seconds in the air, then about 10 seconds on the ground, so melee gets its chance. Flight height in the config: `Hexen air phase extra height`
+* The Black Bear is back in the Black Forest next to the vanilla Bear. Each can be turned off, and recipes follow the bear you keep
+* The Fox is now called Snarler
+* Bloodgill: only in open sea, no longer stuck on beaches, and seen more often (3 % by day and 6 % by night every 1000 seconds, was 1 % every 2000)
+* Vanilla Serpent: rams your boat, keeps up with a ship at full sail, gives up beyond 80 m and no longer gets stuck on boats. It also appears by day and more often in storms. Config `Serpent rework`
+* Ashlands: Morgen respawn in Putrid Holes after 30 minutes and appear more often in the open world with up to 2 stars, and 2 Fallen Valkyries can be around at the same time
+
+**Mini-bosses**
+* Asmodeus and Vrykolathas now fight in two phases, Svalt in three
+* New attacks for Asmodeus, smoother movement and better aim for Asmodeus and Svalt
+* Svalt and Vrykolathas have their own boss music
+* New Vegvisirs for all three, each in the theme of its boss
+
+**Mini-boss weapons**
+* They now belong to Monstrum, so you no longer need Warfare for them. New special attacks, and they can be upgraded and repaired
+* Viper Fangs, new dual knives that replace the Viper: `DualKnifeViper_TW`
+* Hellblade Cleavers, new model: `DualAxeDemonic_TW`
+* Blood Thirster, now one two-handed scythe instead of dual scythes: `ScytheBloodthirst_TW`
+
+**Food**
+* Swamp food: Rotting Elks and Rotmaws drop Rotten Meat. Purify it in the cauldron with Thistle, then cook it with a Turnip into 2 Swamp Mount Treats, which restore 20 % of your mount's stamina
+* The Black Bear drops Bjorn Meat, which the Mixed Grill now uses. Bear Steak only drops from the Grizzly Bear
+* Cooked Bear Steak is Mountain food: 47 health, 16 stamina, 25 minutes
+* Cooked Bloodgill Meat: 23 health and 70 stamina (was 40 and 74)
+* Monstrum dishes can be placed with the Serving Tray
+
+**Mounts**
+* Jump no longer throws you off. Dismount with Crouch + Jump or with Use
+* A key hint bar shows the attacks, which follow your own key bindings and work on a gamepad
+* Smoother riding camera, and every mount shows its own riding icon
+
+**Config and translations**
+* Config sorted by type and biome, with the prefab name behind every creature
+* New per creature: on or off, spawn chance, taming time and fed duration. New for yourself: how loud tamed creatures are
+* New languages: Japanese, Traditional Chinese and Turkish (machine translated, corrections are welcome on the Discord)
+
+**Fixes and performance**
+* Fixed pink or missing effects, also on Mac and Linux
+* Fire effects now use Valheim's own fire
+* Less work every frame, and nothing piles up when you log out and back in
+
+**Commands**
+* `monstrum_locations` adds missing altars and Vegvisirs to areas you explored before (admin). Player bases are skipped unless you add `force`
+* `monstrum` still works with Upgrade World. Without it, it is the TherzieLibrary command (`help`, `check`, `world`, `version`)
+
+**Removed**
+* The Crawler and its trophy, Rotten Elk Meat, and the rugs until they are redesigned
 
 ## 1.6.1
 
