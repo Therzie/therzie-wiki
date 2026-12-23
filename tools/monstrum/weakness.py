@@ -1,59 +1,36 @@
-"""Monstrum rows of src/data/tables/monstrum-weakness.json from the code dump (tools/codedump/dump.jsonl).
+"""src/data/tables/monstrum-weakness.json from tools/monstrum/creatures.tsv: every creature of the current Monstrum release with the
+health and damage modifiers of the running game (Tjeb 2026-12-23: the old table had creatures that no longer exist and old values).
 
-Rows of creatures Monstrum registers get health and resistances from the game; creatures the code no longer
-registers are dropped from the Monstrum sections; registered creatures without a row are added.
-Deep North rows (Monstrum - Deep North, a separate mod not in the dump) are left as they are.
-Run from the wiki root after the dump: python tools/monstrum/weakness.py
+creatures.tsv comes from the WarfareQA step WikiCreatures (release DLLs, throwaway world). Rerun both on every Monstrum release:
+    python tools/monstrum/weakness.py
 """
 import json
 
-DUMP, TABLE = "tools/codedump/dump.jsonl", "src/data/tables/monstrum-weakness.json"
-KEEP_SECTIONS = {"Deep North"}  # Monstrum - Deep North, not in the dump
-DN_BOSSES = {"Sythrak"}  # Monstrum - Deep North boss the sheet listed under Ashlands
+SRC, TABLE = "tools/monstrum/creatures.tsv", "src/data/tables/monstrum-weakness.json"
 RES = {"VeryWeak": "very weak", "Weak": "weak", "Normal": "normal", "Resistant": "resistant",
        "VeryResistant": "very resistant", "Immune": "immune", "Ignore": "immune"}
 DMG = ["blunt", "slash", "pierce", "fire", "poison", "lightning", "spirit", "frost"]
-# young are shown on their parent's page, not in this table (as before)
-SKIP = {"FoxCub_TW", "RazorbackPiggy_TW", "BlackBearCub_TW", "GrizzlyBearCub_TW", "ProwlerCub_TW",
-        "BearDeepNorthCub_TW"}
+NAMES = {"Skeleton_DeepNorth": "Frozen Souls"}   # Monstrum's three variants live on this vanilla prefab
+# by biome, Meadows to Deep North, bosses and their summons with their biome; young are shown on their parent's page
+ORDER = ["Fox_TW", "BossAsmodeus_TW", "Razorback_TW", "BlackBear_TW", "GDAncientShaman_TW", "GDAncientShaman_rootspawn_TW", "BossSvalt_TW",
+         "BurningHunger_TW", "RottingElk_TW", "Rotmaw_TW", "HelWraith_TW", "BossVrykolathas_TW", "DamnedOne_TW", "Shark_TW", "GrizzlyBear_TW",
+         "ObsidianGolem_TW", "Prowler_TW", "BearDeepNorth_TW", "Skeleton_DeepNorth", "JotunWitch"]
+YOUNG = {"FoxCub_TW", "RazorbackPiggy_TW", "BlackBearCub_TW", "GrizzlyBearCub_TW", "ProwlerCub_TW", "BearDeepNorthCub_TW"}
 
-dump = [json.loads(l) for l in open(DUMP, encoding="utf-8")]
-creatures = {r["prefab"]: r for r in dump if r["rec"] == "creature" and r["prefab"] not in SKIP}
-by_name = {c["name"].lower(): c for c in creatures.values()}
-table = json.load(open(TABLE, encoding="utf-8"))
+found = {}
+for line in open(SRC, encoding="utf-8"):
+    c = line.rstrip("\n").split("\t")
+    if c[0] == "C": found[c[1]] = c
+assert set(ORDER) | YOUNG == set(found), set(found) ^ (set(ORDER) | YOUNG)
 
-
-def resist(c, old):
-    r = {t: RES[c["resist"].get(t, "Normal")] for t in DMG}
-    p = c["resist"].get("pickaxe", "Ignore")
-    r["pickaxe"] = "n/a" if p == "Ignore" else RES[p]
-    h = c["health"]
-    r["health"] = str(int(h)) if h == int(h) else str(h)
-    for k in ("damage", "elemental damage"):  # hand-written columns, kept
-        if k in old: r[k] = old[k]
-    return r
-
-
-rows, seen, report = [], set(), []
-for row in table["rows"]:
-    if row["name"] in DN_BOSSES and row["section"] not in KEEP_SECTIONS:
-        row["section"] = "Deep North"; report.append(f"moved {row['name']} to Deep North")
-    if row["section"] in KEEP_SECTIONS:
-        rows.append(row); continue
-    c = by_name.get(row["name"].lower())
-    if not c:
-        report.append(f"removed {row['name']} (not registered by Monstrum)"); continue
-    new = {"section": "Monstrum", "name": c["name"], "resist": resist(c, row["resist"])}
-    changed = [f"{k} {row['resist'].get(k)} -> {v}" for k, v in new["resist"].items() if row["resist"].get(k) != v]
-    if changed or new["name"] != row["name"]: report.append(f"updated {c['name']}: {', '.join(changed)}")
-    rows.append(new); seen.add(c["prefab"])
-for p, c in creatures.items():
-    if p not in seen:
-        rows.append({"section": "Monstrum", "name": c["name"], "resist": resist(c, {})}); report.append(f"added {c['name']}")
-
-names = {c["name"] for c in creatures.values()}
-assert all(r["section"] in KEEP_SECTIONS or r["name"] in names for r in rows)
-table["rows"] = rows
+rows = []
+for prefab in ORDER:
+    _, _, name, health, _, mods, _ = found[prefab]
+    m = dict(x.split("=") for x in mods.split(","))
+    resist = {t: RES[m[t]] for t in DMG}
+    resist["pickaxe"] = "n/a" if m["pickaxe"] == "Ignore" else RES[m["pickaxe"]]
+    resist["health"] = health
+    rows.append({"section": "Monstrum", "name": NAMES.get(prefab, name), "resist": resist})
 with open(TABLE, "w", encoding="utf-8", newline="\n") as f:
-    json.dump(table, f, ensure_ascii=False, indent=1)
-print("\n".join(report))
+    json.dump({"source": SRC, "types": DMG + ["pickaxe", "health"], "rows": rows}, f, ensure_ascii=False, indent=1)
+print(len(rows), "creatures")

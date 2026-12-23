@@ -1,0 +1,55 @@
+C	BearDeepNorth_TW	Snowmauler	1420	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=VeryResistant,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	TrophyBearDeepNorth_TW=Snowmauler Trophy=10=1=1,DNBearPelt_TW=Snowmauler Pelt=100=3=4
+C	BearDeepNorthCub_TW	Snowmauler Cub	50	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	
+C	BlackBear_TW	Black Bear	120	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	BlackBearPelt_TW=Black Bear Pelt=100=1=1,BjornMeat=Bear Meat=70=1=1,TrophyBlackBear_TW=Black Bear Trophy=22=1=1
+C	BlackBearCub_TW	Black Bear Cub	10	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	Wood=Wood=0=1=1
+C	BossAsmodeus_TW	Asmodeus	550	True	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=VeryResistant,spirit=Immune,nonPlayer=Normal	DualKnifeViper_TW=Viper Fangs=6=1=1,TrophyAsmodeus_TW=Asmodeus Trophy=100=1=1
+C	BossSvalt_TW	Svält	2500	True	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Ignore,frost=Normal,lightning=Weak,poison=Normal,spirit=Normal,nonPlayer=Normal	DualAxeDemonic_TW=Hellblade Cleavers=7=1=1,TrophySvalt_TW=Svält Trophy=100=1=1
+C	BossVrykolathas_TW	Vrykolathas	5000	True	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Weak,frost=Resistant,lightning=Weak,poison=Ignore,spirit=Weak,nonPlayer=Normal	ScytheBloodthirst_TW=Blood Thirster=6=1=1,TrophyVrykolathas_TW=Vrykolathas Trophy=100=1=1
+C	BurningHunger_TW	Burning Hunger	100	False	blunt=Weak,slash=Normal,pierce=Resistant,chop=Ignore,pickaxe=Ignore,fire=Ignore,frost=Weak,lightning=Normal,poison=Immune,spirit=Normal,nonPlayer=Normal	
+C	DamnedOne_TW	Damned Soul	150	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Resistant,frost=Resistant,lightning=Normal,poison=Immune,spirit=Normal,nonPlayer=Normal	
+C	Fox_TW	Snarler	30	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	FoxMeat_TW=Raw Fox Meat=100=1=1,FoxPelt_TW=Fox Pelt=100=1=1,TrophyFox_TW=Snarler Trophy=22=1=1
+C	FoxCub_TW	Fox Cub	10	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	Wood=Wood=0=1=1
+C	GDAncientShaman_rootspawn_TW	Ancient Root	75	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Weak,frost=Resistant,lightning=Normal,poison=Immune,spirit=Normal,nonPlayer=Normal	
+C	GDAncientShaman_TW	Ancient Shaman	185	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=VeryWeak,frost=Normal,lightning=Normal,poison=Resistant,spirit=Immune,nonPlayer=Normal	GreydwarfEye=Greydwarf Eye=100=1=1,RoundLog=Corewood=50=1=1,TrophyGreydwarfShaman=Greydwarf Shaman Trophy=25=1=1
+C	GrizzlyBear_TW	Grizzly Bear	250	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	GrizzlyBearPelt_TW=Grizzly Pelt=90=1=1,BearSteak_TW=Raw Bear Steak=70=1=2,TrophyGrizzlyBear_TW=Grizzly Bear Trophy=20=1=1
+C	GrizzlyBearCub_TW	Grizzly Cub	25	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	
+C	HelWraith_TW	Hel Wraith	100	False	blunt=Resistant,slash=Resistant,pierce=Resistant,chop=Ignore,pickaxe=Ignore,fire=Weak,frost=Immune,lightning=Normal,poison=Immune,spirit=Weak,nonPlayer=Normal	Chain=Chain=100=1=1,TrophyWraith=Wraith Trophy=24=1=1
+C	JotunWitch	Hexen	800	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Weak,frost=VeryResistant,lightning=Normal,poison=Immune,spirit=Immune,nonPlayer=Normal	NornThread=Nornathread=100=1=3,TrophyJotunWitch=Hexen Trophy=10=1=1,BloodGoldKey=Intricate Key=10=1=1,MoldArmorMageChest=Mould: Robes of the Caller=5=1=1,MoldArmorMageHelmet=Mould: Headdress of the Caller=5=1=1,MoldArmorMageLegs=Mould: Trousers of the Caller=5=1=1
+C	ObsidianGolem_TW	Obsidian Golem	600	False	blunt=Normal,slash=Resistant,pierce=Resistant,chop=Ignore,pickaxe=VeryWeak,fire=Immune,frost=Immune,lightning=Normal,poison=Immune,spirit=Immune,nonPlayer=Normal	Obsidian=Obsidian=100=4=10,TrophyObsidianGolem_TW=Obsidian Golem Trophy=25=1=1
+C	Prowler_TW	Prowler	335	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	ProwlerFang_TW=Prowler Fang=90=1=2,LoxBone_TW=Lox Bone=25=1=1,TrophyProwler_TW=Prowler Trophy=22=1=1
+C	ProwlerCub_TW	Prowler Cub	25	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	Wood=Wood=0=1=1
+C	Razorback_TW	Razorback	50	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	RawMeat=Boar Meat=90=1=1,RazorbackLeather_TW=Razorback Leather=100=1=1,RazorbackTusk_TW=Razorback Tusk=70=1=2,TrophyRazorback_TW=Razorback Trophy=18=1=1
+C	RazorbackPiggy_TW	Razorback Piglet	20	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Normal,spirit=Immune,nonPlayer=Normal	Wood=Wood=0=1=1
+C	Rotmaw_TW	Rotmaw	190	False	blunt=Normal,slash=Normal,pierce=Resistant,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Immune,spirit=Weak,nonPlayer=Normal	RottenPelt_TW=Rotten Pelt=100=1=2,Guck=Guck=40=1=2,WitheredBone=Withered Bone=35=1=2,RottenMeat_TW=Rotten Meat=50=1=2,TrophyRotmaw_TW=Rotmaw Trophy=18=1=1
+C	RottingElk_TW	Rotting Elk	140	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=Normal,lightning=Normal,poison=Ignore,spirit=Normal,nonPlayer=Normal	RottenPelt_TW=Rotten Pelt=100=1=1,Guck=Guck=30=1=1,RottenMeat_TW=Rotten Meat=50=1=1,TrophyRottingElk_TW=Rotting Elk Trophy=18=1=1
+C	Shark_TW	Bloodgill	380	False	blunt=Normal,slash=Normal,pierce=Normal,chop=Ignore,pickaxe=Ignore,fire=Normal,frost=VeryResistant,lightning=Weak,poison=Normal,spirit=Immune,nonPlayer=Normal	SharkMeat_TW=Bloodgill Meat=100=2=6,SharkFin_TW=Bloodgill Fin=75=2=4,TrophyShark_TW=Bloodgill Trophy=22=1=1
+C	Skeleton_DeepNorth	Skeleton	800	False	blunt=Weak,slash=Normal,pierce=Resistant,chop=Ignore,pickaxe=Ignore,fire=Weak,frost=Resistant,lightning=Normal,poison=Immune,spirit=Normal,nonPlayer=Normal	TrophySkeleton=Skeleton Trophy=10=1=1,BoneFragments=Bone Fragments=100=1=4,Ice=Ice=100=1=4
+S	Fox_TW	True	Meadows	16	600	True	False	1
+S	Fox_TW	True	Meadows	20	600	False	True	1
+S	Razorback_TW	True	BlackForest	18	750	True	True	2
+S	BlackBear_TW	True	BlackForest	20	800	True	True	1
+S	RottingElk_TW	True	Swamp	25	800	True	True	1
+S	Rotmaw_TW	True	Swamp	8	900	True	False	1
+S	Rotmaw_TW	True	Swamp	20	900	False	True	1
+S	ObsidianGolem_TW	True	Mountain	10	900	True	True	1
+S	GrizzlyBear_TW	True	Mountain	15	900	True	True	1
+S	GrizzlyBear_TW	True	Mountain	19	900	True	True	1
+S	Prowler_TW	True	Plains	8	1100	True	False	1
+S	Prowler_TW	True	Plains	16	1100	False	True	1
+S	Shark_TW	True	Ocean	3	1000	True	False	1
+S	Shark_TW	True	Ocean	6	1000	False	True	1
+S	Skeleton_DeepNorth	True	DeepNorth	10	600	True	False	3
+S	JotunWitch	True	DeepNorth	5	3000	True	False	2
+S	JotunWitch	True	-1	100	500	True	True	2
+S	Skeleton_DeepNorth	True	DeepNorth	15	600	False	True	3
+S	BearDeepNorth_TW	True	DeepNorth	10	600	True	False	2
+F	FoxMeat_TW	Raw Fox Meat	50	5	0	1500	3
+F	CookedFoxMeat_TW	Cooked Fox Meat	11	30	0	1200	2
+F	FoxJerky_TW	Fox Jerky	25	25	0	1800	2
+F	BearSteak_TW	Raw Bear Steak	20	20	0	600	1
+F	CookedBearSteak_TW	Cooked bear steak	47	16	0	1500	3
+F	BearJerky_TW	Bear Jerky	30	30	0	1800	3
+F	PurifiedSwampMeat_TW	Purified Swamp Meat	30	10	0	900	2
+F	MixedGrill_TW	Mixed Grill	58	35	0	1800	3
+F	CookedSharkMeat_TW	Cooked Bloodgill Meat	23	70	0	1200	3
+F	SharkFinSoup_TW	Bloodgill Fin Soup	33	45	62	1500	3
