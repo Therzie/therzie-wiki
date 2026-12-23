@@ -54,6 +54,7 @@ Since 1.3.0 there is no need to delete your Therzie.Wizardry.cfg anymore: values
 * New: European Portuguese
 * Brazilian Portuguese: two missing texts added
 * The Speed potion text now shows its real duration of 60 seconds (English and Chinese said 16)
+* The Magical Carapace Ring text now says +7 blood magic, the bonus the ring really gives (it said +5)
 
 **Fixes**
 * Fixed boss shards being added to the boss drops again every time you loaded a world in the same game session
