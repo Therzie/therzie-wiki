@@ -12,7 +12,7 @@ damage_max:
   slash: 98
 stats:
   hands: Dual
-  block_armor: 43
+  block_armor: 30
   block_force: 40
   knockback: 40
   backstab: x3

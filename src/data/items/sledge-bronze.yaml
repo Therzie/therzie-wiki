@@ -27,14 +27,14 @@ recipe:
   materials:
   - Bronze
   - Finewood
-  - Deer Hide
+  - Black Bear Pelt
   amounts:
   - 18
   - 9
   - 2
   upgrade:
   - Bronze
-  - Deer Hide
+  - Black Bear Pelt
   - Greydwarf Brute Trophy (level 3)
   - Troll Trophy (level 4)
   upgrade_amounts:

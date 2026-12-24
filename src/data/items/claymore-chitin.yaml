@@ -27,19 +27,19 @@ recipe:
   materials:
   - Chitin
   - Bronze
-  - Troll Hide
+  - Bloodgill Fin
   amounts:
-  - 19
+  - 24
   - 9
   - 2
   upgrade:
   - Chitin
   - Bronze
-  - Troll Hide
+  - Bloodgill Fin
   - Ghost Trophy (level 3)
   - Serpent Trophy (level 4)
   upgrade_amounts:
-  - 5
+  - 6
   - 5
   - 1
   - 1

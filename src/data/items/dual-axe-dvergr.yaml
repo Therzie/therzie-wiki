@@ -14,7 +14,7 @@ damage_max:
   chop: 84
 stats:
   hands: Dual
-  block_armor: 66
+  block_armor: 52
   block_force: 40
   knockback: 50
   backstab: x3

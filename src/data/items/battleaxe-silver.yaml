@@ -30,7 +30,7 @@ recipe:
   materials:
   - Silver
   - Iron
-  - Wolf Pelt
+  - Grizzly Pelt
   - Wolf Fang
   amounts:
   - 26
@@ -40,7 +40,7 @@ recipe:
   upgrade:
   - Silver
   - Iron
-  - Wolf Pelt
+  - Grizzly Pelt
   - Wolf Fang
   - Drake Trophy (level 3)
   - Ulv Trophy (level 4)

@@ -15,9 +15,9 @@ recipe:
   - Barley
   - Flax
   amounts:
-  - 12
+  - 10
+  - 10
   - 5
-  - 7
 info:
 - 'Brew Mead base: Lightning resistance at the Mead Ketill, then ferment it in a Fermenter: 6 meads per base'
 checks: []

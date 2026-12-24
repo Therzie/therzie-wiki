@@ -10,8 +10,8 @@ damage:
   pierce: 49
   lightning: 5
 damage_max:
-  slash: 52
-  pierce: 52
+  slash: 55
+  pierce: 55
 stats:
   hands: One handed
   block_armor: 2

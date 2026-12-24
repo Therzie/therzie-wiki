@@ -28,7 +28,7 @@ recipe:
   - Bronze
   - Finewood
   amounts:
-  - 16
+  - 20
   - 8
   - 10
   upgrade:
@@ -37,7 +37,7 @@ recipe:
   - Bear Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 4
+  - 5
   - 4
   - 1
   - 1

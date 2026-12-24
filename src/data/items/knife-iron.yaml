@@ -9,8 +9,8 @@ damage:
   slash: 24
   pierce: 24
 damage_max:
-  slash: 27
-  pierce: 27
+  slash: 30
+  pierce: 30
 stats:
   hands: One handed
   block_armor: 2
@@ -36,7 +36,7 @@ recipe:
   upgrade:
   - Iron
   - Leather Scraps
-  - Leech Trophy (level 3)
+  - Rotting Elk Trophy (level 3)
   - Rancid Remains Trophy (level 4)
   - Rotten Pelt (level 4)
   upgrade_amounts:

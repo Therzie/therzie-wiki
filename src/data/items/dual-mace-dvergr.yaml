@@ -12,7 +12,7 @@ damage_max:
   blunt: 126
 stats:
   hands: Dual
-  block_armor: 66
+  block_armor: 52
   block_force: 40
   knockback: 90
   backstab: x3

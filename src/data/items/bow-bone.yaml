@@ -26,14 +26,14 @@ recipe:
   materials:
   - Bone Fragments
   - Corewood
-  - Deer Hide
+  - Fox Pelt
   amounts:
   - 13
   - 6
   - 2
   upgrade:
   - Bone Fragments
-  - Deer Hide
+  - Fox Pelt
   - Bear Trophy (level 4)
   upgrade_amounts:
   - 3

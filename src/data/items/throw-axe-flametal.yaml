@@ -5,16 +5,16 @@ kind: weapon
 group: Throwing axes
 tier: Flametal
 damage:
-  slash: 77
+  slash: 82
   chop: 66
 damage_max:
-  slash: 86
+  slash: 91
 stats:
   hands: One handed
   block_armor: 1
   knockback: 18
   backstab: x3
-  durability: 43 (+18 per level)
+  durability: 49 (+21 per level)
   stamina: 16 / 36
   movement: -5%
   weight: 0.1

@@ -9,11 +9,11 @@ damage:
   slash: 54
   pierce: 54
 damage_max:
-  slash: 57
-  pierce: 57
+  slash: 60
+  pierce: 60
 stats:
   hands: Dual
-  block_armor: 20
+  block_armor: 26
   block_force: 10
   knockback: 10
   backstab: x6

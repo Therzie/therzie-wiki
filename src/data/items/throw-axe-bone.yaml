@@ -14,7 +14,7 @@ stats:
   block_armor: 1
   knockback: 18
   backstab: x3
-  durability: 43 (+18 per level)
+  durability: 49 (+21 per level)
   stamina: 7 / 16
   movement: -5%
   weight: 0.1
@@ -34,7 +34,7 @@ recipe:
   upgrade:
   - Bone Fragments
   - Leather Scraps
-  - Greydwarf Trophy (level 4)
+  - Razorback Trophy (level 4)
   upgrade_amounts:
   - 2
   - 1
