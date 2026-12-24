@@ -1,0 +1,28 @@
+name: 'Mead base: Minor lingering stamina'
+prefab: MeadBaseLingeringStaminaMinor_TW
+mod: warfare
+kind: item
+group: Potions
+effect: 'Stamina regen: +15% for 5 min'
+stats:
+  weight: 1
+recipe:
+  yields: 1
+  station: Mead Ketill
+  level: 1
+  materials:
+  - Honey
+  - Blueberries
+  - Onion
+  amounts:
+  - 10
+  - 10
+  - 5
+info:
+- 'Ferment it in a Fermenter: 6 meads per base'
+checks: []
+source:
+  sheet: Warfare 2.0
+  row: 5900
+description: Needs to be fermented.
+notes: ''

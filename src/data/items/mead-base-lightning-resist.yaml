@@ -1,0 +1,28 @@
+name: 'Mead base: Lightning resistance'
+prefab: MeadBaseLightningResist_TW
+mod: warfare
+kind: item
+group: Potions
+effect: 'Damage modifier: Resistant VS Lightning for 10 min'
+stats:
+  weight: 1
+recipe:
+  yields: 1
+  station: Mead Ketill
+  level: 1
+  materials:
+  - Honey
+  - Barley
+  - Flax
+  amounts:
+  - 12
+  - 5
+  - 7
+info:
+- 'Ferment it in a Fermenter: 6 meads per base'
+checks: []
+source:
+  sheet: Warfare 2.0
+  row: 5900
+description: Needs to be fermented.
+notes: ''
