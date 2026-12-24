@@ -18,6 +18,9 @@ recipe:
   - 4
   - 4
   - 1
+info:
+- Saddle for the Prowler
+biome: Plains
 checks: []
 source:
   sheet: Items

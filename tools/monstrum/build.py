@@ -23,9 +23,10 @@ DUMP = [json.loads(l) for l in open(os.path.join(ROOT, "tools", "codedump", "dum
 # vervangen voor Rotten Meat."); the build removes its page
 RETIRED = {"RottingElkMeat_TW"}
 ITEMS_IN = {r["prefab"]: r for r in DUMP if r["rec"] == "item" and r["mod"] == MOD and r["prefab"] not in RETIRED}
-# the Snowmauler (DeepNorth/BearDeepNorth.cs) registers itself in ZNetScene/ObjectDB, outside the managers
+# the Snowmauler (DeepNorth/BearDeepNorth.cs) registers itself in ZNetScene/ObjectDB, outside the managers; Frozen Bones are a
+# TherzieLibrary item (Crafting/FrozenBones.cs) that only Monstrum's Frozen Souls drop
 for r in DUMP:
-    if r["rec"] == "odb" and r["prefab"] in ("TrophyBearDeepNorth_TW", "SaddleBearDeepNorth_TW"): ITEMS_IN[r["prefab"]] = r
+    if r["rec"] == "odb" and r["prefab"] in ("TrophyBearDeepNorth_TW", "SaddleBearDeepNorth_TW", "FrozenBones_TW"): ITEMS_IN[r["prefab"]] = r
 CREATURES = {r["prefab"]: r for r in DUMP if r["rec"] in ("creature", "bundlecreature") and r["mod"] in (MOD, "monsters")}
 SPAWNERS = [r for r in DUMP if r["rec"] == "spawner" and r["mod"] == MOD]
 
@@ -127,9 +128,24 @@ for prefab, parent in {**SUMMON_OF, **CUB_OF}.items():
     b = spawn_biome.get(parent) or BOSS_BIOME.get(parent)
     if b and prefab in out: out[prefab]["_biome"] = b
 
+# Frozen Souls: Monstrum's three variants live on the vanilla prefab Skeleton_DeepNorth, set up in the world (not in the menu dump).
+# Health, resistances and spawns from creatures.tsv; drops = that prefab's list plus DeepNorthSkeletons.cs (GenerateDropList patch).
+rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(ROOT, "tools", "monstrum", "creatures.tsv"), encoding="utf-8")]
+fs = next(r for r in rows if r[:2] == ["C", "Skeleton_DeepNorth"])
+mods = dict(m.split("=") for m in fs[5].split(","))
+out["Skeleton_DeepNorth"] = {
+    "name": "Frozen Soul", "prefab": "Skeleton_DeepNorth", "mod": "monstrum", "kind": "creature", "group": "Creatures",
+    "creature": {"health": num(fs[3]), "resist": {t: RES[mods[t]] for t in RES_TYPES},
+                 "spawn": [{"when": "Day" if r[6] == "True" else "Night", "chance": f"{r[4]}%"} for r in rows if r[:2] == ["S", "Skeleton_DeepNorth"]]},
+    "drops": [{"from": "Frozen Bones", "chance": "100% (1-2)"}, {"from": "Bone Fragments", "chance": "100% (1-3)"}, {"from": "Ice", "chance": "100% (1-3)"},
+              {"from": "Frozen Soul Trophy", "chance": "10%"}, {"from": "Frostcore", "chance": "3% (Magus 8%)"},
+              {"from": "Frost Arrow", "chance": "50% (3-6, Ranger only)"}],
+    "info": ["Fights as warrior, ranger or magus"]}
+spawn_biome["Skeleton_DeepNorth"] = "Deep North"
+
 # which creature drops an item: used for the biome of trophies, materials and food
 dropped_by = {}
-for prefab, c in CREATURES.items():
+for prefab in [*CREATURES, "Skeleton_DeepNorth"]:
     for d in out[prefab].get("drops", []): dropped_by.setdefault(d["from"], prefab)
 
 for prefab, r in ITEMS_IN.items():

@@ -1,0 +1,15 @@
+name: Frozen Bones
+prefab: FrozenBones_TW
+mod: monstrum
+kind: item
+group: Materials
+stats:
+  weight: 0.5
+  stack: 50
+description: Bones of a Frozen Soul, cold as the day they froze. The ice in them never thaws.
+biome: Deep North
+checks: []
+source:
+  sheet: Monstrum 1.7
+  row: 41
+notes: ''

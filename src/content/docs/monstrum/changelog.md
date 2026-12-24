@@ -26,6 +26,7 @@ Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: setting
 **Creatures**
 * New: Rotmaw, an undead crocodile that hunts in and around the Swamp water and smashes its tail on players who flank it. It replaces the Crawler
 * New: Frozen Souls, Deep North skeletons that fight as warrior, ranger or magus
+* Frozen Souls drop 1 to 2 Frozen Bones, a material for Warfare's Nord weapons
 * New: Snowmauler, a Deep North bear you can tame and ride, with its own saddle, pelt and trophy
 * Hexen rework (Deep North witches): no more constant zigzag. They only dodge when you swing or draw a bow within 8 m, with at least 9 seconds between dodges, and strike back right after it. They now have a ground phase: about 16 seconds in the air, then about 10 seconds on the ground, so melee gets its chance. Flight height in the config: `Hexen air phase extra height`
 * The Black Bear is back in the Black Forest next to the vanilla Bear. Each can be turned off, and recipes follow the bear you keep
@@ -62,6 +63,7 @@ Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: setting
 * Config sorted by type and biome, with the prefab name behind every creature
 * New per creature: on or off, spawn chance, taming time and fed duration. New for yourself: how loud tamed creatures are
 * New languages: Japanese, Traditional Chinese and Turkish (machine translated, corrections are welcome on the Discord)
+* European Portuguese translated again from the English: it was mostly a copy of the Brazilian text
 
 **Fixes and performance**
 * Fixed pink or missing effects, also on Mac and Linux

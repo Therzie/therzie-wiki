@@ -196,6 +196,26 @@ public class WikiDump : BaseUnityPlugin
         return f?.GetValue(null) is IEnumerable e ? e.Cast<object>() : Enumerable.Empty<object>();
     }
 
+    const BindingFlags Any = BindingFlags.Instance | BindingFlags.Static | BindingFlags.NonPublic | BindingFlags.Public;
+
+    // TherzieLibrary holds the items of every mod in one list (2026-12-21); Owner.Plugin names the mod
+    static string OwnerOf(object item, string fallback)
+    {
+        var owner = item.GetType().GetProperty("Owner", Any)?.GetValue(item);
+        return (owner?.GetType().GetProperty("Plugin", Any)?.GetValue(owner) as BaseUnityPlugin)?.Info.Metadata.GUID ?? fallback;
+    }
+
+    // (mod, creature or spawner): the mod's own CreatureManager copy, or the library's per-mod owners
+    static IEnumerable<(string mod, object x)> Creatures(Assembly asm, string mod, string own, string shared)
+    {
+        foreach (var x in StaticList(asm, "CreatureManager.Creature", own)) yield return (mod, x);
+        foreach (var o in StaticList(asm, "TherzieLibrary.Creatures.CreatureOwner", "All"))
+        {
+            string guid = (o.GetType().GetProperty("Plugin", Any).GetValue(o) as BaseUnityPlugin).Info.Metadata.GUID;
+            foreach (var x in (IEnumerable)o.GetType().GetField(shared, Any).GetValue(o)) yield return (guid, x);
+        }
+    }
+
     static GameObject PrefabOf(object o) => o?.GetType().GetField("Prefab")?.GetValue(o) as GameObject;
 
     void Dump()
@@ -217,10 +237,10 @@ public class WikiDump : BaseUnityPlugin
                 var ru = it.GetType().GetProperty("RequiredUpgradeItems")?.GetValue(it);
                 if (ru?.GetType().GetField("Requirements")?.GetValue(ru) is IEnumerable reqs)
                     d["im_quality"] = reqs.Cast<object>().Select(Fields).Where(f => f.TryGetValue("quality", out var q) && (int)q > 0).Cast<object>().ToList();
-                Line("item", mod, d);
+                Line("item", OwnerOf(it, mod), d);
             }
             foreach (var bp in StaticList(asm, "PieceManager.BuildPiece", "registeredPieces")) { var g = PrefabOf(bp); if (g) pieceOwner[g.name] = mod; }
-            foreach (var cr in StaticList(asm, "CreatureManager.Creature", "registeredCreatures"))
+            foreach (var (cmod, cr) in Creatures(asm, mod, "registeredCreatures", "Creatures"))
             {
                 var g = PrefabOf(cr); if (!g) continue;
                 var d = CreatureInfo(g); d["manager"] = Fields(cr);
@@ -231,12 +251,12 @@ public class WikiDump : BaseUnityPlugin
                     foreach (DictionaryEntry e in dd) { var x = Fields(e.Value); x["prefab"] = e.Key; var ig = ObjectDB.instance.GetItemPrefab((string)e.Key); x["name"] = ig ? L(ig.GetComponent<ItemDrop>().m_itemData.m_shared.m_name) : e.Key; list.Add(x); }
                     d["manager_drops"] = list;
                 }
-                Line("creature", mod, d);
+                Line("creature", cmod, d);
             }
-            foreach (var sp in StaticList(asm, "CreatureManager.Creature", "registeredSpawners"))
+            foreach (var (smod, sp) in Creatures(asm, mod, "registeredSpawners", "Spawners"))
             {
-                var cr = sp.GetType().GetField("csCreature")?.GetValue(sp); var g = PrefabOf(cr);
-                var d = Fields(sp); d["prefab"] = g ? g.name : null; Line("spawner", mod, d);
+                var cr = sp.GetType().GetField("csCreature", Any)?.GetValue(sp); var g = PrefabOf(cr);
+                var d = Fields(sp); d["prefab"] = g ? g.name : null; Line("spawner", smod, d);
             }
             Logger.LogInfo($"WIKIDUMP plugin {mod} {asm.GetName().Name}");
         }

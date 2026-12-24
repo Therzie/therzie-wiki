@@ -7,8 +7,9 @@ stats:
   weight: 0.5
   stack: 20
 description: The skull of a Frozen Soul, rimed in frost. Its eyes still stare with a cold blue light.
+biome: Deep North
 checks: []
 source:
   sheet: Monstrum 1.7
-  row: 50
+  row: 52
 notes: ''
