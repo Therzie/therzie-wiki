@@ -27,14 +27,14 @@ recipe:
   materials:
   - Bone Fragments
   - Corewood
-  - Troll Hide
+  - Razorback Leather
   amounts:
   - 20
   - 10
   - 2
   upgrade:
   - Bone Fragments
-  - Troll Hide
+  - Razorback Leather
   - Troll Trophy (level 4)
   upgrade_amounts:
   - 5

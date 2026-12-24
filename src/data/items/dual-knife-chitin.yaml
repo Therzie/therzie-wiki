@@ -9,11 +9,11 @@ damage:
   slash: 18
   pierce: 18
 damage_max:
-  slash: 21
-  pierce: 21
+  slash: 24
+  pierce: 24
 stats:
   hands: Dual
-  block_armor: 20
+  block_armor: 10
   block_force: 10
   knockback: 10
   backstab: x6
@@ -30,7 +30,7 @@ recipe:
   - Bronze
   - Leather Scraps
   amounts:
-  - 10
+  - 13
   - 5
   - 4
   upgrade:
@@ -40,7 +40,7 @@ recipe:
   - Skeleton Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 2
+  - 3
   - 2
   - 2
   - 1

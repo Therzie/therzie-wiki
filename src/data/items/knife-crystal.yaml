@@ -6,11 +6,11 @@ group: Knives
 skill: Knives
 tier: Crystal
 damage:
-  slash: 35
-  pierce: 36
+  slash: 30
+  pierce: 30
 damage_max:
-  slash: 38
-  pierce: 39
+  slash: 36
+  pierce: 36
 stats:
   hands: One handed
   block_armor: 2

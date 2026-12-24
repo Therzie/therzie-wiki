@@ -6,14 +6,14 @@ group: Dual knives
 skill: Knives
 tier: Flint
 damage:
-  slash: 9
-  pierce: 9
+  slash: 6
+  pierce: 6
 damage_max:
   slash: 12
   pierce: 12
 stats:
   hands: Dual
-  block_armor: 20
+  block_armor: 5
   block_force: 10
   knockback: 10
   backstab: x6
@@ -28,13 +28,13 @@ recipe:
   materials:
   - Flint
   - Wood
-  - Greydwarf Eye
   - Leather Scraps
+  - Greydwarf Eye
   amounts:
   - 8
   - 4
   - 2
-  - 2
+  - 1
   upgrade:
   - Flint
   - Leather Scraps

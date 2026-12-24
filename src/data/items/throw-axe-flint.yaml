@@ -14,7 +14,7 @@ stats:
   block_armor: 1
   knockback: 18
   backstab: x3
-  durability: 43 (+18 per level)
+  durability: 49 (+21 per level)
   stamina: 6 / 13
   movement: -5%
   weight: 0.1

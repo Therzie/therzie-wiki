@@ -9,11 +9,11 @@ damage:
   slash: 10
   pierce: 10
 damage_max:
-  slash: 13
-  pierce: 13
+  slash: 16
+  pierce: 16
 stats:
   hands: Dual
-  block_armor: 20
+  block_armor: 7
   block_force: 10
   knockback: 10
   backstab: x6
@@ -28,15 +28,15 @@ recipe:
   materials:
   - Bone Fragments
   - Corewood
-  - Leather Scraps
+  - Fox Pelt
   amounts:
   - 10
   - 5
   - 4
   upgrade:
   - Bone Fragments
-  - Leather Scraps
-  - Greydwarf Shaman Trophy (level 4)
+  - Fox Pelt
+  - Snarler Trophy (level 4)
   upgrade_amounts:
   - 3
   - 2

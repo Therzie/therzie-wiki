@@ -13,7 +13,7 @@ damage_max:
   pierce: 83
 stats:
   hands: Dual
-  block_armor: 23
+  block_armor: 28
   block_force: 10
   knockback: 10
   backstab: x6
@@ -28,14 +28,14 @@ recipe:
   materials:
   - Bloodgold
   - Timberwood
-  - Elaking Hair Bundle
+  - Frozen Bones
   amounts:
   - 35
   - 18
   - 2
   upgrade:
   - Bloodgold
-  - Elaking Hair Bundle
+  - Frozen Bones
   - Liquid Frost (level 2)
   - Frozen Soul Trophy (level 3)
   - Liquid Frost (level 3)

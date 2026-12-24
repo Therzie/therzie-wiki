@@ -11,7 +11,7 @@ damage_max:
   slash: 101
 stats:
   hands: Dual
-  block_armor: 17 (+1 per level)
+  block_armor: 20 (+1 per level)
   block_force: 10
   knockback: 20
   backstab: x6

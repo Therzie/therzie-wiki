@@ -12,8 +12,8 @@ recipe:
   station: Fermenter
   materials:
   - Honey
-  - Blueberries
   - Onion
+  - Blueberries
   amounts:
   - 10
   - 10

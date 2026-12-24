@@ -6,12 +6,12 @@ group: Fists
 skill: Fists
 tier: Flametal
 damage:
-  slash: 104
+  slash: 108
 damage_max:
-  slash: 116
+  slash: 120
 stats:
   hands: Dual
-  block_armor: 19 (+1 per level)
+  block_armor: 24 (+1 per level)
   block_force: 10
   knockback: 20
   backstab: x6

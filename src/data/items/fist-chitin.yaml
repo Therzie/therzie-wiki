@@ -28,7 +28,7 @@ recipe:
   - Bronze
   - Deer Hide
   amounts:
-  - 14
+  - 18
   - 7
   - 2
   upgrade:
@@ -38,7 +38,7 @@ recipe:
   - Bear Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 3
+  - 4
   - 3
   - 1
   - 1

@@ -29,7 +29,7 @@ recipe:
   - Deer Hide
   - Finewood
   amounts:
-  - 12
+  - 15
   - 6
   - 4
   - 10
@@ -40,7 +40,7 @@ recipe:
   - Bear Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 3
+  - 4
   - 3
   - 2
   - 1

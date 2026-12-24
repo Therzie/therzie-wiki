@@ -9,8 +9,8 @@ damage:
   slash: 37
   pierce: 37
 damage_max:
-  slash: 40
-  pierce: 40
+  slash: 43
+  pierce: 43
 stats:
   hands: Dual
   block_armor: 20

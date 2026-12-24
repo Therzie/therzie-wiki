@@ -27,14 +27,14 @@ recipe:
   materials:
   - Bone Fragments
   - Corewood
-  - Troll Hide
+  - Razorback Leather
   amounts:
   - 19
   - 9
   - 2
   upgrade:
   - Bone Fragments
-  - Troll Hide
+  - Razorback Leather
   - Greydwarf Brute Trophy (level 4)
   upgrade_amounts:
   - 5

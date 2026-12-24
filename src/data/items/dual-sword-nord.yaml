@@ -27,14 +27,14 @@ recipe:
   materials:
   - Bloodgold
   - Timberwood
-  - Elaking Hair Bundle
+  - Frozen Bones
   amounts:
   - 66
   - 33
   - 4
   upgrade:
   - Bloodgold
-  - Elaking Hair Bundle
+  - Frozen Bones
   - Liquid Frost (level 2)
   - Frozen Soul Trophy (level 3)
   - Liquid Frost (level 3)

@@ -27,14 +27,14 @@ recipe:
   materials:
   - Bronze
   - Finewood
-  - Deer Hide
+  - Black Bear Pelt
   amounts:
   - 17
   - 8
   - 2
   upgrade:
   - Bronze
-  - Deer Hide
+  - Black Bear Pelt
   - Skeleton Trophy (level 3)
   - Ghost Trophy (level 4)
   upgrade_amounts:

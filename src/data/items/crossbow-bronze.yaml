@@ -34,7 +34,7 @@ recipe:
   upgrade:
   - Bronze
   - Deer Hide
-  - Greydwarf Trophy (level 3)
+  - Razorback Trophy (level 3)
   - Skeleton Trophy (level 4)
   upgrade_amounts:
   - 4
