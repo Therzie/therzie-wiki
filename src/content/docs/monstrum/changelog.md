@@ -49,7 +49,7 @@ Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: setting
 
 **Food**
 * Swamp food: Rotting Elks and Rotmaws drop Rotten Meat. Purify it in the cauldron with Thistle, then cook it with a Turnip into 2 Swamp Mount Treats, which restore 20 % of your mount's stamina
-* The Black Bear drops Bjorn Meat, which the Mixed Grill now uses. Bear Steak only drops from the Grizzly Bear
+* The Black Bear drops Bear Meat, which the Mixed Grill now uses. Bear Steak only drops from the Grizzly Bear
 * Cooked Bear Steak is Mountain food: 47 health, 16 stamina, 25 minutes
 * Cooked Bloodgill Meat: 23 health and 70 stamina (was 40 and 74)
 * Monstrum dishes can be placed with the Serving Tray
