@@ -28,6 +28,7 @@ drops:
   chance: 22%
 info:
 - Tameable; eats Lox Meat, Wolf Meat, Raw Bear Steak, Deer Meat, Hare Meat, Seeker Meat, Boar Meat, Raw Fish, Raw Fox Meat
+- Can be ridden with the Prowler Saddle
 - Breeds when tamed
 biome: Plains
 checks: []

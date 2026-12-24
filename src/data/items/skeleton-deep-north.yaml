@@ -1,0 +1,43 @@
+name: Frozen Soul
+prefab: Skeleton_DeepNorth
+mod: monstrum
+kind: creature
+group: Creatures
+creature:
+  health: 800
+  resist:
+    blunt: weak
+    slash: normal
+    pierce: resistant
+    fire: weak
+    poison: immune
+    lightning: normal
+    spirit: normal
+    frost: resistant
+  spawn:
+  - when: Day
+    chance: 10%
+  - when: Night
+    chance: 15%
+drops:
+- from: Frozen Bones
+  chance: 100% (1-2)
+- from: Bone Fragments
+  chance: 100% (1-3)
+- from: Ice
+  chance: 100% (1-3)
+- from: Frozen Soul Trophy
+  chance: 10%
+- from: Frostcore
+  chance: 3% (Magus 8%)
+- from: Frost Arrow
+  chance: 50% (3-6, Ranger only)
+info:
+- Fights as warrior, ranger or magus
+biome: Deep North
+checks: []
+source:
+  sheet: Monstrum 1.7
+  row: 16
+description: ''
+notes: ''
