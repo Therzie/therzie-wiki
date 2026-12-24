@@ -203,7 +203,6 @@ def clean(t):
     return "; ".join(out)
 
 def group_of(prefab, r):
-    if prefab.startswith("MeadBase"): return None   # brewed into the mead; listed on the mead's own page
     if prefab.startswith("Mead"): return "Potions"
     if prefab.startswith("Rune"): return "Runes"
     if prefab in GEMS: return "Gems"
@@ -241,7 +240,8 @@ def other_item(prefab, r):
     it["stats"] = st
     rec = recipe_of(prefab, False)
     info = []
-    if group == "Potions":   # base brewed at the Mead Ketill, then fermented (LingeringMeadFermenter: 6 per base)
+    if prefab.startswith("MeadBase"): info.append("Ferment it in a Fermenter: 6 meads per base")   # the base has its own page for its prefab name (Tjeb 2026-12-24)
+    elif group == "Potions":   # base brewed at the Mead Ketill, then fermented (LingeringMeadFermenter: 6 per base)
         base = next((p for p, b in CODE.items() if p.startswith("MeadBase") and (b.get("consumeSE") or {}).get("prefab") == (r.get("consumeSE") or {}).get("prefab")), None)
         if base:
             rec = recipe_of(base, False)
