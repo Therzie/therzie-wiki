@@ -11,7 +11,7 @@ Please always delete/move your old Therzie.Armory.cfg file to apply the latest c
 
 ## 1.5.0
 
-* Made compatible with Warfare 2.0.0 and the new TherzieLibrary, both are required (shared materials now live in the library under the same names)
+* Made compatible with Warfare 2.0.0 and the new TherzieLibrary. Only TherzieLibrary is required: Armory now runs without Warfare, the library spawns and drops the materials Armory needs (Dark Crystal veins, Dark Crystal, Rotten Pelt, Lox Bone, Troll Bone and Black Jute) under the same names
 * Fixed the Carapace-reinforced Assassin's Hood, Fenrir Hood and Warrior's Skullcage asking for Venomous Fang, an item that no longer exists: they now use Mandible, like the Carapace-reinforced Raider Helmet
 * Fixed upgrade costs that were twice as high as the rest of their set: Blackmetal-reinforced Raider Helmet (Black Metal 25 to 12), Iron-reinforced Raider Trousers (Iron 12 to 6), Flametal-reinforced Halberdier's Greaves (Eitr 8 to 4)
 * Evened out three more upgrade costs with the rest of their set: Carapace-reinforced Vidar Visage (Dark Crystal 4 to 3), Frosted Leather Hunting Hood (Wolf Fang 4 to 3), Flametal-reinforced Vidar Hide Leggings (Flametal 12 to 15)
