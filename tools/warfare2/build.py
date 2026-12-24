@@ -36,7 +36,9 @@ CODE = {r["prefab"]: r for r in DUMP if (r["rec"] == "item" and r["mod"] == WF) 
 for _p, _n, _a, _b in (("OrbThunderBlood", "Thunderblood Essence", "Arcane", "Blood"), ("OrbFrostFire", "Frostfire Essence", "Fury", "Guardian")):
     CODE[_p] = {**CODE["EssenceIronroot_TW"], "prefab": _p, "name": _n,
                 "description": f"An essence of the {_a} and {_b} paths. Bound in the gem socket of a Deep North weapon at the Runeforge."}
-PIECES = {r["prefab"]: r for r in DUMP if r["rec"] == "piece" and r["mod"] == "?"}   # Warfare adds its stations to the Hammer directly
+PIECES = {r["prefab"]: r for r in DUMP if r["rec"] == "piece" and r["mod"] == "?" and r["table"] == "Hammer"}   # Warfare adds its stations to the Hammer directly; the Feaster (serving tray) table holds food and meads that are items already
+both = set(PIECES) & {r["prefab"] for r in DUMP if r["rec"] == "item"}
+assert not both, f"items read as stations, this makes double pages: {sorted(both)}"
 for r in DUMP:   # English names of every material the game shows in a recipe
     for rc in r.get("recipes") or []:
         for q in rc["reqs"]: mats.setdefault(q["prefab"], q["name"])
