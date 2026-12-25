@@ -39,11 +39,10 @@ since the beginning. You assist; editors decide.
   W.Food and W.Creatures tabs of the sheet are no longer imported (since Wizardry 1.3.0).
 - Run the Python tools with `PYTHONUTF8=1` on Windows.
 - `src/pages/`: Warfare overview (`warfare/`, based on the Warfare README), section pages per mod (configured in
-  `SECTIONS` in `src/lib/wiki.ts`), item pages (`items/[slug]`), Monstrum weaknesses, materials, to-check list.
+  `SECTIONS` in `src/lib/wiki.ts`), item pages (`items/[slug]`), Monstrum weaknesses, materials.
 - `src/data/tables/`: tables that are not items (Monstrum weaknesses come from the running game: `tools/monstrum/weakness.py`).
 - `src/data/tiers.json`: the 12 Warfare tiers with rune, biome and text (from the Warfare README). The importer
   takes the tier from the prefab name (`<Class><Tier>_TW`) and the biome from the tier.
-- `public/admin/config.yml`: the form editor.
 - `public/icons/<Prefab>.png`: item icons, exported from the Unity project with `tools/unity/WikiIconExport.cs`
   (a placeholder is shown when missing); creatures use the icon of their own trophy; vanilla material icons in `public/icons/vanilla/<prefab lower case>.png`.
 - Legacy pre 1.0 mods (Warfare Fire & Ice, Monstrum Deep North) have item pages prefixed with the mod id.

@@ -7,7 +7,7 @@
 //
 // Every tab is mapped to a mod and a layout in TABS below.
 //
-// Rules (see CONTRIBUTING.md):
+// Rules (see CLAUDE.md):
 //   * The importer only writes the fields listed in SHEET_FIELDS.
 //   * Everything else in an item file (description, notes, tips, a confirmed biome, ...)
 //     is editorial content and is never overwritten.

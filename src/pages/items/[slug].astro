@@ -7,7 +7,7 @@ import ItemTooltip from '../../components/ItemTooltip.astro';
 import CraftingSlots from '../../components/CraftingSlots.astro';
 import RuneDivider from '../../components/RuneDivider.astro';
 import Rune from '../../components/Rune.astro';
-import { getItems, url, slugify, totalDamage, modName, biomeIndex, tierIndex, tierInfo, repoUrl, KIND_LABEL, isGear, sectionOf, DAMAGE, isLegacy, type Item } from '../../lib/wiki';
+import { getItems, url, slugify, totalDamage, modName, biomeIndex, tierIndex, tierInfo, KIND_LABEL, isGear, sectionOf, DAMAGE, isLegacy, type Item } from '../../lib/wiki';
 import Glyph from '../../components/Glyph.astro';
 
 export async function getStaticPaths() {
@@ -30,7 +30,6 @@ const hasRecipe = d.recipe.materials.length > 0 || (d.recipe.monstrum?.length ??
 const pos = family.findIndex((i) => i.id === item.id);
 const prev = family[pos - 1];
 const next = family[pos + 1];
-const repo = repoUrl;
 ---
 <StarlightPage frontmatter={{ title: d.name, description: `${d.name} (${d.prefab}) from ${modName(d.mod)}.`, tableOfContents: false }}>
   <div class="item-hero not-content">
@@ -59,12 +58,6 @@ const repo = repoUrl;
     <Aside type="note" title="Legacy pre 1.0 Wiki">{modName(d.mod)} is from before Valheim 1.0. These values are kept as they were documented.</Aside>
   )}
 
-  {d.checks.length > 0 && (
-    <Aside type="caution" title="To check">
-      <ul>{d.checks.map((c) => <li>{c}</li>)}</ul>
-      {d.source && <p class="small">Source: {d.source.sheet}{d.source.row ? `, row ${d.source.row}` : ''}</p>}
-    </Aside>
-  )}
 
   <div class="item-grid not-content">
     <section class="panel panel--tooltip">
@@ -159,10 +152,6 @@ const repo = repoUrl;
     </nav>
   </section>
 
-  <p class="edit-item small">
-    <a href={`${repo}/edit/main/src/data/items/${item.id}.yaml`}>Edit this item on GitHub</a> ·
-    <a href={url('/admin/')}>Open the editor</a>
-  </p>
 </StarlightPage>
 
 <script>

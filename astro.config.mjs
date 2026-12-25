@@ -27,7 +27,6 @@ export default defineConfig({
         ThemeSelect: './src/components/Empty.astro',
       },
       social: [{ icon: 'github', label: 'GitHub', href: `https://github.com/${owner}/${repo}` }],
-      editLink: { baseUrl: `https://github.com/${owner}/${repo}/edit/main/` },
       lastUpdated: true,
       sidebar: [
         { label: 'Start', link: '/' },
@@ -104,7 +103,6 @@ export default defineConfig({
           ],
         },
         { label: 'Materials', link: '/materials/' },
-        { label: 'To check', link: '/checks/' },
         { label: 'About', slug: 'about' },
       ],
       head: [
