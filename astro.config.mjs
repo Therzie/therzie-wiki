@@ -105,7 +105,7 @@ export default defineConfig({
         },
         { label: 'Materials', link: '/materials/' },
         { label: 'To check', link: '/checks/' },
-        { label: 'About & contributing', slug: 'about' },
+        { label: 'About', slug: 'about' },
       ],
       head: [
         { tag: 'meta', attrs: { name: 'theme-color', content: '#0d1014' } },
