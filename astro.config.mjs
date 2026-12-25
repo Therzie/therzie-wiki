@@ -71,6 +71,7 @@ export default defineConfig({
             { label: 'Weaknesses', link: '/monstrum/weaknesses/' },
             { label: 'Food', link: '/monstrum/food/' },
             { label: 'Items', link: '/monstrum/items/' },
+            { label: 'Locations', link: '/monstrum/locations/' },
             { label: 'Changelog', link: '/monstrum/changelog/' },
           ],
         },
@@ -85,6 +86,12 @@ export default defineConfig({
             { label: 'Scrolls', link: '/wizardry/scrolls/' },
             { label: 'Creatures', link: '/wizardry/creatures/' },
             { label: 'Changelog', link: '/wizardry/changelog/' },
+          ],
+        },
+        {
+          label: 'TherzieLibrary',
+          items: [
+            { label: 'Console commands', link: '/library/console-commands/' },
           ],
         },
         {
