@@ -321,7 +321,6 @@ a.pill:hover { border-color: var(--tw-bronze); color: var(--tw-bronze-hi); }
 .family__line small { color: var(--tw-ember); }
 .family__line .is-current a { border-color: var(--tw-bronze-hi); box-shadow: 0 0 14px rgb(255 170 60 / 0.25); color: var(--sl-color-white); }
 .family__nav { display: flex; justify-content: space-between; margin-top: 0.75rem; }
-.edit-item { border-top: 1px solid var(--tw-line); padding-top: 0.75rem; }
 
 /* ---------- materials ---------- */
 .mat-search { width: 100%; margin: 1rem 0; }
