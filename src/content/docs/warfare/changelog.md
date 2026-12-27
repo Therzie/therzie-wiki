@@ -9,6 +9,44 @@ Every Warfare release, newest first. The same text ships as CHANGELOG.md with th
 Upgrading from 1.9.x: make a backup of your world first. Your old Therzie.Warfare.cfg is kept as Therzie.Warfare.cfg.1.9.bak and a fresh config is written on the first start.
 :::
 
+## 2.0.3
+
+* Requires TherzieLibrary 1.0.4.
+* Melee weapons hit creatures on slopes and at head height again: Warfare swords, axes, clubs, knives, polearms, spears and fists use the same attack heights as vanilla since Valheim 1.0.
+* Animation effects play once instead of twice, so some attacks may sound a bit quieter.
+* Nord battleaxes can fell the Deep North trees (tool tier 6, like the Nord axes).
+* Rotten Draugr Cape has a new effect, "Rotting flesh": creatures that hit you in melee take poison damage (5, +2 per quality level; config "5 - Balance"). The old shorter poison effect is removed.
+* Rotten Draugr Cape can be upgraded at the Forge of Potential.
+* Fortress chests no longer delete items you put in them; they only refill when empty.
+* Pickaxe arrows and bolts dig again.
+* Thrown axes keep spinning at high frame rates.
+* Moder greatbow icicle impacts no longer stay in the world.
+* Fletcher Table ring is no longer pink.
+* Dvergr fists special: the sound is only heard close by instead of everywhere.
+* Bronze fists: the delayed hit sound also plays in the first world you load.
+* Quivers and Eitr Echo work better with other mods.
+* Thanks to a detailed community bug report.
+
+## 2.0.2
+
+* Requires TherzieLibrary 1.0.3.
+* The vanilla achievement for crafting every weapon can be done again. New config option "Craft all weapons achievement": Vanilla (Warfare weapons do not count; a vanilla weapon Warfare hides counts when you make it the Warfare way, e.g. a Bloodstone socketed at the Runeforge or the Warfare Iron Sledge) or Warfare (only the Warfare weapons count).
+* Build camera mods keep their range with the Long Arm infusion.
+* Bows, greatbows and crossbows: the right mouse zoom (crossbow: the sight) turns into a normal block when an enemy is close in front of you (within 4 m), and zooms again once it is 5.5 m away, also while you keep both buttons held.
+* Multi-Shot: the cape no longer shakes or clips through the armour while charging.
+* Multi-Shot: the arrows fan out 35% narrower.
+* Multi-Shot: the bow only trembles once the charge is full.
+
+## 2.0.1
+
+* Requires TherzieLibrary 1.0.1.
+* New bow secondary **Multi-Shot** (Bronze bow and up, vanilla Huntsman bow and up): charge to fire a fan of 3 to 7 arrows; reach and damage grow with the charge.
+* Eagle Eye removed.
+* Bows no longer lose 15% base damage.
+* Fletcher Table needs 4 Bronze; Meadows and Bone tier bows and ammo are back at the Workbench.
+* Every scythe has its own description.
+* Less lag from Runebound Hunters.
+
 ## 2.0.0
 
 Warfare 2.0 is a full rebuild. This is what it does differently from 1.9.6.
@@ -50,23 +88,3 @@ Warfare 2.0 is a full rebuild. This is what it does differently from 1.9.6.
 * Removed items disappear from inventories, chests and item stands.
 * A stack of throwing axes keeps one axe.
 * The old Black Forge extensions disappear, so the Black Forge drops back to level 1. Build the Dwarven Eitr Anvil and Dwarven Eitr Grinder to raise it again.
-
-## 2.0.1
-
-* Requires TherzieLibrary 1.0.1.
-* New bow secondary **Multi-Shot** (Bronze bow and up, vanilla Huntsman bow and up): charge to fire a fan of 3 to 7 arrows; reach and damage grow with the charge.
-* Eagle Eye removed.
-* Bows no longer lose 15% base damage.
-* Fletcher Table needs 4 Bronze; Meadows and Bone tier bows and ammo are back at the Workbench.
-* Every scythe has its own description.
-* Less lag from Runebound Hunters.
-
-## 2.0.2
-
-* Requires TherzieLibrary 1.0.3.
-* The vanilla achievement for crafting every weapon can be done again. New config option "Craft all weapons achievement": Vanilla (Warfare weapons do not count; a vanilla weapon Warfare hides counts when you make it the Warfare way, e.g. a Bloodstone socketed at the Runeforge or the Warfare Iron Sledge) or Warfare (only the Warfare weapons count).
-* Build camera mods keep their range with the Long Arm infusion.
-* Bows, greatbows and crossbows: the right mouse zoom (crossbow: the sight) turns into a normal block when an enemy is close in front of you (within 4 m), and zooms again once it is 5.5 m away, also while you keep both buttons held.
-* Multi-Shot: the cape no longer shakes or clips through the armour while charging.
-* Multi-Shot: the arrows fan out 35% narrower.
-* Multi-Shot: the bow only trembles once the charge is full.

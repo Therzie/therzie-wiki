@@ -5,6 +5,13 @@ description: Every Library release and Early Access patch, newest first.
 
 Every Library release, newest first. The same text ships as CHANGELOG.md with the mod.
 
+## 1.0.4
+
+* Crafting filter works with a controller again (the panel failed to build, so the Craftable toggle did nothing).
+* Next to a Warfare older than 2.0 the game loads again instead of stopping with a duplicate item error; the log tells you to update Warfare.
+* Skill books of More World Locations find the Scythes and Throwing skills.
+* Thanks to a detailed community bug report.
+
 ## 1.0.3
 
 * Attempt to fix the freeze of several minutes on native Linux at startup and when joining a server 🙏

@@ -9,6 +9,24 @@ Every Monstrum release, newest first. The same text ships as CHANGELOG.md with t
 Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: settings you changed are kept, there is no need to delete it anymore.
 :::
 
+## 1.7.3
+
+* Requires TherzieLibrary 1.0.4.
+* Monstrum creatures no longer slide around on ice; they grip like the vanilla wolf.
+* The Frozen Greydwarf Shaman follows the "Remove frozen greydwarves" setting like the other frozen greydwarves (default: it stays).
+* Trophy positions moved: the Snarler, Razorback, Rotmaw, Frozen Soul, Snowmauler, Svalt and Asmodeus trophies no longer share a place on the trophy screen with another trophy.
+* Typing in chat no longer makes you dismount.
+* Dying or logging out in the saddle no longer stops you from sitting on chairs or steering ships.
+* Vegvisirs to Vrykolathas and Svalt find a place in new worlds.
+* Vrykolathas' altar remains can be picked.
+* The bear death sound, the orange summon fire and the corpse explosion sound now reach every player nearby.
+* Missing models, sounds and effects filled in (Vrykolathas' altar, stone golems, serpents and more).
+* The Ancient Shaman drops the normal items.
+* Fixed errors from the Rotting Elk attacks, the Snarler taunt and the Damned Soul footsteps.
+* The `monstrum_locations` command no longer removes tamed animals.
+* The version mismatch message shows the right versions.
+* Thanks to a detailed community bug report.
+
 ## 1.7.2
 
 * Requires TherzieLibrary 1.0.3.

@@ -9,6 +9,28 @@ Every Wizardry release, newest first. The same text ships as CHANGELOG.md with t
 Since 1.3.0 there is no need to delete your Therzie.Wizardry.cfg anymore: values you never changed follow the new defaults, your own changes are kept.
 :::
 
+## 1.3.1
+
+* Server and players all need 1.3.1.
+* Set eitr rebalanced: a full mage set now gives 10 (Black Forest), 15 (Swamp), 20 (Mountain), 25 (Plains) or 30 (Mistlands) eitr, was 20 to 40. Still enough for the primary attack of its own staff. Values you changed in the config are kept.
+* The vanilla Eitr-weave set (30 eitr) and Embla set (35 eitr) now give set eitr too, as the next steps after the Wizardry sets.
+* Staff bases hit creatures on slopes and at head height again (attack heights like the vanilla battleaxe since Valheim 1.0).
+* Wizardry creatures no longer slide around on ice; they grip like the vanilla wolf.
+* Sheep trophy moved: it shared its place on the trophy screen with the Jotun Warrior trophy.
+* Run stamina bonuses of the circlets, the Speed potion and the speed scroll work again.
+* The Fenring Mage no longer spawns deep underground.
+* Sheep bite every time instead of doing nothing one in three times.
+* Mushrooms can be harvested with a scythe and raise Farming.
+* Spell circles and Black Forest roots disappear for every player and no longer stay behind.
+* Spell sounds are no longer played again for other players.
+* No more pink feathers on the wizard table bookcase or pink sparks on the support spell; the Corrupted Dvergr mage staff effects have their materials back.
+* The summon limit message names the right limit again.
+* Seekers no longer log an error on every flight step.
+* Missing sounds and effects filled in (backstab, snow footsteps, poison hit).
+* Staffs keep the eitr cost reductions of other mods (Epic Loot); the secondary attack costs its own eitr.
+* Fixed ovens and fermenters getting duplicate Wizardry entries after every world load.
+* Thanks to a detailed community bug report.
+
 ## 1.3.0
 
 **Highlights**
