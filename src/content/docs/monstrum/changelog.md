@@ -9,6 +9,18 @@ Every Monstrum release, newest first. The same text ships as CHANGELOG.md with t
 Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: settings you changed are kept, there is no need to delete it anymore.
 :::
 
+## 1.7.2
+
+* Requires TherzieLibrary 1.0.3.
+* The Svalt temple no longer makes a burial chamber in the next zone flicker dark.
+
+## 1.7.1
+
+* Requires TherzieLibrary 1.0.1.
+* Razorback and Black Bear hit harder and have 200 health.
+* Snowmauler pet hearts fixed.
+* Less lag at the Svalt temple.
+
 ## 1.7.0
 
 **Highlights**

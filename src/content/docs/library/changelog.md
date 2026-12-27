@@ -5,6 +5,11 @@ description: Every Library release and Early Access patch, newest first.
 
 Every Library release, newest first. The same text ships as CHANGELOG.md with the mod.
 
+## 1.0.3
+
+* Native Linux: no more freeze of several minutes at startup and when joining a server (the config was reloaded hundreds of times per save).
+* The vanilla achievement for crafting every weapon can be done again: Warfare and Wizardry weapons no longer count, or, with their new config option, only they count.
+
 ## 1.0.2
 
 * Build camera mods keep their range next to Warfare 2.0.1 (the Long Arm infusion set the build range back to 8 m).
