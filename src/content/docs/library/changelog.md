@@ -7,7 +7,7 @@ Every Library release, newest first. The same text ships as CHANGELOG.md with th
 
 ## 1.0.3
 
-* Native Linux: no more freeze of several minutes at startup and when joining a server (the config was reloaded hundreds of times per save).
+* Attempt to fix the freeze of several minutes on native Linux at startup and when joining a server 🙏
 * The vanilla achievement for crafting every weapon can be done again: Warfare and Wizardry weapons no longer count, or, with their new config option, only they count.
 
 ## 1.0.2
