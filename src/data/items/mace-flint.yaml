@@ -28,15 +28,13 @@ recipe:
   - Flint
   - Wood
   - Feathers
-  - Leather Scraps
   amounts:
   - 10
   - 5
   - 2
-  - 2
   upgrade:
   - Flint
-  - Leather Scraps
+  - Feathers
   - Resin
   upgrade_amounts:
   - 2

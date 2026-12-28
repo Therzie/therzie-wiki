@@ -12,7 +12,7 @@ stats:
 recipe:
   yields: 20
   station: Fletcher Table
-  level: 3
+  level: 1
   materials:
   - Wood
   - Obsidian

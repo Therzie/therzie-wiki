@@ -11,7 +11,7 @@ damage_max:
   pierce: 113
 stats:
   hands: One handed
-  block_armor: 46
+  block_armor: 40
   block_force: 20
   knockback: 20
   backstab: x3

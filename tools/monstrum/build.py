@@ -43,6 +43,8 @@ CUB_OF = {"FoxCub_TW": "Fox_TW", "RazorbackPiggy_TW": "Razorback_TW", "BlackBear
           "ProwlerCub_TW": "Prowler_TW", "BearDeepNorthCub_TW": "BearDeepNorth_TW"}
 # BearDeepNorth.cs: world spawn rule (Deep North, day, 10 % per 10 min, max 2); not a CreatureManager spawner
 EXTRA_SPAWN = {"BearDeepNorth_TW": ("Deep North", [{"when": "Day", "chance": "10%"}])}
+# health that Monstrum sets in code after the scene loads (Util/AttackDamage.cs, 1.7.1); the menu dump only sees the prefab value
+HEALTH_SET = {"Razorback_TW": 200, "BlackBear_TW": 200}
 EXTRA_INFO = {"BlackBear_TW": ["Can be turned off with 'Enable Black Bear' in the Monstrum config, which also sets its spawn chance"]}
 BOSS_BIOME = {}   # filled from the existing boss pages (bosses come from locations, not spawners)
 
@@ -106,7 +108,7 @@ for prefab, c in CREATURES.items():
     if biome: spawn_biome[prefab] = biome
     cr = {}
     if c.get("boss"): cr["boss"] = True
-    cr["health"] = num(c["health"])
+    cr["health"] = HEALTH_SET.get(prefab, num(c["health"]))
     cr["resist"] = {t: RES.get(c.get("resist", {}).get(t, "Normal"), "normal") for t in RES_TYPES}
     if spawn: cr["spawn"] = spawn
     it = {"name": c["name"], "prefab": prefab, "mod": "monstrum", "kind": "creature",

@@ -29,7 +29,7 @@ recipe:
   - Bronze
   - Finewood
   - Deer Hide
-  - Leather Scraps
+  - Razorback Tusk
   amounts:
   - 12
   - 6
@@ -38,7 +38,7 @@ recipe:
   upgrade:
   - Bronze
   - Deer Hide
-  - Leather Scraps
+  - Razorback Tusk
   - Tin
   - Skeleton Trophy (level 3)
   - Bear Trophy (level 4)

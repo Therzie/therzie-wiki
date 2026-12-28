@@ -9,11 +9,11 @@ damage:
   slash: 22
   pierce: 22
 damage_max:
-  slash: 25
-  pierce: 25
+  slash: 28
+  pierce: 28
 stats:
   hands: Dual
-  block_armor: 20
+  block_armor: 12
   block_force: 10
   knockback: 10
   backstab: x6
@@ -40,7 +40,7 @@ recipe:
   - Leather Scraps
   - Withered Bone
   - Guck
-  - Leech Trophy (level 3)
+  - Rotting Elk Trophy (level 3)
   - Rancid Remains Trophy (level 4)
   - Rotten Pelt (level 4)
   upgrade_amounts:

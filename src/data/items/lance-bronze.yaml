@@ -27,14 +27,14 @@ recipe:
   materials:
   - Bronze
   - Finewood
-  - Leather Scraps
+  - Razorback Tusk
   amounts:
   - 17
   - 8
   - 2
   upgrade:
   - Bronze
-  - Leather Scraps
+  - Razorback Tusk
   - Skeleton Trophy (level 3)
   - Bear Trophy (level 4)
   upgrade_amounts:

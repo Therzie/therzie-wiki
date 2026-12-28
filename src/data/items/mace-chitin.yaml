@@ -29,7 +29,7 @@ recipe:
   - Bronze
   - Leather Scraps
   amounts:
-  - 12
+  - 15
   - 6
   - 2
   upgrade:
@@ -39,7 +39,7 @@ recipe:
   - Bear Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 3
+  - 4
   - 3
   - 1
   - 1

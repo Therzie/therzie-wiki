@@ -26,14 +26,14 @@ recipe:
   materials:
   - Bloodgold
   - Timberwood
-  - Nornathread
+  - Frozen Bones
   amounts:
   - 62
   - 31
   - 4
   upgrade:
   - Bloodgold
-  - Nornathread
+  - Frozen Bones
   - Liquid Frost (level 2)
   - Frozen Soul Trophy (level 3)
   - Liquid Frost (level 3)

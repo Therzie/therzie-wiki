@@ -28,16 +28,18 @@ recipe:
   - Withered Bone
   - Ooze
   - Bonemass Trophy
+  - Vrykolathas Trophy
   amounts:
   - 72
   - 80
   - 16
   - 1
+  - 1
   upgrade:
   - Iron
   - Withered Bone
   - Ooze
-  - Stone Golem Trophy (level 3)
+  - Vrykolathas Trophy (level 3)
   - Bonemass Trophy (level 4)
   upgrade_amounts:
   - 18

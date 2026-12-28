@@ -30,16 +30,18 @@ recipe:
   - Ancient Bark
   - Root
   - The Elder Trophy
+  - Svält Trophy
   amounts:
   - 32
   - 48
   - 8
   - 1
+  - 1
   upgrade:
   - Bronze
   - Ancient Bark
   - Root
-  - Abomination Trophy (level 3)
+  - Svält Trophy (level 3)
   - The Elder Trophy (level 4)
   upgrade_amounts:
   - 8

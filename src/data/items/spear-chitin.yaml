@@ -29,7 +29,7 @@ recipe:
   - Bronze
   - Finewood
   amounts:
-  - 10
+  - 13
   - 5
   - 10
   upgrade:
@@ -38,7 +38,7 @@ recipe:
   - Skeleton Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 2
+  - 3
   - 2
   - 1
   - 1

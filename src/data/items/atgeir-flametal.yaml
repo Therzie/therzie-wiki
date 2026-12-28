@@ -6,9 +6,9 @@ group: Atgeirs
 skill: Polearms
 tier: Flametal
 damage:
-  pierce: 145
+  pierce: 155
 damage_max:
-  pierce: 163
+  pierce: 173
 stats:
   hands: Two handed
   block_armor: 62

@@ -25,19 +25,21 @@ recipe:
   station: Workbench
   level: 1
   materials:
-  - Flint
+  - Stone
   - Wood
-  - Deer Hide
+  - Leather Scraps
+  - Greydwarf Eye
   amounts:
   - 15
-  - 8
-  - 2
-  upgrade:
-  - Flint
-  - Deer Hide
-  upgrade_amounts:
+  - 7
   - 4
   - 1
+  upgrade:
+  - Stone
+  - Leather Scraps
+  upgrade_amounts:
+  - 6
+  - 2
 checks: []
 source:
   sheet: Warfare 2.0

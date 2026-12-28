@@ -14,7 +14,7 @@ damage_max:
   chop: 71
 stats:
   hands: One handed
-  block_armor: 43
+  block_armor: 30
   block_force: 20
   knockback: 50
   backstab: x3

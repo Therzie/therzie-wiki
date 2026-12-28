@@ -7,10 +7,12 @@ recipe:
   yields: 1
   materials:
   - Wood
+  - Bronze
   - Leather Scraps
   - Feathers
   amounts:
   - 10
+  - 4
   - 4
   - 4
 info:

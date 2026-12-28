@@ -14,7 +14,7 @@ stats:
   block_armor: 1
   knockback: 18
   backstab: x3
-  durability: 43 (+18 per level)
+  durability: 49 (+21 per level)
   stamina: 9 / 20
   movement: -5%
   weight: 0.1
@@ -28,7 +28,7 @@ recipe:
   - Bronze
   - Finewood
   amounts:
-  - 7
+  - 9
   - 4
   - 4
   upgrade:
@@ -37,7 +37,7 @@ recipe:
   - Skeleton Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 2
+  - 3
   - 2
   - 1
   - 1

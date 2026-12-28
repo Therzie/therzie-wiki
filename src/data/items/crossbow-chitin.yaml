@@ -22,13 +22,13 @@ stats:
 recipe:
   yields: 1
   station: Fletcher Table
-  level: 2
+  level: 1
   materials:
   - Chitin
   - Bronze
   - Finewood
   amounts:
-  - 16
+  - 20
   - 8
   - 10
   upgrade:
@@ -37,7 +37,7 @@ recipe:
   - Bear Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 4
+  - 5
   - 4
   - 1
   - 1

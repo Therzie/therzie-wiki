@@ -29,12 +29,10 @@ recipe:
   materials:
   - Flint
   - Wood
-  - Greydwarf Eye
   - Leather Scraps
   amounts:
   - 15
   - 7
-  - 1
   - 4
   upgrade:
   - Flint

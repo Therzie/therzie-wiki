@@ -29,7 +29,7 @@ recipe:
   - Bronze
   - Finewood
   amounts:
-  - 19
+  - 24
   - 10
   - 10
   upgrade:
@@ -38,7 +38,7 @@ recipe:
   - Troll Trophy (level 3)
   - Serpent Trophy (level 4)
   upgrade_amounts:
-  - 5
+  - 6
   - 5
   - 1
   - 1

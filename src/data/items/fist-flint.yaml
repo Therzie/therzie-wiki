@@ -26,21 +26,17 @@ recipe:
   materials:
   - Flint
   - Wood
-  - Deer Hide
   - Leather Scraps
   amounts:
   - 11
   - 5
-  - 2
   - 4
   upgrade:
   - Flint
-  - Deer Hide
   - Leather Scraps
   - Resin
   upgrade_amounts:
   - 3
-  - 1
   - 2
   - 2
 checks: []

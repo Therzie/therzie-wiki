@@ -6,9 +6,9 @@ group: Bows
 skill: Bows
 tier: Bone
 damage:
-  pierce: 22.95
+  pierce: 27
 damage_max:
-  pierce: 33.15
+  pierce: 39
 stats:
   hands: Two handed
   knockback: 25
@@ -21,19 +21,19 @@ stats:
   max_level: 4
 recipe:
   yields: 1
-  station: Fletcher Table
+  station: Workbench
   level: 2
   materials:
   - Bone Fragments
   - Corewood
-  - Deer Hide
+  - Fox Pelt
   amounts:
   - 13
   - 6
   - 2
   upgrade:
   - Bone Fragments
-  - Deer Hide
+  - Fox Pelt
   - Bear Trophy (level 4)
   upgrade_amounts:
   - 3

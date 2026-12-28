@@ -6,17 +6,17 @@ group: Bows
 skill: Bows
 tier: Dvergr
 damage:
-  pierce: 61.2
-  lightning: 1.7
+  pierce: 72
+  lightning: 2
 damage_max:
-  pierce: 71.4
+  pierce: 84
 stats:
   hands: Two handed
   knockback: 25
   backstab: x3
   durability: 275 (+50 per level)
   draw_stamina: 12 per second
-  secondary_stamina: 20
+  secondary_stamina: 25
   movement: -5%
   weight: 1.5
   max_level: 4

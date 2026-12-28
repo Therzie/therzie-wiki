@@ -13,7 +13,7 @@ damage_max:
   lightning: 48
 stats:
   hands: Two handed
-  block_armor: 40
+  block_armor: 58
   block_force: 40
   knockback: 30
   backstab: x3

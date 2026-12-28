@@ -6,16 +6,16 @@ group: Bows
 skill: Bows
 tier: Blackmetal
 damage:
-  pierce: 51
+  pierce: 60
 damage_max:
-  pierce: 61.2
+  pierce: 72
 stats:
   hands: Two handed
   knockback: 25
   backstab: x3
   durability: 175 (+50 per level)
   draw_stamina: 12 per second
-  secondary_stamina: 20
+  secondary_stamina: 25
   movement: -5%
   weight: 1.5
   max_level: 4

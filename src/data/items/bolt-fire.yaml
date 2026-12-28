@@ -11,8 +11,8 @@ stats:
   weight: 0.1
 recipe:
   yields: 20
-  station: Fletcher Table
-  level: 2
+  station: Workbench
+  level: 1
   materials:
   - Wood
   - Resin

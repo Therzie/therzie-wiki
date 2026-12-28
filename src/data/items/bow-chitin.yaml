@@ -6,30 +6,30 @@ group: Bows
 skill: Bows
 tier: Chitin
 damage:
-  pierce: 30.6
+  pierce: 36
 damage_max:
-  pierce: 40.8
+  pierce: 48
 stats:
   hands: Two handed
   knockback: 25
   backstab: x3
   durability: 100 (+50 per level)
   draw_stamina: 12 per second
-  secondary_stamina: 20
+  secondary_stamina: 25
   movement: -5%
   weight: 1.5
   max_level: 4
 recipe:
   yields: 1
   station: Fletcher Table
-  level: 2
+  level: 1
   materials:
   - Chitin
   - Bronze
   - Deer Hide
   - Finewood
   amounts:
-  - 12
+  - 15
   - 6
   - 4
   - 10
@@ -40,7 +40,7 @@ recipe:
   - Bear Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 3
+  - 4
   - 3
   - 2
   - 1

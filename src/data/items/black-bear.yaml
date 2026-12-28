@@ -4,7 +4,7 @@ mod: monstrum
 kind: creature
 group: Creatures
 creature:
-  health: 120
+  health: 200
   resist:
     blunt: normal
     slash: normal

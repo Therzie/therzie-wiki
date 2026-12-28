@@ -11,8 +11,8 @@ stats:
   weight: 0.1
 recipe:
   yields: 20
-  station: Fletcher Table
-  level: 5
+  station: Black Forge
+  level: 1
   materials:
   - Ashwood
   - Flametal

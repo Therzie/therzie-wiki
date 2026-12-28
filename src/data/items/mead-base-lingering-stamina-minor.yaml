@@ -12,8 +12,8 @@ recipe:
   level: 1
   materials:
   - Honey
-  - Blueberries
   - Onion
+  - Blueberries
   amounts:
   - 10
   - 10

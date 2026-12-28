@@ -91,6 +91,7 @@ export default defineConfig({
           label: 'TherzieLibrary',
           items: [
             { label: 'Console commands', link: '/library/console-commands/' },
+            { label: 'Changelog', link: '/library/changelog/' },
           ],
         },
         {

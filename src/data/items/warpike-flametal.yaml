@@ -6,9 +6,9 @@ group: Warpikes
 skill: Spears
 tier: Flametal
 damage:
-  pierce: 158
+  pierce: 150
 damage_max:
-  pierce: 176
+  pierce: 168
 stats:
   hands: One handed
   block_armor: 62

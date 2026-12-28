@@ -13,7 +13,7 @@ stats:
   block_armor: 1
   knockback: 18
   backstab: x3
-  durability: 43 (+18 per level)
+  durability: 49 (+21 per level)
   stamina: 8 / 9
   movement: -5%
   weight: 0.1
@@ -25,7 +25,7 @@ recipe:
   materials:
   - Bronze
   - Finewood
-  - Leather Scraps
+  - Razorback Tusk
   amounts:
   - 7
   - 3

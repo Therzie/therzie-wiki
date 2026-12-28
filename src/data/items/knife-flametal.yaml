@@ -6,11 +6,11 @@ group: Knives
 skill: Knives
 tier: Flametal
 damage:
-  slash: 52
-  pierce: 52
-damage_max:
   slash: 55
   pierce: 55
+damage_max:
+  slash: 61
+  pierce: 61
 stats:
   hands: One handed
   block_armor: 2

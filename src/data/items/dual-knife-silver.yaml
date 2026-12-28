@@ -10,11 +10,11 @@ damage:
   pierce: 25
   spirit: 8
 damage_max:
-  slash: 28
-  pierce: 28
+  slash: 31
+  pierce: 31
 stats:
   hands: Dual
-  block_armor: 20
+  block_armor: 16
   block_force: 10
   knockback: 10
   backstab: x6

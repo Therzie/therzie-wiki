@@ -9,8 +9,8 @@ damage:
   slash: 10
   pierce: 10
 damage_max:
-  slash: 13
-  pierce: 13
+  slash: 16
+  pierce: 16
 stats:
   hands: One handed
   block_armor: 2
@@ -28,15 +28,15 @@ recipe:
   materials:
   - Bone Fragments
   - Corewood
-  - Leather Scraps
+  - Fox Pelt
   amounts:
   - 6
   - 3
   - 2
   upgrade:
   - Bone Fragments
-  - Leather Scraps
-  - Greydwarf Shaman Trophy (level 4)
+  - Fox Pelt
+  - Snarler Trophy (level 4)
   upgrade_amounts:
   - 2
   - 1

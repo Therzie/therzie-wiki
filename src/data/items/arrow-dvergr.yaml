@@ -13,7 +13,7 @@ stats:
 recipe:
   yields: 20
   station: Fletcher Table
-  level: 5
+  level: 1
   materials:
   - Yggdrasil Wood
   - Refined Eitr

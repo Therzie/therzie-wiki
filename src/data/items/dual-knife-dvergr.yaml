@@ -10,11 +10,11 @@ damage:
   pierce: 42
   lightning: 10
 damage_max:
-  slash: 45
-  pierce: 45
+  slash: 48
+  pierce: 48
 stats:
   hands: Dual
-  block_armor: 20
+  block_armor: 24
   block_force: 10
   knockback: 10
   backstab: x6

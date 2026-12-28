@@ -3,7 +3,7 @@ prefab: MeadHealthLingeringMinor_TW
 mod: warfare
 kind: item
 group: Potions
-effect: 'Health regen: +15% for 5 min'
+effect: 'Health regen: +20% for 10 min'
 stats:
   weight: 1
   stack: 10

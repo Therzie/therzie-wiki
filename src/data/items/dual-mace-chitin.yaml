@@ -29,7 +29,7 @@ recipe:
   - Bronze
   - Leather Scraps
   amounts:
-  - 19
+  - 24
   - 9
   - 4
   upgrade:
@@ -39,7 +39,7 @@ recipe:
   - Troll Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 5
+  - 6
   - 5
   - 2
   - 1

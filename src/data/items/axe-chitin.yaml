@@ -31,7 +31,7 @@ recipe:
   - Bronze
   - Finewood
   amounts:
-  - 12
+  - 15
   - 6
   - 6
   upgrade:
@@ -40,7 +40,7 @@ recipe:
   - Greydwarf Brute Trophy (level 3)
   - Draugr Trophy (level 4)
   upgrade_amounts:
-  - 3
+  - 4
   - 3
   - 1
   - 1

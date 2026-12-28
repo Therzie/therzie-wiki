@@ -28,14 +28,14 @@ recipe:
   materials:
   - Bloodgold
   - Timberwood
-  - Moose Hide
+  - Snowmauler Pelt
   amounts:
   - 62
   - 31
   - 4
   upgrade:
   - Bloodgold
-  - Moose Hide
+  - Snowmauler Pelt
   - Liquid Frost (level 2)
   - Elaking Trophy (level 3)
   - Liquid Frost (level 3)
