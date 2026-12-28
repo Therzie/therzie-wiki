@@ -25,6 +25,7 @@ Upgrading from 1.9.x: make a backup of your world first. Your old Therzie.Warfar
 * Dvergr fists special: the sound is only heard close by instead of everywhere.
 * Bronze fists: the delayed hit sound also plays in the first world you load.
 * Quivers and Eitr Echo work better with other mods.
+* Chitin weapons are extra sharp: the Chitin swords, axes, battleaxe, scythe, fists, throwing axe, maces, battlehammer and sledge deal 15% of their slash or blunt damage as pierce instead (same total; config "5 - Balance / Chitin pierce share").
 * Multi-Shot: the arrows fly on like normal arrows instead of vanishing at the end of the lines (up to about 50 to 70 m when aimed up).
 * Warfare Fire and Ice and Monstrum Deep North are not supported with Warfare 2.0: they do not run on the current Valheim version.
 * Thanks to a detailed community bug report.
