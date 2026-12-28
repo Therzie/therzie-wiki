@@ -13,23 +13,21 @@ Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: setting
 
 **Early Access patch 1.04**
 
-* Requires TherzieLibrary 1.0.4.
-* Monstrum creatures no longer slide around on ice; they grip like the vanilla wolf.
-* The Frozen Greydwarf Shaman follows the "Remove frozen greydwarves" setting like the other frozen greydwarves (default: it stays).
-* Trophy positions moved: the Snarler, Razorback, Rotmaw, Frozen Soul, Snowmauler, Svalt, Asmodeus, Mistskitter, Thornbloom and Frostmaw trophies no longer share a place on the trophy screen with another trophy.
-* Typing in chat no longer makes you dismount.
-* Dying or logging out in the saddle no longer stops you from sitting on chairs or steering ships.
-* Vegvisirs to Vrykolathas and Svalt find a place in new worlds.
-* The bear death sound, the orange summon fire and the corpse explosion sound now reach every player nearby.
-* Missing models, sounds and effects filled in (stone golems, serpents and more).
-* The Ancient Shaman drops the normal items.
-* Fixed errors from the Snarler taunt and the Damned Soul footsteps.
-* Thanks to a detailed community bug report.
+* Requires TherzieLibrary 1.0.4
+* Fixed Monstrum creatures sliding around on ice
+* The Frozen Greydwarf Shaman now follows the Remove frozen greydwarves setting
+* Fixed trophies sharing a place on the trophy screen
+* Fixed dismounting when typing in chat, and chairs and ships not working after dying in the saddle
+* Fixed the Vegvisirs to Vrykolathas and Svalt not finding a place in new worlds
+* Fixed missing models, sounds and effects (stone golems, serpents and more)
+* Fixed Ancient Shaman drops
+* Fixed errors from the Snarler and Damned Soul
+* Thanks to the community for a detailed bug report
 
 **Early Access patch 1.03**
 
-* Requires TherzieLibrary 1.0.3.
-* The Svalt temple no longer makes a burial chamber in the next zone flicker dark.
+* Requires TherzieLibrary 1.0.3
+* Fixed the Svalt temple making a burial chamber in the next zone flicker dark
 
 **Early Access patch 1.02**
 

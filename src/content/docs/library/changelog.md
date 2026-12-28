@@ -7,15 +7,15 @@ Every Library release, newest first. The same text ships as CHANGELOG.md with th
 
 ## 1.0.4
 
-* Crafting filter works with a controller again (the panel failed to build, so the Craftable toggle did nothing).
-* Next to a Warfare older than 2.0 the game loads again instead of stopping with a duplicate item error; the log tells you to update Warfare.
-* Skill books of More World Locations find the Scythes and Throwing skills.
-* Thanks to a detailed community bug report.
+* Fixed the crafting filter with a controller
+* Fixed the game not loading next to a Warfare older than 2.0, the log now tells you to update Warfare
+* Skill books of More World Locations now find the Scythes and Throwing skills
+* Thanks to the community for a detailed bug report
 
 ## 1.0.3
 
-* Attempt to fix the freeze of several minutes on native Linux at startup and when joining a server 🙏
-* The vanilla achievement for crafting every weapon can be done again: Warfare and Wizardry weapons no longer count, or, with their new config option, only they count.
+* Attempt to fix the long freeze on native Linux at startup and when joining a server 🙏
+* Fixed the vanilla craft all weapons achievement, with a new config to count only Warfare or Wizardry weapons
 
 ## 1.0.2
 

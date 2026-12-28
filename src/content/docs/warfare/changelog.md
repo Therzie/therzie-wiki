@@ -11,35 +11,31 @@ Upgrading from 1.9.x: make a backup of your world first. Your old Therzie.Warfar
 
 ## 2.0.3
 
-* Requires TherzieLibrary 1.0.4.
-* Melee weapons hit creatures on slopes and at head height again: Warfare swords, axes, clubs, knives, polearms, spears and fists use the same attack heights as vanilla since Valheim 1.0.
-* Animation effects play once instead of twice, so some attacks may sound a bit quieter.
-* Nord battleaxes can fell the Deep North trees (tool tier 6, like the Nord axes).
-* Rotten Draugr Cape has a new effect, "Rotting flesh": creatures that hit you in melee take poison damage (5, +2 per quality level; config "5 - Balance"). The old shorter poison effect is removed.
-* Rotten Draugr Cape can be upgraded at the Forge of Potential.
-* Fortress chests no longer delete items you put in them; they only refill when empty.
-* Pickaxe arrows and bolts dig again.
-* Thrown axes keep spinning at high frame rates.
-* Moder greatbow icicle impacts no longer stay in the world.
-* Fletcher Table ring is no longer pink.
-* Dvergr fists special: the sound is only heard close by instead of everywhere.
-* Bronze fists: the delayed hit sound also plays in the first world you load.
-* Quivers and Eitr Echo work better with other mods.
-* Chitin weapons are extra sharp: the Chitin swords, axes, battleaxe, scythe, fists, throwing axe, maces, battlehammer and sledge deal 15% of their slash or blunt damage as pierce instead (same total; config "5 - Balance / Chitin pierce share").
-* Multi-Shot: the arrows fly on like normal arrows instead of vanishing at the end of the lines (up to about 50 to 70 m when aimed up).
-* Runeforge Rune Power: buttons above the action button to choose the source (from trophies, up from the level below, down from the level above), so converting Rune Power I, II and III is easy to find.
-* Runes and essences crafted at the Runeforge (also Thunderblood and Frostfire) now count for the "craft all items" achievement.
-* New config "2 - Gameplay / Grappling hook in the Ashlands Fortress" (default off): turn it on to let the vanilla Grappling Hook attach to the fortress walls again.
-* Warfare Fire and Ice and Monstrum Deep North are not supported with Warfare 2.0: they do not run on the current Valheim version.
-* Thanks to a detailed community bug report.
+* Requires TherzieLibrary 1.0.4
+* Fixed melee weapons missing creatures on slopes and at head height
+* Fixed animation effects playing twice
+* Fixed Nord battleaxes not being able to chop Deep North trees
+* Rotten Draugr Cape has a new effect, Rotting flesh: melee attackers take poison damage. The cape can now also be upgraded
+* Fixed Fortress chests deleting items you put in them
+* Fixed pickaxe arrows and bolts not digging
+* Fixed several effect, sound and icon bugs (thrown axes, Moder greatbow, Fletcher Table, fists)
+* Better compatibility of quivers and Eitr Echo with other mods
+* Chitin weapons now deal 15% of their damage as pierce
+* Multi-Shot arrows now fly on like normal arrows
+* Added buttons to convert Rune Power I, II and III at the Runeforge
+* Runes and essences crafted at the Runeforge now count for the craft all items achievement
+* Added a config to allow the Grappling Hook in the Ashlands Fortress (off by default)
+* Added a config to turn off the Warfare axe tiers for trees and go back to vanilla
+* Warfare Fire and Ice and Monstrum Deep North are not supported with Warfare 2.0
+* Thanks to the community for a detailed bug report
 
 ## 2.0.2
 
-* Requires TherzieLibrary 1.0.3.
-* The vanilla achievement for crafting every weapon can be done again. New config option "Craft all weapons achievement": Vanilla (Warfare weapons do not count; a vanilla weapon Warfare hides counts when you make it the Warfare way, e.g. a Bloodstone socketed at the Runeforge or the Warfare Iron Sledge) or Warfare (only the Warfare weapons count).
-* Build camera mods keep their range with the Long Arm infusion.
-* Bows, greatbows and crossbows: the right mouse zoom (crossbow: the sight) turns into a normal block when an enemy is close in front of you (within 4 m), and zooms again once it is 5.5 m away, also while you keep both buttons held.
-* Multi-Shot: the arrows fan out 35% narrower, the bow only trembles once the charge is full, and the cape no longer shakes or clips through the armour while charging.
+* Requires TherzieLibrary 1.0.3
+* Fixed the vanilla craft all weapons achievement, with a new config to count vanilla or Warfare weapons
+* Fixed build camera mods losing their range with the Long Arm infusion
+* Bows and crossbows switch from zoom to block when an enemy is close
+* Multi-Shot: narrower fan and less shaking while charging
 
 ## 2.0.1
 
