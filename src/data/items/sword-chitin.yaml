@@ -6,9 +6,11 @@ group: Swords
 skill: Swords
 tier: Chitin
 damage:
-  slash: 45
+  slash: 38.25
+  pierce: 6.75
 damage_max:
-  slash: 63
+  slash: 53.55
+  pierce: 9.45
 stats:
   hands: One handed
   block_armor: 17

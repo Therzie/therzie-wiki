@@ -116,6 +116,11 @@ GROUP_ORDER = ["Swords", "Dual swords", "Bastard swords", "Claymores", "Knives",
                "Fists", "Throwing axes", "Javelins", "Bombs", "Bows", "Greatbows", "Crossbows", "Arrows", "Bolts", "Shields", "Pickaxes",
                "Scythes"]   # last: new in 2.0, keeps the row numbers of the other groups
 TIER_ORDER = list(TIER_BIOME)
+# Warfare ChitinPierce.cs: these Chitin weapons deal 15% of slash/blunt as pierce (config "5 - Balance / Chitin pierce share", default)
+CHITIN_SHARE = 0.15
+CHITIN_PIERCE = {"SwordChitin_TW", "DualSwordChitin_TW", "BastardChitin_TW", "ClaymoreChitin_TW", "AxeChitin_TW", "DualAxeChitin_TW",
+                 "BattleaxeChitin_TW", "ScytheChitin_TW", "FistChitin_TW", "ThrowAxeChitin_TW",
+                 "MaceChitin_TW", "DualMaceChitin_TW", "BattlehammerChitin_TW", "SledgeChitin_TW"}
 DAMAGES = ["blunt", "slash", "pierce", "chop", "pickaxe", "fire", "frost", "lightning", "poison", "spirit"]
 ITEM_TYPE = {3: "One handed", 14: "Two handed", 22: "Two handed", 4: "Two handed", 5: "Shield", 9: "Ammo", 19: "Tool"}
 
@@ -302,6 +307,15 @@ for prefab, s in sorted(stats.items()):
     maxq = int(s.get("m_maxQuality", 1) or 1)
     dmg = {t: num(s[f"m_damages.m_{t}"]) for t in DAMAGES if s.get(f"m_damages.m_{t}")}
     per = {t: s.get(f"m_damagesPerLevel.m_{t}", 0) for t in dmg}
+    if prefab in CHITIN_PIERCE:   # the mod moves this share of slash/blunt to pierce at runtime (ChitinPierce.cs); the dump holds the prefab values
+        for d in (dmg, per):
+            moved = 0
+            for t in ("slash", "blunt"):
+                if d.get(t):
+                    moved += d[t] * CHITIN_SHARE
+                    d[t] *= 1 - CHITIN_SHARE
+            if moved: d["pierce"] = d.get("pierce", 0) + moved
+        dmg = {t: num(v) for t, v in dmg.items()}
     it = {"name": names[prefab]["name"], "prefab": prefab, "mod": "warfare", "kind": kind, "group": group}
     sk = "Scythes" if group == "Scythes" else SKILL.get(s.get("m_skillType"))   # own skill, its id is a hash
     if sk and kind != "shield": it["skill"] = sk

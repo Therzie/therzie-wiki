@@ -6,9 +6,11 @@ group: Sledges
 skill: Clubs
 tier: Chitin
 damage:
-  blunt: 56
+  blunt: 47.6
+  pierce: 8.4
 damage_max:
-  blunt: 74
+  blunt: 62.9
+  pierce: 11.1
 stats:
   hands: Two handed
   block_armor: 22
