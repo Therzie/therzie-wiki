@@ -25,6 +25,8 @@ Upgrading from 1.9.x: make a backup of your world first. Your old Therzie.Warfar
 * Dvergr fists special: the sound is only heard close by instead of everywhere.
 * Bronze fists: the delayed hit sound also plays in the first world you load.
 * Quivers and Eitr Echo work better with other mods.
+* Multi-Shot: the arrows fly on like normal arrows instead of vanishing at the end of the lines (up to about 50 to 70 m when aimed up).
+* Warfare Fire and Ice and Monstrum Deep North are not supported with Warfare 2.0: they do not run on the current Valheim version.
 * Thanks to a detailed community bug report.
 
 ## 2.0.2
@@ -33,15 +35,12 @@ Upgrading from 1.9.x: make a backup of your world first. Your old Therzie.Warfar
 * The vanilla achievement for crafting every weapon can be done again. New config option "Craft all weapons achievement": Vanilla (Warfare weapons do not count; a vanilla weapon Warfare hides counts when you make it the Warfare way, e.g. a Bloodstone socketed at the Runeforge or the Warfare Iron Sledge) or Warfare (only the Warfare weapons count).
 * Build camera mods keep their range with the Long Arm infusion.
 * Bows, greatbows and crossbows: the right mouse zoom (crossbow: the sight) turns into a normal block when an enemy is close in front of you (within 4 m), and zooms again once it is 5.5 m away, also while you keep both buttons held.
-* Multi-Shot: the cape no longer shakes or clips through the armour while charging.
-* Multi-Shot: the arrows fan out 35% narrower.
-* Multi-Shot: the bow only trembles once the charge is full.
+* Multi-Shot: the arrows fan out 35% narrower, the bow only trembles once the charge is full, and the cape no longer shakes or clips through the armour while charging.
 
 ## 2.0.1
 
 * Requires TherzieLibrary 1.0.1.
-* New bow secondary **Multi-Shot** (Bronze bow and up, vanilla Huntsman bow and up): charge to fire a fan of 3 to 7 arrows; reach and damage grow with the charge.
-* Eagle Eye removed.
+* New bow secondary **Multi-Shot** (Bronze bow and up, vanilla Huntsman bow and up) replaces Eagle Eye: charge to fire a fan of 3 to 7 arrows; reach and damage grow with the charge.
 * Bows no longer lose 15% base damage.
 * Fletcher Table needs 4 Bronze; Meadows and Bone tier bows and ammo are back at the Workbench.
 * Every scythe has its own description.

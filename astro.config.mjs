@@ -72,6 +72,7 @@ export default defineConfig({
             { label: 'Items', link: '/monstrum/items/' },
             { label: 'Locations', link: '/monstrum/locations/' },
             { label: 'Changelog', link: '/monstrum/changelog/' },
+            { label: 'Changelog 2.0 (Early Access)', link: '/monstrum/changelog-2-0/' },
           ],
         },
         {
