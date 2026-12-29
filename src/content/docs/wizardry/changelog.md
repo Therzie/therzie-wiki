@@ -9,60 +9,38 @@ Every Wizardry release, newest first. The same text ships as CHANGELOG.md with t
 Since 1.3.0 there is no need to delete your Therzie.Wizardry.cfg anymore: values you never changed follow the new defaults, your own changes are kept.
 :::
 
+## 1.3.1
+
+* Server and players all need 1.3.1
+* Lowered set eitr to 10, 15, 20, 25 and 30, and the vanilla Eitr-weave (30) and Embla (35) sets now give set eitr too
+* Fixed staff bases missing creatures on slopes and at head height
+* Fixed Wizardry creatures sliding around on ice
+* Fixed the run stamina bonuses of circlets, the Speed potion and the speed scroll
+* Fixed the Fenring Mage spawning underground
+* Fixed sheep bites doing nothing
+* Mushrooms can now be harvested with a scythe
+* Fixed spell circles and roots staying behind, and spell sounds playing twice
+* Fixed pink effects and missing sounds
+* Staffs now keep eitr cost reductions from other mods like Epic Loot
+* Fixed ovens and fermenters getting duplicate entries
+* Thanks to the community for a detailed bug report
+
 ## 1.3.0
 
-**Highlights**
-* Capes work again: all five mage capes now use the new cloth of Valheim 1.0
-* A full mage set now gives you 20 to 40 eitr, even without food
-* More mushrooms in the wild, and they grow back faster
-* Many recipe fixes, and cheaper upgrades for robes, circlets and staffs
-
-**Before you update**
-* Server and players all need 1.3.0. Older versions cannot join
-* You no longer have to delete your config: values you never changed get the new defaults, and your own changes stay
-
-**Eitr and staffs**
-* New: a full set (hood or enchanted circlet, robe and jersey) gives base eitr. Novice 20, Scholar 25, Magus 30, Wizard 35, Electromancer 40. You can change it per set in the config, under `2 - Set eitr`
-* Fixed the eitr cost of the secondary attack. Since Valheim 1.0 the game charged the lower cost of the primary attack, now all five elemental staffs use their own cost again. Your primary attack works on set eitr alone, for the secondary you want to eat something
-
-**Mushrooms**
-* Witcheye, Deathcap, Wizardbutter and Devilstongue now grow in groups of 2 to 3, spread over the biome. You will find two to three times as many
-* Picked wild mushrooms grow back after 4 hours (was 12 to 20)
-* The new groups only appear in areas nobody has explored yet
-
-**Upgrading**
-* Robes cost about half the metal per upgrade, and enchanted circlets cost less too
-* The five elemental staffs and the Firestarter need 1 scroll per upgrade (was 2), and the Tempest Staff no longer asks for Gjall trophies
-* The Novice set, the Evergrowth Staff and the enchanted Bronze Circlets can now be fully upgraded in the Black Forest
-* Enchanted Iron and Silver Circlets and the Firestarter no longer need a crafting station level from a later biome
-
-**Recipes**
-* Electromancer Robe: Carapace and Scale Hide instead of Black Metal and Lox Pelt
-* Electromancer Cape: Feathers instead of Needles
-* Magical Carapace Ring: 4 Queen shards instead of a Bilebag
-* Magus Cape: 4 Silver (was 1)
-* Mountain Buffet: Freeze Gland instead of Serpent Meat
-* Plains Buffet: needs a level 4 Cauldron, like the soup of the Plains
-* Honey Glazed Eitr Berry: 3 Honey (was 6)
-* Enchanted Carapace Circlets: 16 armor (was 14), the same as the hood
-* With Monstrum installed, the Bronze Hunter and Sneak Circlets ask for its materials only when you craft them, not for every upgrade
-
-**Serving Tray**
-* All soups, plates and desserts of Wizardry can now be placed on your table with the Serving Tray, like the dishes of Valheim
-
-**Languages**
-* New: European Portuguese
-* Brazilian Portuguese: two missing texts added
-* The Speed potion text now shows its real duration of 60 seconds (English and Chinese said 16)
-* The Magical Carapace Ring text now says +7 blood magic, the bonus the ring really gives (it said +5)
-* The Stoneskin potion text now names pierce too, the resistance it already gave
-
-**Fixes**
-* Fixed boss shards being added to the boss drops again every time you loaded a world in the same game session
-* Fixed recipes that looked for gems that no longer exist when other mods of mine are installed
-* Fixed a spawned Gnarly Staff base not working as an ingredient
-* Potions and scrolls: one active Wizardry potion no longer blocks all others for its whole duration (an Oxen potion blocked them for 30 minutes). Instead, after a buff potion you wait 5 minutes before the next one, and after a scroll 5 minutes before the next scroll. Eitr meads and rejuvenation potions work like the meads of Valheim
-* Arcane scroll 'Destruction': gives the +10% fire, frost and lightning its text shows. Before, elemental magic got a second 10% on top
+* Server and players all need 1.3.0, and you no longer have to delete your config
+* Fixed the mage capes for the new cloth of Valheim 1.0
+* A full mage set now gives base eitr (20 to 40, configurable)
+* Fixed the eitr cost of the secondary attack of the elemental staffs
+* More mushrooms in the wild in groups of 2 to 3 (only in unexplored areas), and they grow back after 4 hours
+* Cheaper upgrades for robes, circlets, staffs and the Firestarter, and the Novice set can be fully upgraded in the Black Forest
+* Fixed and changed several recipes (Electromancer Robe and Cape, Magical Carapace Ring, Magus Cape, buffets, Honey Glazed Eitr Berry)
+* Enchanted Carapace Circlets give 16 armor, like the hood
+* Wizardry food can now be placed with the Serving Tray
+* Added European Portuguese and fixed several texts
+* Changed potions: after a buff potion or scroll you wait 5 minutes before the next one
+* Fixed boss shards being added again after every world load
+* Fixed recipes asking for gems that no longer exist and the Gnarly Staff base not working
+* Fixed the Arcane scroll Destruction giving double elemental magic
 
 ## 1.2.3
 

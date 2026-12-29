@@ -6,9 +6,11 @@ group: Bastard swords
 skill: Swords
 tier: Chitin
 damage:
-  slash: 55
+  slash: 46.75
+  pierce: 8.25
 damage_max:
-  slash: 73
+  slash: 62.05
+  pierce: 10.95
 stats:
   hands: Two handed
   block_armor: 22

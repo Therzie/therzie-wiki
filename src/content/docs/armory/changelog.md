@@ -9,20 +9,32 @@ Every Armory release, newest first. The same text ships as CHANGELOG.md with the
 Please always delete/move your old Therzie.Armory.cfg file to apply the latest changes!
 :::
 
+## 1.5.1
+
+* Requires TherzieLibrary 1.0.4, server and players all need 1.5.1
+* Fixed the version check on some servers saying 1.4.3
+* Fixed upgrading armor giving a weaker piece
+* Fixed crafting using up the armor you are wearing
+* Fixed missing frost resistance on the Vidar and Fenrir chests
+* Every Fenrir piece now gives +3% movement speed, like the vanilla Fenris set
+* Fixed run stamina set bonuses (Stag, Fenrir, Hunter, Rogue and Legion)
+* Fixed the Stag jump bonus and the Iron Rogue Knives bonus
+* Fixed the Hunter hoods showing hair and the Blackmetal Raider Helmet missing its spikes
+* Fixed the Armory not counting forge improvements further away
+* Fixed the Monstrum material swap ignoring your config amounts
+* Thanks to the community for a detailed bug report
+
 ## 1.5.0
 
-* Made compatible with Warfare 2.0.0 and the new TherzieLibrary. Only TherzieLibrary is required: Armory now runs without Warfare, the library spawns and drops the materials Armory needs (Dark Crystal veins, Dark Crystal, Rotten Pelt, Lox Bone, Troll Bone and Black Jute) under the same names
-* Fixed the Carapace-reinforced Assassin's Hood, Fenrir Hood and Warrior's Skullcage asking for Venomous Fang, an item that no longer exists: they now use Mandible, like the Carapace-reinforced Raider Helmet
-* Fixed upgrade costs that were twice as high as the rest of their set: Blackmetal-reinforced Raider Helmet (Black Metal 25 to 12), Iron-reinforced Raider Trousers (Iron 12 to 6), Flametal-reinforced Halberdier's Greaves (Eitr 8 to 4)
-* Evened out three more upgrade costs with the rest of their set: Carapace-reinforced Vidar Visage (Dark Crystal 4 to 3), Frosted Leather Hunting Hood (Wolf Fang 4 to 3), Flametal-reinforced Vidar Hide Leggings (Flametal 12 to 15)
-* Without Monstrum, the Razorback set and the Silver and Blackmetal Hunter pieces ask Troll Hide, Bone Fragments, Wolf Pelt or Needle instead of the Monstrum materials (before, those costs fell away and the Razorback chest cost only Bronze). With Monstrum nothing changes
-* Fixed Gjalls getting one more Bilebag drop every time a world was loaded in the same game session
-* Fixed the spelling of the Assassin's set (was "Assasin's"). The config sections of these 15 items are renamed with it
-* Added Japanese, Traditional Chinese, Turkish and European Portuguese translations
-* Completed the French, Italian, Korean, Brazilian Portuguese, Spanish and Thai translations (18 to 27 texts were still English in each)
-* Updated the set bonus percentages in the Chinese, French, German, Italian, Korean, Polish, Brazilian Portuguese, Spanish and Thai texts: they still showed the values from before the rebalance
-* Renamed the Brazilian Portuguese file to Armory.Portuguese_Brazilian.yml: under its old name the game never loaded it (you can delete an old Armory.Portuguese.yml)
-* New README with a first look at Armory 2.0: completely new, custom made armor sets are on their way!
+* Made compatible with Warfare 2.0.0 and the new TherzieLibrary, both are required
+* Fixed recipes asking for Venomous Fang, they now use Mandible
+* Fixed and evened out the upgrade costs of several pieces
+* Without Monstrum, its materials are now replaced by vanilla ones instead of falling away
+* Fixed Gjalls dropping more Bilebags after every world load
+* Fixed the spelling of the Assassin's set (its config sections are renamed)
+* Added Japanese, Traditional Chinese, Turkish and European Portuguese, and completed the other translations
+* Fixed the Brazilian Portuguese translation not loading (you can delete an old Armory.Portuguese.yml)
+* New README with a first look at Armory 2.0
 
 ## 1.4.3
 

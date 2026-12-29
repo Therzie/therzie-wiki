@@ -6,9 +6,11 @@ group: Fists
 skill: Fists
 tier: Chitin
 damage:
-  slash: 37
+  slash: 31.45
+  pierce: 5.55
 damage_max:
-  slash: 49
+  slash: 41.65
+  pierce: 7.35
 stats:
   hands: Dual
   block_armor: 9 (+1 per level)

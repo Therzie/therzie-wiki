@@ -9,6 +9,32 @@ Every Monstrum release, newest first. The same text ships as CHANGELOG.md with t
 Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: settings you changed are kept, there is no need to delete it anymore.
 :::
 
+## 1.7.3
+
+* Requires TherzieLibrary 1.0.4
+* Fixed Monstrum creatures sliding around on ice
+* The Frozen Greydwarf Shaman now follows the Remove frozen greydwarves setting
+* Fixed trophies sharing a place on the trophy screen
+* Fixed dismounting when typing in chat, and chairs and ships not working after dying in the saddle
+* Fixed the Vegvisirs to Vrykolathas and Svalt not finding a place in new worlds
+* Fixed missing models, sounds and effects (Vrykolathas' altar, stone golems, serpents and more)
+* Fixed Ancient Shaman drops
+* Fixed errors from the Rotting Elk, Snarler and Damned Soul
+* monstrum_locations no longer removes tamed animals
+* Thanks to the community for a detailed bug report
+
+## 1.7.2
+
+* Requires TherzieLibrary 1.0.3
+* Fixed the Svalt temple making a burial chamber in the next zone flicker dark
+
+## 1.7.1
+
+* Requires TherzieLibrary 1.0.1.
+* Razorback and Black Bear hit harder and have 200 health.
+* Snowmauler pet hearts fixed.
+* Less lag at the Svalt temple.
+
 ## 1.7.0
 
 **Highlights**

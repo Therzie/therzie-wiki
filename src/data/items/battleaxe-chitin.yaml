@@ -6,11 +6,13 @@ group: Battleaxes
 skill: Axes
 tier: Chitin
 damage:
-  slash: 53
+  slash: 45.05
   chop: 39
+  pierce: 7.95
 damage_max:
-  slash: 71
+  slash: 60.35
   chop: 46.5
+  pierce: 10.65
 stats:
   hands: Two handed
   block_armor: 22

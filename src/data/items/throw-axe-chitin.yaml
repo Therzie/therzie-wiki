@@ -5,10 +5,12 @@ kind: weapon
 group: Throwing axes
 tier: Chitin
 damage:
-  slash: 26
+  slash: 22.1
   chop: 30
+  pierce: 3.9
 damage_max:
-  slash: 35
+  slash: 29.75
+  pierce: 5.25
 stats:
   hands: One handed
   block_armor: 1

@@ -6,11 +6,13 @@ group: Dual axes
 skill: Axes
 tier: Chitin
 damage:
-  slash: 50
+  slash: 42.5
   chop: 40
+  pierce: 7.5
 damage_max:
-  slash: 65
+  slash: 55.25
   chop: 49
+  pierce: 9.75
 stats:
   hands: Dual
   block_armor: 17

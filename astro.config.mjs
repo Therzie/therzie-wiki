@@ -72,6 +72,7 @@ export default defineConfig({
             { label: 'Items', link: '/monstrum/items/' },
             { label: 'Locations', link: '/monstrum/locations/' },
             { label: 'Changelog', link: '/monstrum/changelog/' },
+            { label: 'Changelog 2.0 (Early Access)', link: '/monstrum/changelog-2-0/' },
           ],
         },
         {
@@ -91,6 +92,7 @@ export default defineConfig({
           label: 'TherzieLibrary',
           items: [
             { label: 'Console commands', link: '/library/console-commands/' },
+            { label: 'Changelog', link: '/library/changelog/' },
           ],
         },
         {

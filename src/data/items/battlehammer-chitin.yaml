@@ -6,9 +6,11 @@ group: Battlehammers
 skill: Clubs
 tier: Chitin
 damage:
-  blunt: 52
+  blunt: 44.2
+  pierce: 7.8
 damage_max:
-  blunt: 70
+  blunt: 59.5
+  pierce: 10.5
 stats:
   hands: Two handed
   block_armor: 22

@@ -6,9 +6,11 @@ group: Maces
 skill: Clubs
 tier: Chitin
 damage:
-  blunt: 45
+  blunt: 38.25
+  pierce: 6.75
 damage_max:
-  blunt: 63
+  blunt: 53.55
+  pierce: 9.45
 stats:
   hands: One handed
   block_armor: 17

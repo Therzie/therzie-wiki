@@ -6,9 +6,11 @@ group: Scythes
 skill: Scythes
 tier: Chitin
 damage:
-  slash: 51
+  slash: 43.35
+  pierce: 7.65
 damage_max:
-  slash: 75
+  slash: 63.75
+  pierce: 11.25
 stats:
   hands: Two handed
   block_armor: 16
