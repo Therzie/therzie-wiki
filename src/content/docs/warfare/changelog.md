@@ -9,6 +9,14 @@ Every Warfare release, newest first. The same text ships as CHANGELOG.md with th
 Upgrading from 1.9.x: make a backup of your world first. Your old Therzie.Warfare.cfg is kept as Therzie.Warfare.cfg.1.9.bak and a fresh config is written on the first start.
 :::
 
+## 2.0.4
+
+* Fixed two Rotten Draugr Capes poisoning each other endlessly in PvP
+* Fixed Fortress chests not refilling for other players with Multi User Chest
+* Fixed the fists secondary attack missing small and flying creatures
+* Multi-Shot deals less damage when released without charging
+* Renamed leftover Eitr Infusion texts to Runeforge
+
 ## 2.0.3
 
 * Requires TherzieLibrary 1.0.4

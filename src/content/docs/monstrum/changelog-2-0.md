@@ -11,6 +11,12 @@ Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: setting
 
 ## 2.0.0
 
+**Early Access patch 1.05**
+
+* Fixed missing Obsidian Golem throw and block sounds
+* Fixed Hel's Wraith and other creatures dropping items without their sparkle
+* Asmodeus is heavier and harder to push around
+
 **Early Access patch 1.04**
 
 * Requires TherzieLibrary 1.0.4

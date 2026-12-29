@@ -9,6 +9,11 @@ Every Armory release, newest first. The same text ships as CHANGELOG.md with the
 Please always delete/move your old Therzie.Armory.cfg file to apply the latest changes!
 :::
 
+## 1.5.2
+
+* Server and players all need 1.5.2
+* Fixed upgrades making armor weaker in some cases
+
 ## 1.5.1
 
 * Requires TherzieLibrary 1.0.4, server and players all need 1.5.1
