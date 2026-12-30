@@ -1,0 +1,88 @@
+---
+title: Svält
+description: Svält, The Nightmare Unsealed, the Black Forest mini-boss of Monstrum 2.0. The blood-sealed temple, his phases and attacks, and his drops.
+---
+
+import ItemIcon from '../../../components/ItemIcon.astro';
+
+:::note[Early Access]
+This page describes Monstrum 2.0 Early Access. Svält in Monstrum 1.7 is on [his 1.7 page](../../items/boss-svalt/).
+:::
+
+<ItemIcon prefab="TrophySvalt_TW" name="Svält" biome="Black Forest" />
+
+Svält, **The Nightmare Unsealed**, is the Devourer of Dreams and the mini-boss of the Black Forest. The files and the config spell his name Svalt.
+
+| | |
+|---|---|
+| Prefab | `BossSvalt_TW` |
+| Biome | Black Forest |
+| Health | 2200 |
+| Weak to | Lightning |
+| Immune to | Fire |
+| Offering | Greydwarf Shaman Trophy x2 |
+| Drops | Svält Trophy (100%), [Hellblade Cleavers](../boss-weapons/#hellblade-cleavers) (7%) |
+
+## Finding and summoning him
+
+His altar is the Ancient Tomb (`AltarSvalt_TW`): a temple front with a gate, totems and a blood-sealed door, and a ritual chamber below it. A vegvisir in the Black Forest marks the nearest one on your map, and so does the runestone "The Devourer of Dreams.." at the altar. See [Locations](../locations/).
+
+1. Deal with the guardians outside (see below).
+2. Use the blood-sealed door. It slides open, stays open for 10 seconds and closes again by itself. It is never locked.
+3. In the ritual chamber, offer 2 Greydwarf Shaman Trophies at the Blood Magic Seal. Svält appears 12 seconds later.
+
+## The guardians
+
+A Blood Ritual Shaman and a Blood Ritual Brute guard the temple. They come back 15 minutes after they are killed, at level 1 to 3. The Shaman is there day and night, the Brute only at night.
+
+| Guardian | Health | Attacks |
+|---|---|---|
+| Blood Ritual Shaman (`BloodRitualShaman_TW`) | 120 | Root shot, root summon and slap |
+| Blood Ritual Brute (`BloodRitualBrute_TW`) | 200 | Swing, and a weapon slam of 45 blunt that hits an area in front of him every 10 s |
+
+Both drop what the vanilla Greydwarf Shaman and Greydwarf Brute drop.
+
+## The ritual chamber
+
+- A ring of fire closes around the floor while Svält is alive and a living player stands on it. Players outside can still walk in. Players inside cannot get out.
+- Standing behind the burning wall hurts: fire damage starts at 5 per second and doubles every 1.5 seconds.
+- The ring opens when no living player is left inside, or when Svält is dead.
+- Lava fissures in the floor deal 6 fire per second.
+- You cannot stand on the offering bowl.
+- He has his own fight music, and the braziers turn blood red during the fight.
+
+## Phases
+
+| Phase | Health | Time between attacks | What changes |
+|---|---|---|---|
+| 1 | Above 67% | At least 2.5 s | Bite, slap and antler attack |
+| 2 | 67% to 33% | At least 2 s | Message "Svält grows restless!". Grab bite and the Burning Hunger summon join. He runs faster. |
+| 3, Blood Frenzy | 33% and below | At least 1.5 s | Message "Svält enters a Blood Frenzy!". Leap Slam joins. He runs faster again. |
+
+## Attacks
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Bite | 51 slash + 5 fire | 5 s | Applies Crippling Bite: 40% slower for 8 s. |
+| Slap | 45 slash + 25 fire | 8 s | Strong knockback. |
+| Antler attack | 45 slash | 14 s | Very strong knockback. |
+| Grab bite (phase 2 and up) | 65 slash + 5 fire | 20 s | Cannot be blocked. Applies Pinned: you cannot move for 2 s. |
+| Leap Slam (phase 3) | 45 slash + 30 fire | 15 s | He leaps up to 12 m from 6 to 14 m away and hits everything within 4.5 m where he lands. Applies Crippling Bite. |
+| Summon Burning Hunger (phase 2 and up) | | 70 s | 1 or 2 rise beside him, at most 2 alive. |
+
+When you stand within 5 m he stands still and only turns to you in the last second before his next attack.
+
+## Burning Hunger
+
+| | |
+|---|---|
+| Prefab | `BurningHunger_TW` |
+| Health | 187.5 |
+| Weak to | Blunt, frost |
+| Resistant to | Pierce |
+| Immune to | Fire, poison |
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Fireball | 25 blunt + 35 fire | 8 s | From 5 to 12 m. Can be blocked. |
+| Fire nova | 35 fire | 7 s | Area around it. Cannot be blocked. |

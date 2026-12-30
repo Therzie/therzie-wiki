@@ -1,0 +1,61 @@
+---
+title: Asmodeus
+description: Asmodeus, The Hunger Below, the Meadows mini-boss of Monstrum 2.0. How to summon him, his phases and attacks, and his drops.
+---
+
+import ItemIcon from '../../../components/ItemIcon.astro';
+
+:::note[Early Access]
+This page describes Monstrum 2.0 Early Access. Asmodeus in Monstrum 1.7 is on [his 1.7 page](../../items/boss-asmodeus/).
+:::
+
+<ItemIcon prefab="TrophyAsmodeus_TW" name="Asmodeus" biome="Meadows" />
+
+Asmodeus, **The Hunger Below**, is a horned giant adder and the mini-boss of the Meadows.
+
+| | |
+|---|---|
+| Prefab | `BossAsmodeus_TW` |
+| Biome | Meadows |
+| Health | 800 |
+| Immune to | Poison, spirit |
+| Offering | Neck Trophy x2 |
+| Drops | Asmodeus Trophy (100%), [Viper Fangs](../boss-weapons/#viper-fangs) (6%) |
+
+## Finding and summoning him
+
+His arena is the Plaguetongue Shrine (`AltarAsmodeus_TW`), a walled ring of logs and boulders with a gate. A vegvisir in the Meadows marks the nearest one on your map, and so does the runestone "The Hungering One" in the arena. See [Locations](../locations/).
+
+Offer 2 Neck Trophies at the Ancient Viper Skull. Asmodeus appears 12 seconds later.
+
+## The arena
+
+- Venom pools on the floor deal 2 poison per second. The damage goes straight into the poison effect and skips armor. Poison resistance still helps.
+- The Neck bones lying around can be broken. Some drop Bone Fragments.
+- Asmodeus stays inside the wall. You are not locked in.
+- During the fight the weather turns to a grey green fog. In phase 2 it gets darker with a thunderstorm. He has his own fight music.
+
+## Phases
+
+| Phase | Health | Time between attacks | What changes |
+|---|---|---|---|
+| 1 | Above 50% | At least 3 s | |
+| 2 | 50% and below | At least 2 s | He enrages. Burrow and Venom Fan join his attacks. |
+
+When he enrages you see the message "Asmodeus is enraged!". A poison cloud hangs around him for 7 seconds and a ring of 8 poison puddles with bursts appears about 4.5 m around him. A puddle deals 7 poison per second in a 2 m radius for 7 seconds and cannot be blocked or dodged. A burst deals 10 poison in a 2 m radius.
+
+## Attacks
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Bite | 22 slash + 8 poison | 5 s | |
+| Leap bite | 26 pierce + 8 poison | 15 s | From 6 to 12 m. Only when you are in front of him with a clear path. He homes in during the leap. |
+| Spit | 25 poison | 14 s | From 3 to 9 m. Leaves a poison puddle and applies Crippling Poison. |
+| Tail slap | 24 blunt | 10 s | Only when you stand behind him. Throws you away. Can be blocked and dodged. |
+| Slam | 44 blunt | 16 s | Turns to you until it hits. |
+| Side slam | 32 blunt + 6 poison | 18 s | Hits all around him. |
+| Dive | 22 pierce + 6 poison | 10 s | Turns to you until it hits. |
+| Venom Fan (phase 2) | 14 poison | 16 s | 3 projectiles. Applies Crippling Poison. |
+| Burrow (phase 2) | 30 pierce + 8 poison | 18 s | Turns to you until it hits. |
+
+**Crippling Poison** lasts 8 seconds and makes you 40% slower.

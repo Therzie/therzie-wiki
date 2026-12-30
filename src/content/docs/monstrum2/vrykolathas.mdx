@@ -1,0 +1,72 @@
+---
+title: Vrykolathas
+description: Vrykolathas, The Reaper of Souls, the Swamp mini-boss of Monstrum 2.0. His graveyard arena, phases and attacks, and his drops.
+---
+
+import ItemIcon from '../../../components/ItemIcon.astro';
+
+:::note[Early Access]
+This page describes Monstrum 2.0 Early Access. Vrykolathas in Monstrum 1.7 is on [his 1.7 page](../../items/boss-vrykolathas/).
+:::
+
+<ItemIcon prefab="TrophyVrykolathas_TW" name="Vrykolathas" biome="Swamp" />
+
+Vrykolathas, **The Reaper of Souls**, is Hel's champion and the mini-boss of the Swamp.
+
+| | |
+|---|---|
+| Prefab | `BossVrykolathas_TW` |
+| Biome | Swamp |
+| Health | 4500 |
+| Weak to | Fire, lightning, spirit |
+| Resistant to | Frost |
+| Immune to | Poison |
+| Offering | Wraith Trophy x2 |
+| Drops | Vrykolathas Trophy (100%), [Blood Thirster](../boss-weapons/#blood-thirster) (6%) |
+
+## Finding and summoning him
+
+His arena is Hel's tribute (`AltarVrykolathas_TW`), a graveyard with a Hel statue on a raised floor with a moat around it. A vegvisir in the Swamp marks the nearest one on your map, and so does the runestone "The Phantom" in the arena. See [Locations](../locations/).
+
+Offer 2 Wraith Trophies at Hel's Brazier. You need both in one stack: with fewer nothing is taken. Vrykolathas appears 12 seconds later.
+
+## The arena
+
+- You cannot build in the arena.
+- The old graves can be dug up with a pickaxe. A grave gives 1 to 3 of these: Coins, Bone Fragments, Amber, Withered Bone. A dug grave has a 25% chance to raise a Draugr.
+- Wraiths spawn at the arena at night.
+- During the fight the weather turns to a dark mist, and he has his own fight music. In phase 3 the fog, the fires and the lights of the arena turn blood red.
+- When he dies, every Draugr he raised dies with him.
+
+## Phases
+
+| Phase | Health | Time between attacks | What changes |
+|---|---|---|---|
+| 1 | Above 66% | At least 3 s | |
+| 2 | 66% to 33% | At least 2.5 s | The Graves Answer, then Grave Hands joins. Corpse Rain can leave bloated corpses. |
+| 3, blood phase | 33% and below | At least 2 s | Lifesteal, blood bolts, Plague Volley, a stronger slap. |
+
+**The Graves Answer.** When phase 2 starts he rises into the air and a ward cuts the damage he takes to 20%. Two Draugr crawl out of the graves. The ward ends when both are dead, or after 20 seconds.
+
+**Blood phase.** In phase 3:
+
+- He heals 25% of the damage his hits deal to a player, at most 75 per hit.
+- A blood bolt that hurts a player heals him 75, once per volley. A full block denies the heal.
+- All his poison damage becomes blunt damage.
+- His bolts leave blood pools instead of poison pools. Standing in one gives Blood Soaked: you take 30% more damage from him.
+
+## Attacks
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Slap | 70 slash | 6 s | Phase 3: 90 slash every 5 s, faster and with more knockback. |
+| Undead Bolt | 30 pierce + 20 poison | 20 s | From 6 to 15 m. Leaves a poison pool for 6 s. Blocking does not stop the poison. Phase 3: 50 pierce, no poison, leaves a blood pool. |
+| Soul Chain | 15 pierce | 30 s | From 5 to 12 m. Drags you to him. A block does not stop it, a dodge roll does. |
+| Corpse Rain | 60 blunt + 20 poison per corpse | 30 s | 7 to 9 marks appear within 5 m of you, and a corpse lands on each 1.2 s later. Cannot be blocked, can be dodged. |
+| Grave Hands (phase 2 and up) | 25 blunt + 15 poison | 25 s | 8 hands rise in a ring around you and close in. Jump or roll out. A hit applies Grasp of the Dead. |
+| Raise the Dead | | 60 s | Phase 1: one Draugr. Phase 2: two Draugr. Phase 3: one Draugr Elite. At most 3 alive. |
+| Plague Volley (phase 3) | 25 pierce per bolt | 18 s | 3 bolts in a fan. |
+
+**Bloated corpses.** From phase 2, 40% of the corpses of Corpse Rain stay behind as a bloated corpse. It bursts after 4 seconds for 30 blunt + 30 poison in a 3 m radius. It has 30 health: kill it first and it pops without harm.
+
+**Grasp of the Dead** roots you for 1.5 seconds, then your speed comes back over 2 seconds. While rooted, dodging costs double stamina.

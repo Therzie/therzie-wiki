@@ -1,0 +1,336 @@
+---
+title: Creatures
+description: Every creature of Monstrum 2.0 by biome, with health, spawn rules, behaviour, attacks and drops.
+---
+
+import ItemIcon from '../../../components/ItemIcon.astro';
+
+:::note[Early Access]
+This page describes Monstrum 2.0 Early Access. The creatures of Monstrum 1.7 are under [Monstrum, Creatures](../../monstrum/).
+:::
+
+Spawn chances are the defaults. Every creature can be turned off and its spawn chance changed in the [config](../config/). The mini-bosses have their own pages: [Asmodeus](../asmodeus/), [Svält](../svalt/), [Vrykolathas](../vrykolathas/) and [Runehorn](../runehorn/).
+
+| | Creature | Biome | Health | Tameable | Mount |
+|---|---|---|---|---|---|
+| <ItemIcon prefab="TrophyFox_TW" name="Snarler" biome="Meadows" size={36} /> | [Snarler](#snarler) | Meadows | 60 | Yes | |
+| <ItemIcon prefab="TrophyBlackBear_TW" name="Duskclaw" biome="Black Forest" size={36} /> | [Duskclaw](#duskclaw) | Black Forest | 200 | Yes | Yes |
+| <ItemIcon prefab="TrophyRazorback_TW" name="Razorback" biome="Black Forest" size={36} /> | [Razorback](#razorback) | Black Forest | 200 | Yes | Yes |
+| <ItemIcon prefab="TrophyShark_TW" name="Bloodgill" biome="Ocean" size={36} /> | [Bloodgill](#bloodgill) | Ocean | 380 | | |
+| <ItemIcon prefab="TrophyRottingElk_TW" name="Rotting Elk" biome="Swamp" size={36} /> | [Rotting Elk](#rotting-elk) | Swamp | 140 | | |
+| <ItemIcon prefab="TrophyRotmaw_TW" name="Rotmaw" biome="Swamp" size={36} /> | [Rotmaw](#rotmaw) | Swamp | 190 | | |
+| <ItemIcon prefab="TrophyGrizzlyBear_TW" name="Ridgebreaker" biome="Mountains" size={36} /> | [Ridgebreaker](#ridgebreaker) | Mountains | 640 | Yes | Yes |
+| <ItemIcon prefab="TrophyObsidianGolem_TW" name="Obsidian Golem" biome="Mountains" size={36} /> | [Obsidian Golem](#obsidian-golem) | Mountains | 600 | | |
+| <ItemIcon prefab="TrophyProwler_TW" name="Prowler" biome="Plains" size={36} /> | [Prowler](#prowler) | Plains | 335 | Yes | Yes |
+| <ItemIcon prefab="TrophyMistskitter_TW" name="Mistskitter" biome="Mistlands" size={36} /> | [Mistskitter](#mistskitter) | Mistlands | 220 | | |
+| <ItemIcon prefab="TrophyThornbloom_TW" name="Thornbloom" biome="Mistlands" size={36} /> | [Thornbloom](#thornbloom) | Mistlands | 250 | | |
+| <ItemIcon prefab="TrophyBearDeepNorth_TW" name="Snowmauler" biome="Deep North" size={36} /> | [Snowmauler](#snowmauler) | Deep North | 1420 | Yes | Yes |
+| <ItemIcon prefab="TrophyFrozenSoul_TW" name="Frozen Soul" biome="Deep North" size={36} /> | [Frozen Soul](#frozen-soul) | Deep North | 800 | | |
+| <ItemIcon prefab="TrophyFrostmawSerpent_TW" name="Frostmaw Serpent" biome="Deep North" size={36} /> | [Frostmaw Serpent](#frostmaw-serpent) | Deep North sea | 1400 | | |
+
+Taming food, taming times, cubs and saddles are on [Taming and mounts](../taming-and-mounts/).
+
+## Star colours
+
+Snarler, Duskclaw, Ridgebreaker, Prowler and Razorback look different with 1 and 2 stars: a different fur tint and glowing eyes.
+
+## Meadows
+
+### Snarler
+
+`Fox_TW`. The fox of the Meadows, 15% bigger than in 1.7.
+
+| | |
+|---|---|
+| Health | 60 |
+| Spawn | Day 16%, night 20%, checked every 600 s. At most 1. Stars only at night. |
+| Drops | Raw Fox Meat (100%), Fox Pelt (100%), Snarler Trophy (22%) |
+
+- It breaks off every 8 seconds and circles you at a distance.
+- It flees below 15% health.
+- A wild Snarler now and then hunts boars and deer.
+- Every star makes it hunt more often, attack faster and flee later.
+- Its growl is only for players.
+
+| Attack | Damage | Notes |
+|---|---|---|
+| Bite | 16 slash | |
+| Jump bite | 24 slash | It crouches before it jumps. |
+| Run-by bite | 18 slash | Every 7 s, with a crouch and a growl first. |
+| Heel bite | 12 slash | Every 12 s. Applies Bitten heel: 40% slower for 4 s. |
+
+## Black Forest
+
+### Duskclaw
+
+`BlackBear_TW`. The Black Bear, back in the Black Forest next to the vanilla Bear.
+
+| | |
+|---|---|
+| Health | 200 |
+| Spawn | 18%, checked every 800 s. At most 1, with up to 2 stars. |
+| Drops | Black Bear Pelt (100%), Bear Meat (70%), Duskclaw Trophy (22%) |
+
+- A wild Duskclaw now and then hunts deer and Razorbacks.
+- Its attacks deal 36 to 45 damage: bite 40, claws 36, standing attacks 40 and 42, charge 45.
+- While ridden it does not use its standing attacks or its roar.
+
+**Duskclaw and the vanilla Bear.** Each of the two bears can be turned off in the config. With only the Duskclaw on, it drops 4 to 5 pelts and a Bear Paw, and every recipe and build piece that asks for the vanilla bear trophy or hide asks for the Duskclaw Trophy and Black Bear Pelt. With only the vanilla Bear on, it is the other way round.
+
+### Razorback
+
+`Razorback_TW`.
+
+| | |
+|---|---|
+| Health | 200 |
+| Spawn | 18%, checked every 750 s. Groups of 1 to 2, at most 2. |
+| Drops | Razorback Leather (100%), Boar Meat (90%), Razorback Tusk 1-2 (70%), Razorback Trophy (18%) |
+
+| Attack | Damage | Cooldown |
+|---|---|---|
+| Tusk attack | 28 | 5 s |
+| Jump attack | 36 | 7 s |
+| Charge | 45 | 12 s |
+
+Duskclaws hunt Razorbacks.
+
+## Ocean
+
+### Bloodgill
+
+`Shark_TW`. The shark of the open sea.
+
+| | |
+|---|---|
+| Health | 380 |
+| Spawn | Open sea, 3500 to 7500 m from the world centre, in water at least 5 m deep. Day 3%, night 6%, checked every 1000 s. At most 1. |
+| Drops | Bloodgill Meat 2-6 (100%), Bloodgill Fin 2-4 (75%), Bloodgill Trophy (22%) |
+
+- Once per encounter it circles a swimmer or a boat with its fin out, for 8 to 12 seconds. It breaks off when you are too fast.
+- Then it dives and comes up under you with its jump bite. A boat it breaches against takes 100 blunt damage.
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Bite | 70 slash | 6 s | |
+| Jump bite | 95 slash | 12 s | Applies Chomped: you cannot move for 2 s. |
+
+### Serpent rework
+
+Monstrum also changes the vanilla Serpent. With `Serpent rework` on (the default) it rams boats when its target is on board, spots targets from 70 m instead of 50 m and no longer gets stuck on decks. A ram deals about 100 damage to the ship and 75 blunt to players on board, with 25 seconds between rams. The Serpent also has its own spawn chances in the config: night 5%, day 1.5%, rain and storm 8%.
+
+## Swamp
+
+### Rotting Elk
+
+`RottingElk_TW`.
+
+| | |
+|---|---|
+| Health | 140 |
+| Immune to | Poison |
+| Spawn | 25%, checked every 800 s. At most 1. Low ground only. |
+| Drops | Rotten Pelt (100%), Rotten Meat (50%), Guck (30%), Rotting Elk Trophy (18%) |
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Jab | 45 pierce + 15 poison | 3 s | |
+| Horn sweep | 60 slash + 15 poison | 8 s | It charges at you first. |
+| Stomp | 50 blunt | 6 s | Area around it. |
+
+### Rotmaw
+
+`Rotmaw_TW`. An undead crocodile that lurks in the Swamp water.
+
+| | |
+|---|---|
+| Health | 190 |
+| Weak to | Spirit |
+| Resistant to | Pierce |
+| Immune to | Poison |
+| Spawn | Day 8%, night 20%, checked every 900 s. At most 1. Stars only at night. Low ground only. |
+| Drops | Rotten Pelt 1-2 (100%), Rotten Meat 1-2 (50%), Guck 1-2 (40%), Withered Bone 1-2 (35%), Rotmaw Trophy (18%) |
+
+| Attack | Damage | Cooldown |
+|---|---|---|
+| Bite, on land and in water | 52 pierce + 7 poison | 4 s |
+| Side snap | 49 pierce + 7 poison | 7 s |
+| Lunge | 62 pierce + 7 poison | 6 s |
+| Tail sweep | 54 blunt | 8 s |
+
+When you flank it, stand behind it or stand on it, it spins and slams its tail.
+
+## Mountains
+
+### Ridgebreaker
+
+`GrizzlyBear_TW`. The Grizzly Bear.
+
+| | |
+|---|---|
+| Health | 640 |
+| Spawn | High ground. 15% without stars and 19% with stars, each checked every 900 s. At most 1. |
+| Drops | Grizzly Pelt (90%), Raw Bear Steak 1-2 (70%), Ridgebreaker Trophy (20%) |
+
+It waits 3 seconds between attacks.
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Bite | 87 slash | 8 s | |
+| Claws | 80 | 5 s | |
+| Standing attacks | 87 and 80 | 8 s and 10 s | |
+| Charge | 94 | 20 s | From 7 m. |
+| Ridgebreaker slam | 100 blunt | 14 s | It smashes both paws into the ground. Hits an area of 3.2 m in front of it, with knockback. |
+
+### Obsidian Golem
+
+`ObsidianGolem_TW`. It sleeps until you come close. There are two kinds: one with a blade and a fist, one with two mauls.
+
+| | |
+|---|---|
+| Health | 600 |
+| Very weak to | Pickaxe |
+| Resistant to | Slash, pierce |
+| Immune to | Fire, frost, poison, spirit |
+| Spawn | High ground. 10%, checked every 900 s. At most 1. |
+| Drops | Obsidian 4-10 (100%), Obsidian Golem Trophy (25%) |
+
+| Attack | Kind | What it does |
+|---|---|---|
+| Splinter sweep | Blade | Leaves a field of obsidian shards for 8 s. Standing in it deals 12 pierce per second and applies Glass splinters: 30% slower. |
+| Knapping | Blade | 9 glass flakes in a narrow cone, each 8 pierce + 4 slash. |
+| Glass thicket | Mauls | Spikes rise from the ground in a wave or a ring. Each deals 40 pierce. They stand for 12 s and can be broken: weak to blunt and pickaxe. A broken spike has a 15% chance to drop 1 Obsidian. |
+| Pile ambush | Both | Below 50% health it sinks into a glowing rock pile. As a pile it is very resistant to blunt, slash, pierce and chop, and cannot be staggered. A pickaxe still works. After about 4.5 s it blows apart: 60 blunt within 3.5 m, and 28 shards of 30 pierce + 15 blunt that fly about 10 m. Below 25% health it does this again every 60 s. |
+
+## Plains
+
+### Prowler
+
+`Prowler_TW`. A sabre tooth cat that stalks its prey.
+
+| | |
+|---|---|
+| Health | 335 |
+| Spawn | Day 8%, night 16%, checked every 1100 s. At most 1. Stars only at night. |
+| Drops | Prowler Fang 1-2 (90%), Lox Bone (25%), Prowler Trophy (22%) |
+
+- **It stalks.** When it has noticed you within 15 m and you do not look at it, it creeps up on you at your own pace, almost without a sound.
+- The stalk ends in a chase when you look at it, hit it, run away or after 45 seconds.
+- It opens with its jump attack.
+- All its attacks have a 4x backstab bonus.
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Bite | 92 slash | 2 s | |
+| Claws | 85 slash | 8 s | |
+| Jump attack | 102 slash | 12 s | From about 5 m. The leap stretches after a target that moves away. |
+
+## Mistlands
+
+### Mistskitter
+
+<ItemIcon prefab="TrophyMistskitter_TW" name="Mistskitter" biome="Mistlands" />
+
+`Mistskitter_TW`. A spider that hatches from an egg sac. It does not spawn on its own.
+
+| | |
+|---|---|
+| Health | 220 |
+| Immune to | Poison |
+| Drops | Carapace (50%), Skitter Silk 1-2 (50%), Mistskitter Trophy (20%), Mandible (10%) |
+
+**Egg sacs** hang near ruined guard towers (60% chance, 1 to 3 sacs), at viaducts, statues and swords (25%, 1 or 2 sacs), in infested mines (up to 4), and rarely in the open: a single sac, or a nest of 4 to 6. Only areas generated with Monstrum 2.0 installed get sacs.
+
+- A sac is dormant until a player comes within 4 m. Then a Mistskitter leaps out at your face: one bite of 60 pierce + 40 poison with Spore Daze. A dodge roll or getting away makes it miss.
+- A sac destroyed before it hatches has a 10% chance to drop a Mistskitter Egg.
+- A sac grows back one in-game day (30 minutes) after it is gone, never with a player within 30 m.
+
+| Attack | Damage | Cooldown |
+|---|---|---|
+| Bite | 60 pierce + 10 poison | 2.5 s |
+| Pounce | 75 blunt | 7 s |
+
+**Frenzy.** At 30% health a Mistskitter stops attacking, runs at you and blows itself up within 2.5 m of you, or after 6 seconds. The blast deals 70 blunt + 50 poison in a 4 m radius and can be blocked and dodged. A blow that would kill it before the frenzy leaves it alive, so every Mistskitter goes through its frenzy. Kill it during the frenzy and the blast is smaller: 42 blunt + 30 poison in 2.4 m. A Mistskitter that blew itself up only drops Carapace and Skitter Silk.
+
+### Thornbloom
+
+<ItemIcon prefab="TrophyThornbloom_TW" name="Thornbloom" biome="Mistlands" />
+
+`Thornbloom_TW`. A plant creature that sleeps in the ground and crawls out toward you when you come close.
+
+| | |
+|---|---|
+| Health | 250 |
+| Immune to | Poison |
+| Spawn | Open ground 10%, next to Yggdrasil roots 25%, each checked every 600 s, day and night. At most 2, with up to 2 stars. |
+| Drops | Thornbloom Sap 1-3 (60%), Thornbloom Trophy (15%) |
+
+- It wakes when you come close or hit it, and goes back to sleep after 15 seconds without a target.
+- It waits at least 4 seconds between attacks.
+- Every star makes it 15% bigger.
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Bite | 60 pierce + 20 poison | 3 s | |
+| Nectar spit | 30 poison | 6 s | Lobbed in an arc. The hit and the pool it leaves apply Sticky Nectar: 40% slower. |
+| Spore burst | 45 poison | 14 s | Applies Spore Daze for 6 s: your movement is reversed. |
+| Root slam | 50 blunt | 10 s | Three roots burst up in a line toward you. Each deals 45 blunt + 25 pierce and throws you up (Uprooted). |
+
+## Deep North
+
+### Snowmauler
+
+`BearDeepNorth_TW`. The white bear of the Deep North.
+
+| | |
+|---|---|
+| Health | 1420 |
+| Very resistant to | Frost |
+| Immune to | Spirit |
+| Spawn | By day. 10%, checked every 600 s. At most 2, with up to 2 stars. |
+| Drops | Snowmauler Pelt 3-4 (100%, more with stars), Snowmauler Trophy (10%) |
+
+| Attack | Damage | Cooldown |
+|---|---|---|
+| Bite | 142 slash + 8 frost | 4 s |
+| Maul | 132 slash + 10 frost | 5 s |
+| Standing bite | 150 slash + 10 frost | 12 s |
+| Standing claw combo | 145 slash + 10 frost | 18 s |
+| Charge | 155 slash + 25 pierce + 8 frost | 20 s |
+
+It skips the second claw of its maul when nobody is in reach. While ridden it does not use its standing attacks, and its other attacks come back 25% sooner.
+
+### Frozen Soul
+
+`Skeleton_DeepNorth`. Monstrum turns the skeletons of the Deep North into three kinds of Frozen Soul. All have 800 health.
+
+| Kind | Share | Attacks |
+|---|---|---|
+| Warrior | 12 in 21 | Sword 95 slash + 30 frost, axe 110 slash + 30 frost or mace 100 blunt + 30 frost, with a shield. Glacial Slam every 8 s with a frost shockwave of 70 frost in 4 m. |
+| Ranger | 6 in 21 | Bow: 75 pierce + 30 frost, up to 25 m. |
+| Magus | 3 in 21 | Volley of 3 ice shards (20 pierce + 50 frost each), an ice nova of 140 frost, and a rain of 6 to 8 icicles with a warning ring. |
+
+Drops: Frozen Bones 1-2 (100%), Bone Fragments and Ice 1-3, Frozen Soul Trophy, and Frost Core at 3% (Magus 8%). A Ranger has a 50% chance to drop 3 to 6 Frost Arrows.
+
+The Frozen Greydwarf throws snowballs: 30 blunt + 20 frost, with Snowballed (50% slower for 1 s).
+
+### Frostmaw Serpent
+
+<ItemIcon prefab="TrophyFrostmawSerpent_TW" name="Frostmaw Serpent" biome="Deep North" />
+
+`FrostmawSerpent_TW`. A frost sea serpent.
+
+| | |
+|---|---|
+| Health | 1400 |
+| Spawn | The sea of the Deep North and up to 1000 m south of it, in water at least 5 m deep. 5%, checked every 1000 s, day and night. At most 1, no stars. |
+| Drops | Frostmaw Meat 6-8 (100%), Frostmaw Scale 8-10 (100%), Frostmaw Serpent Trophy (33%) |
+
+| Attack | Damage | Cooldown | Notes |
+|---|---|---|---|
+| Bite | 150 slash + 20 frost | 10 s | |
+| Frost breath | 200 frost | 14 s | Its head turns to follow you. |
+| Ram | 160 blunt | 10 s | Only against a target on a ship. It aims at the hull, the ship takes 350 damage and is shoved aside. Players on board are hit too. |
+| Underwater strike | 190 blunt | 10 s | After a dive. |
+
+It dives in water of at least 11 m deep, strikes from below and comes back up after 8 seconds without a strike. It sees you from 90 m.
