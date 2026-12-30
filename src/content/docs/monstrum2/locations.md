@@ -51,7 +51,7 @@ Valheim only places locations while an area is generated, the first time someone
 
 Player bases and the areas next to them are skipped. Add `force` to include them. Running a command again adds nothing new, so it is safe to repeat. Make a backup of your world first.
 
-In an existing world the game often finds no spot for Runehorn's arena by itself, so `monstrum_locations` chooses his spots first: it checks every area of the world against the rules above.
+In an existing world the game often finds no spot for Runehorn's arena by itself, so `monstrum_locations` chooses his spots first: it checks every area of the world against the rules above. When the flat high ground is already taken by other locations, it also looks at lower mountain ground, so his arenas can stand lower in an existing world than in a new one.
 
 You need to be in single player, the host, or an admin on a dedicated server. More on [Console commands](../console-commands/).
 
