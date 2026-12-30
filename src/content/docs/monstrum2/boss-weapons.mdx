@@ -1,0 +1,114 @@
+---
+title: Boss weapons
+description: The four mini-boss weapons of Monstrum 2.0. Viper Fangs, Hellblade Cleavers, Blood Thirster and the lance Stormdrinker with its charge attack.
+---
+
+import ItemIcon from '../../../components/ItemIcon.astro';
+
+:::note[Early Access]
+This page describes Monstrum 2.0 Early Access. The item pages linked below show the values of Monstrum 1.7.
+:::
+
+Every mini-boss has a small chance to drop his weapon. The weapons work the same with and without Warfare. With Warfare installed, its Runeforge and gem extras also apply to them.
+
+| | Weapon | Dropped by | Chance | Upgrade at |
+|---|---|---|---|---|
+| <ItemIcon prefab="DualKnifeViper_TW" name="Viper Fangs" biome="Meadows" size={40} /> | [Viper Fangs](#viper-fangs) | [Asmodeus](../asmodeus/) | 6% | Workbench level 2 |
+| <ItemIcon prefab="DualAxeDemonic_TW" name="Hellblade Cleavers" biome="Black Forest" size={40} /> | [Hellblade Cleavers](#hellblade-cleavers) | [Svält](../svalt/) | 7% | Forge level 1 |
+| <ItemIcon prefab="ScytheBloodthirst_TW" name="Blood Thirster" biome="Swamp" size={40} /> | [Blood Thirster](#blood-thirster) | [Vrykolathas](../vrykolathas/) | 6% | Forge level 2 |
+| <ItemIcon prefab="LanceStorm_TW" name="Stormdrinker" biome="Mountains" size={40} /> | [Stormdrinker](#stormdrinker) | [Runehorn](../runehorn/) | 7% | Forge level 3 |
+
+## Getting and upgrading them
+
+By default a boss weapon only drops from its boss. Its recipe is for upgrading and repairing.
+
+- **Upgrading** costs the materials in the tables below for every level, counted the way the game does for every weapon: once for quality 2, twice for quality 3, three times for quality 4. Quality 3 and quality 4 each also ask for one trophy of the boss.
+- **Crafting** is off by default. With the config setting `Boss weapons craftable` on, a boss weapon can also be crafted at the same station, for four times the per level materials plus one boss trophy. Warfare's setting of the same name overrides it: when that one is on, the Monstrum boss weapons are craftable too.
+
+All four go up to quality 4.
+
+## Viper Fangs
+
+`DualKnifeViper_TW`. Twin fang blades of the Viper lord. [Item page (1.7 values)](../../items/dual-knife-viper/).
+
+| Per upgrade level | Amount |
+|---|---|
+| Flint | 8 |
+| Neck Tail | 4 |
+| Leather Scraps | 4 |
+| Asmodeus Trophy | 1 at quality 3 and 1 at quality 4 |
+
+Its secondary attack is the Shadowstab. It reaches 4 m on a tap and 10 m at full charge, with the hiss of Asmodeus.
+
+## Hellblade Cleavers
+
+`DualAxeDemonic_TW`. A demonic pair of axes from the burning realm of Surtr. [Item page (1.7 values)](../../items/dual-axe-demonic/).
+
+| Per upgrade level | Amount |
+|---|---|
+| Bronze | 8 |
+| Surtling Core | 2 |
+| Bone Fragments | 10 |
+| Svält Trophy | 1 at quality 3 and 1 at quality 4 |
+
+Its leap lands in a burst of fire and leaves a burning patch on the ground.
+
+## Blood Thirster
+
+`ScytheBloodthirst_TW`. A cursed scythe with its blade set in a living skull. Without Warfare it still works as a full scythe. [Item page (1.7 values)](../../items/scythe-bloodthirst/).
+
+| Per upgrade level | Amount |
+|---|---|
+| Iron | 18 |
+| Bloodbag | 6 |
+| Chain | 2 |
+| Vrykolathas Trophy | 1 at quality 3 and 1 at quality 4 |
+
+**Lifesteal.** Every hit on a hostile creature heals you for 10% of the damage dealt, at most 5% of your maximum health per hit. It does not work on players, tamed creatures, buildings or trees. Both numbers are in the [config](../config/#boss-weapons).
+
+## Stormdrinker
+
+<ItemIcon prefab="LanceStorm_TW" name="Stormdrinker" biome="Mountains" />
+
+`LanceStorm_TW`. "The horns of Runehorn, the Storm Unchained, bound in dwarven steel. He drank the storm of Thor's chariot until no yoke could hold him. Lower the lance, and he charges once more."
+
+Stormdrinker is a two handed lance and uses the Polearms skill. It is new in Early Access patch 1.06.
+
+| | Quality 1 | Per level |
+|---|---|---|
+| Pierce | 93 | +6 |
+| Lightning | 25 | |
+| Durability | 200 | +50 |
+
+| | |
+|---|---|
+| Block power | 45 |
+| Parry bonus | 2x |
+| Backstab | 3x |
+| Movement speed | -5% |
+| Weight | 2.5 |
+| Primary attack | 20 stamina, three hit chain, the last hit deals double damage |
+| Secondary attack | 40 stamina, 1.5x damage |
+
+| Per upgrade level | Amount |
+|---|---|
+| Silver | 15 |
+| Obsidian | 8 |
+| Wolf Pelt | 2 |
+| Runehorn Trophy | 1 at quality 3 and 1 at quality 4 |
+
+Upgrading and repairing is done at the Forge, level 3. With `Boss weapons craftable` on it is crafted there for 60 Silver, 32 Obsidian, 8 Wolf Pelt and 1 Runehorn Trophy.
+
+### The charge
+
+The secondary attack is a charged dash, like Runehorn's own charge.
+
+1. **Hold** the secondary attack button. You sink through your knees with the lance low. The charge takes 1.5 seconds to fill, and you hear a sound when it is full.
+2. **Let go** to dash in the direction you look.
+
+| | Dash distance | Lightning |
+|---|---|---|
+| Tap | About 3 m | No |
+| Fully charged | About 7.5 m | Lightning trails off you and the lance during the dash and strikes where you land |
+
+The landing is an area hit: everything within about 4.5 m of the point in front of you is hit and thrown outward. A longer charge gives a longer dash. The lightning, the sparks and the strike only come with a full charge.

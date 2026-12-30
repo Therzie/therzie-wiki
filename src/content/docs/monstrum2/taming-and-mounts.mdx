@@ -1,0 +1,92 @@
+---
+title: Taming and mounts
+description: Taming the Monstrum 2.0 creatures, wild cubs and the Cub Treat, saddles, riding controls and mount treats.
+---
+
+import ItemIcon from '../../../components/ItemIcon.astro';
+
+:::note[Early Access]
+This page describes Monstrum 2.0 Early Access.
+:::
+
+## Tameable creatures
+
+Taming works as in vanilla: keep the creature fed and calm until it is tame. The times below are the defaults from the [config](../config/).
+
+| Creature | Eats | Taming time | Mount |
+|---|---|---|---|
+| [Snarler](../creatures/#snarler) | Neck Tail, Raw Bear Steak, Raw Fish, Deer Meat, Boar Meat | 1920 s | |
+| [Razorback](../creatures/#razorback) | Turnip, Carrot, Onion, Mushroom, Raspberries, Blueberries, Yellow Mushroom, Boar Meat | 1800 s | Yes |
+| [Duskclaw](../creatures/#duskclaw) | Boar Meat, Raspberries, Yellow Mushroom, Deer Meat, Blueberries, Mushroom, Entrails, Honey, Raw Fox Meat, Raw Fish | 1920 s | Yes |
+| [Ridgebreaker](../creatures/#ridgebreaker) | Entrails, Blueberries, Turnip, Wolf Meat, Deer Meat, Honey, Raw Fox Meat, Raw Fish | 1920 s | Yes |
+| [Prowler](../creatures/#prowler) | Lox Meat, Wolf Meat, Raw Bear Steak, Deer Meat, Hare Meat, Seeker Meat, Boar Meat, Raw Fish, Raw Fox Meat | 1980 s | Yes |
+| [Snowmauler](../creatures/#snowmauler) | Moose Meat, Seal Blubber, Asksvin Tail, Volture Meat, Bonemaw Meat | 2400 s | Yes |
+
+A fed creature stays fed for 600 seconds. Tamed pairs breed, as in 1.7.
+
+A tamed Snarler that is not following you lies down near your base, and sleeps at night or by a fire.
+
+## Wild cubs
+
+After Eikthyr is defeated, a cub can come along when a Snarler, Duskclaw, Ridgebreaker, Prowler, Snowmauler or Razorback spawns in the wild. The chance is 3% per spawn, and never while another cub of its kind lives within 100 m.
+
+<ItemIcon prefab="CubTreat_TW" name="Cub Treat" size={48} />
+
+You tame a wild cub with the **Cub Treat** (Cauldron level 1: 2 Boar Meat and 1 Honey, makes 2).
+
+1. **Lure it.** Carry a Cub Treat. A wild cub within 15 m follows you, and loses you beyond 30 m.
+2. **Pen it.** Lead it into a pen.
+3. **Feed it.** Drop Cub Treats on the ground. A hungry cub walks to a treat within 6 m and eats it.
+4. **Wait.** A cub is tame after 300 seconds of being fed. One treat keeps it fed for 300 seconds.
+
+A cub that is hit stops following, eating and taming for 20 seconds. A wild cub never grows up. Once it is tame it starts to grow.
+
+| Cub | Grows up in |
+|---|---|
+| Fox Cub | 3120 s |
+| Duskclaw Cub | 3300 s |
+| Razorback Piglet | 4000 s |
+| Ridgebreaker Cub | 6000 s |
+| Prowler Cub | 6000 s |
+
+## Saddles
+
+| | Saddle | Mount | Station | Recipe |
+|---|---|---|---|---|
+| <ItemIcon prefab="SaddleBoar_TW" name="Razorback Saddle" size={36} /> | Razorback Saddle | Razorback | Workbench 3 | Razorback Leather 12, Razorback Tusk 4, Razorback Trophy 1 |
+| <ItemIcon prefab="SaddleBlackBear_TW" name="Duskclaw Saddle" size={36} /> | Duskclaw Saddle | Duskclaw | Workbench 2 | Black Bear Pelt 6, Troll Hide 4, Copper 4, Duskclaw Trophy 1 |
+| <ItemIcon prefab="SaddleBear_TW" name="Ridgebreaker Saddle" size={36} /> | Ridgebreaker Saddle | Ridgebreaker | Workbench 3 | Grizzly Pelt 6, Wolf Pelt 4, Silver 4, Ridgebreaker Trophy 1 |
+| <ItemIcon prefab="SaddleProwler_TW" name="Prowler Saddle" size={36} /> | Prowler Saddle | Prowler | Workbench 4 | Prowler Fang 4, Lox Pelt 4, Prowler Trophy 1 |
+| <ItemIcon prefab="SaddleBearDeepNorth_TW" name="Snowmauler Saddle" size={36} /> | Snowmauler Saddle | Snowmauler | Black Forge 2 | Snowmauler Trophy 1, Snowmauler Pelt 6, Timberwood 6, Bloodgold 4 |
+
+## Riding
+
+| Control | What the mount does |
+|---|---|
+| Attack | Attack 1 |
+| Block | Attack 2 |
+| Secondary attack | Attack 3 |
+| Jump | Jump |
+| Crouch + Jump, or Use | Dismount |
+
+- Your own attack, jump, crouch and dodge are off while you ride.
+- Attacks and jumps cost the mount's stamina. A jump while sprinting goes higher and much further.
+- When the mount dies you are thrown off.
+
+| Mount | Stamina |
+|---|---|
+| Razorback | 260 |
+| Duskclaw | 260 |
+| Ridgebreaker | 300 |
+| Prowler | 300 |
+
+## Mount treats
+
+Feed a mount treat to your mount while riding. It restores a share of the mount's stamina over 15 seconds. Both treats share a cooldown of 3 minutes.
+
+| | Treat | Restores | Recipe (Cauldron level 1) | Makes |
+|---|---|---|---|---|
+| <ItemIcon prefab="PetTreatSwamp_TW" name="Swamp Mount Treat" biome="Swamp" size={36} /> | Swamp Mount Treat | 20% | Purified Swamp Meat 1, Turnip 1 | 2 |
+| <ItemIcon prefab="PetTreatMistlands_TW" name="Mistlands Mount Treat" biome="Mistlands" size={36} /> | Mistlands Mount Treat | 40% | Mistskitter Egg 1, Purified Swamp Meat 1, Sap 2 | 4 |
+
+Purified Swamp Meat is made in the Cauldron from 2 Rotten Meat and 1 Thistle.
