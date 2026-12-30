@@ -5,6 +5,10 @@ description: Every Library release and Early Access patch, newest first.
 
 Every Library release, newest first. The same text ships as CHANGELOG.md with the mod.
 
+## 1.0.5
+
+* Moved the controller Craftable toggle from X to the right stick up/down, X crafts again
+
 ## 1.0.4
 
 * Fixed the crafting filter with a controller

@@ -9,6 +9,11 @@ Every Monstrum release, newest first. The same text ships as CHANGELOG.md with t
 Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: settings you changed are kept, there is no need to delete it anymore.
 :::
 
+## 1.7.4
+
+* Fixed missing Obsidian Golem throw and block sounds
+* Fixed Hel's Wraith and other creatures dropping items without their sparkle
+
 ## 1.7.3
 
 * Requires TherzieLibrary 1.0.4

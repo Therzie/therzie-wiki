@@ -11,6 +11,20 @@ Since 1.7.0 your Therzie.Monstrum.cfg is reorganised on the first start: setting
 
 ## 2.0.0
 
+**Early Access patch 1.06**
+
+* Requires TherzieLibrary 1.0.5
+* Added Runehorn, The Storm Unchained: new Mountain boss with his own altar, vegvisir and trophy
+* Added Stormdrinker, the lance of Runehorn
+* Added a title under the names of Asmodeus, Svält and Vrykolathas
+* Changed the boss weapon upgrades: quality 3 and 4 now ask for the trophy of their boss
+
+**Early Access patch 1.05**
+
+* Fixed missing Obsidian Golem throw and block sounds
+* Fixed Hel's Wraith and other creatures dropping items without their sparkle
+* Asmodeus is heavier and harder to push around
+
 **Early Access patch 1.04**
 
 * Requires TherzieLibrary 1.0.4

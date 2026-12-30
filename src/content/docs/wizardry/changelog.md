@@ -9,6 +9,14 @@ Every Wizardry release, newest first. The same text ships as CHANGELOG.md with t
 Since 1.3.0 there is no need to delete your Therzie.Wizardry.cfg anymore: values you never changed follow the new defaults, your own changes are kept.
 :::
 
+## 1.3.2
+
+* Server and players all need 1.3.2
+* Fixed the staff secondary attacks costing far too much eitr next to other mods
+* Changed staffs that fire several shots to train Elemental Magic like the vanilla staffs
+* Fixed Wizardry settings showing up twice in the Configuration Manager
+* Fixed Dvergr turning hostile when you attack a Corrupted Mage, they now help you fight it
+
 ## 1.3.1
 
 * Server and players all need 1.3.1
