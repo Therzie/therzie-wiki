@@ -17,6 +17,7 @@ Upgrading from 1.9.x: make a backup of your world first. Your old Therzie.Warfar
 * Fixed the quiver slot hanging outside the EquipmentAndQuickSlots panel, all slots now line up in one smaller panel
 * Fixed greatbows ignoring draw speed bonuses from other mods (Jewelcrafting, Epic Loot)
 * Splinter and the Arcane nova no longer stack on the same cast of a staff
+* Added the Tempest Staff from Wizardry to the Runeforge
 * Runeforge infusions and upgrades now cost the crystal of their own level: Dark (Mistlands), Volcanic (Ashlands) or Glacier (Deep North)
 
 ## 2.0.4
