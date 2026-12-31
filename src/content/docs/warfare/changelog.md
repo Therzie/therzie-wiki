@@ -9,6 +9,16 @@ Every Warfare release, newest first. The same text ships as CHANGELOG.md with th
 Upgrading from 1.9.x: make a backup of your world first. Your old Therzie.Warfare.cfg is kept as Therzie.Warfare.cfg.1.9.bak and a fresh config is written on the first start.
 :::
 
+## 2.0.5
+
+* Added Alt + 1, 2, 3... to swap between the arrows, bolts and throwing weapons in your quiver or throwing belt (key can be changed in the config)
+* Added a config to turn off the smoke of a greatbow perfect shot
+* Added a config to turn off quivers and throwing belts, or only their slot in ExtraSlots, EquipmentAndQuickSlots and AzuExtendedPlayerInventory
+* Fixed the quiver slot hanging outside the EquipmentAndQuickSlots panel, all slots now line up in one smaller panel
+* Fixed greatbows ignoring draw speed bonuses from other mods (Jewelcrafting, Epic Loot)
+* Splinter and the Arcane nova no longer stack on the same cast of a staff
+* Runeforge infusions and upgrades now cost the crystal of their own level: Dark (Mistlands), Volcanic (Ashlands) or Glacier (Deep North)
+
 ## 2.0.4
 
 * Fixed two Rotten Draugr Capes poisoning each other endlessly in PvP
