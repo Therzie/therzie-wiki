@@ -15,9 +15,9 @@ creature:
     spirit: immune
     frost: normal
   spawn:
-  - when: Day and night
+  - when: Day and night (no stars)
     chance: 15%
-  - when: Day and night
+  - when: Day and night (with stars)
     chance: 19%
 drops:
 - from: Grizzly Pelt

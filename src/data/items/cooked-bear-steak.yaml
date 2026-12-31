@@ -13,8 +13,11 @@ stats:
 description: Add salt and pepper for a delicious treat!
 recipe:
   yields: 1
+  station: Cooking Station
   materials:
   - Raw Bear Steak
+  amounts:
+  - 1
 checks: []
 source:
   sheet: M.Food

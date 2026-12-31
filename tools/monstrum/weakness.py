@@ -10,7 +10,7 @@ SRC, TABLE = "tools/monstrum/creatures.tsv", "src/data/tables/monstrum-weakness.
 RES = {"VeryWeak": "very weak", "Weak": "weak", "Normal": "normal", "Resistant": "resistant",
        "VeryResistant": "very resistant", "Immune": "immune", "Ignore": "immune"}
 DMG = ["blunt", "slash", "pierce", "fire", "poison", "lightning", "spirit", "frost"]
-NAMES = {"Skeleton_DeepNorth": "Frozen Souls"}   # Monstrum's three variants live on this vanilla prefab
+NAMES = {"Skeleton_DeepNorth": "Frozen Soul"}   # Monstrum's three variants live on this vanilla prefab
 # by biome, Meadows to Deep North, bosses and their summons with their biome; young are shown on their parent's page
 ORDER = ["Fox_TW", "BossAsmodeus_TW", "Razorback_TW", "BlackBear_TW", "GDAncientShaman_TW", "GDAncientShaman_rootspawn_TW", "BossSvalt_TW",
          "BurningHunger_TW", "RottingElk_TW", "Rotmaw_TW", "HelWraith_TW", "BossVrykolathas_TW", "DamnedOne_TW", "Shark_TW", "GrizzlyBear_TW",

@@ -25,6 +25,8 @@ const family = all
 const tier = tierInfo(d.tier);
 const section = sectionOf(item);
 const groupLabel = section?.relabel?.(item.data) ?? item.data.group;
+// biome sections have no group anchors: the pill opens the section at its top (Tjeb 2026-12-31: "Creatures" must not land at Deep North)
+const groupHref = url(`${section?.path ?? `/${d.mod}/`}${section?.groupBy === 'biome' ? '' : `#group-${slugify(groupLabel)}`}`);
 const resist = Object.entries(d.creature?.resist ?? {});
 const hasRecipe = d.recipe.materials.length > 0 || (d.recipe.monstrum?.length ?? 0) > 0 || (d.recipe.upgrade?.length ?? 0) > 0;
 const pos = family.findIndex((i) => i.id === item.id);
@@ -37,7 +39,7 @@ const next = family[pos + 1];
     <div class="item-hero__body">
       <div class="item-hero__meta">
         <a class="pill" href={url(`/${d.mod}/`)}>{modName(d.mod)}</a>
-        <a class="pill" href={url(`${section?.path ?? `/${d.mod}/`}#group-${slugify(groupLabel)}`)}>{groupLabel}</a>
+        <a class="pill" href={groupHref}>{groupLabel}</a>
         {!isGear(d.kind) && <span class="pill">{KIND_LABEL[d.kind]}</span>}
         {d.skill && <span class="pill">{d.skill} skill</span>}
         {tier && <a class="pill pill--tier" href={url(`/warfare/forge-path/#tier-${tier.id.toLowerCase()}`)}><Rune r={tier.rune} />{tier.id} tier</a>}

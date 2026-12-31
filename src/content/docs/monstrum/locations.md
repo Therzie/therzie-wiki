@@ -37,9 +37,13 @@ Valheim only places locations while an area is generated, the first time someone
 | `monstrum world add` | Shows which missing locations it would place in explored areas. Changes nothing. |
 | `monstrum world add start` | Saves the world, then places the missing locations. |
 | `monstrum world add AltarSvalt_TW start` | The same for one location. Several names can follow each other. |
-| `monstrum_locations` | Short for `monstrum world add start`. |
+| `monstrum_locations` | Places the missing altars and vegvisirs right away, also in explored areas, without saving the world first. Add `force` to include player bases. |
 
 Player bases and the areas next to them are skipped. Add `force` to include them. Running it again adds nothing, so it is safe to repeat.
+
+:::caution[With Upgrade World]
+With Monstrum 1.7 and Upgrade World both installed, `monstrum` is Monstrum's own Upgrade World command: it places every missing altar and vegvisir at once, player bases included, with no preview. Use `therzie world` instead for the commands above.
+:::
 
 ### Altars from Monstrum 1.7 after updating to 2.0
 

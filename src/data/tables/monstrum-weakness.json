@@ -58,7 +58,7 @@
     "spirit": "immune",
     "frost": "normal",
     "pickaxe": "n/a",
-    "health": "50"
+    "health": "200"
    }
   },
   {
@@ -74,7 +74,7 @@
     "spirit": "immune",
     "frost": "normal",
     "pickaxe": "n/a",
-    "health": "120"
+    "health": "200"
    }
   },
   {
@@ -303,7 +303,7 @@
   },
   {
    "section": "Monstrum",
-   "name": "Frozen Souls",
+   "name": "Frozen Soul",
    "resist": {
     "blunt": "weak",
     "slash": "normal",
