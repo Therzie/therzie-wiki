@@ -13,8 +13,11 @@ stats:
 description: One small bite fills a man's stomach!
 recipe:
   yields: 1
+  station: Cooking Station
   materials:
   - Raw Fox Meat
+  amounts:
+  - 1
 checks: []
 source:
   sheet: M.Food

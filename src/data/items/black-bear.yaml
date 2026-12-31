@@ -4,7 +4,7 @@ mod: monstrum
 kind: creature
 group: Creatures
 creature:
-  health: 120
+  health: 200
   resist:
     blunt: normal
     slash: normal
@@ -28,7 +28,7 @@ info:
 - Tameable; eats Boar Meat, Raspberries, Yellow Mushroom, Deer Meat, Blueberries, Mushroom, Entrails, Honey, Raw Fox Meat, Raw Fish
 - Can be ridden with the Bear Saddle
 - Breeds when tamed
-- Can be turned off with 'Enable Black Bear' in the Monstrum config, which also sets its spawn chance
+- Can be turned off with 'Enable Black Bear' in the Monstrum config; its spawn chance is in the same config section
 biome: Black Forest
 checks: []
 source:

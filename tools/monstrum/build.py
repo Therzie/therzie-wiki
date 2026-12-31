@@ -43,7 +43,7 @@ CUB_OF = {"FoxCub_TW": "Fox_TW", "RazorbackPiggy_TW": "Razorback_TW", "BlackBear
           "ProwlerCub_TW": "Prowler_TW", "BearDeepNorthCub_TW": "BearDeepNorth_TW"}
 # BearDeepNorth.cs: world spawn rule (Deep North, day, 10 % per 10 min, max 2); not a CreatureManager spawner
 EXTRA_SPAWN = {"BearDeepNorth_TW": ("Deep North", [{"when": "Day", "chance": "10%"}])}
-EXTRA_INFO = {"BlackBear_TW": ["Can be turned off with 'Enable Black Bear' in the Monstrum config, which also sets its spawn chance"]}
+EXTRA_INFO = {"BlackBear_TW": ["Can be turned off with 'Enable Black Bear' in the Monstrum config; its spawn chance is in the same config section"]}
 BOSS_BIOME = {}   # filled from the existing boss pages (bosses come from locations, not spawners)
 
 def num(v):
@@ -96,17 +96,21 @@ for prefab, files in existing.items():
     for f, d in files:
         if d.get("kind") == "creature" and d.get("creature", {}).get("boss") and d.get("biome"): BOSS_BIOME[prefab] = d["biome"]
 
+# Health the 1.7 code sets after the dump runs (Util/AttackDamage.cs, Monstrum 1.7.1): check on every Monstrum release
+CODE_HEALTH = {"Razorback_TW": 200, "BlackBear_TW": 200}
+
 out = {}
 spawn_biome = {}
 for prefab, c in CREATURES.items():
     sp = [s for s in SPAWNERS if s["prefab"] == prefab]
     biome = BIOME.get(sp[0]["Biome"]) if sp else None
-    spawn = [{"when": s["SpecificSpawnTime"].replace("Always", "Day and night"), "chance": f'{num(s["SpawnChance"])}%'} for s in sp]
+    stars = len({s["CanHaveStars"] for s in sp}) > 1   # two spawners that differ only in stars (Grizzly): say which is which
+    spawn = [{"when": s["SpecificSpawnTime"].replace("Always", "Day and night") + ((" (with stars)" if s["CanHaveStars"] else " (no stars)") if stars else ""), "chance": f'{num(s["SpawnChance"])}%'} for s in sp]
     if prefab in EXTRA_SPAWN: biome, spawn = EXTRA_SPAWN[prefab]
     if biome: spawn_biome[prefab] = biome
     cr = {}
     if c.get("boss"): cr["boss"] = True
-    cr["health"] = num(c["health"])
+    cr["health"] = CODE_HEALTH.get(prefab, num(c["health"]))
     cr["resist"] = {t: RES.get(c.get("resist", {}).get(t, "Normal"), "normal") for t in RES_TYPES}
     if spawn: cr["spawn"] = spawn
     it = {"name": c["name"], "prefab": prefab, "mod": "monstrum", "kind": "creature",
